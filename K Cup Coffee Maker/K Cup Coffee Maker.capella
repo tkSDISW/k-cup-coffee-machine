@@ -481,7 +481,8 @@
               exchangedItems="#d0140981-4849-4483-a061-3c494c2dcc59"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
               id="c2064719-97a4-469c-8846-7c2373dabe87" name="Heat Command" description="&lt;p>Heat Command causes the water to begin heating again after the system had been in reduce energy due to being idle.&lt;/p>&#xA;"
-              target="#a6b8ba51-8c1c-40e1-9e3a-c9c04c3f90ad" source="#195532e2-518e-41ec-9383-3c1b756bcd78"/>
+              target="#a6b8ba51-8c1c-40e1-9e3a-c9c04c3f90ad" source="#195532e2-518e-41ec-9383-3c1b756bcd78"
+              exchangedItems="#f3dbf739-ea5f-4c1a-88ed-c60bfb7a6197"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
               id="7a53877c-d1b0-4cc8-b491-b5a90617e2f9" name="Interaction 30" target="#b788c035-ac84-4115-9e6d-53c2505d9dea"
               source="#d4e61441-5a8f-47d4-bc43-31e59d896bf5"/>
