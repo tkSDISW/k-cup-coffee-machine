@@ -739,6 +739,9 @@
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
             id="d0140981-4849-4483-a061-3c494c2dcc59" name="Guidance and replacement parts"
             description="The support given in response to a support request. Draft: NOTE-0007."/>
+        <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
+            id="f3dbf739-ea5f-4c1a-88ed-c60bfb7a6197" description="The instruction that makes the water begin heating again after the equipment reduced its energy use while idle. Carried from Return to ready state to Condition the water."
+            name="Heat command"/>
       </ownedDataPkg>
       <ownedRolePkg xsi:type="org.polarsys.capella.core.data.oa:RolePkg" id="df33aede-3f05-436e-a177-ac315a1325cf"
           name="Roles"/>
