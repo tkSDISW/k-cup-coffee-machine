@@ -110,7 +110,7 @@
         <ownedRequirements xsi:type="Requirements:Requirement" id="ff85fdf8-2640-4cb6-bae0-feeabda496f5"
             ReqIFDescription="Stretches UR-B-01. Verification: Demonstration (proposed category). Evidence: A. Draft: NOTE-0004 revision 2."
             ReqIFLongName="Variety reach" ReqIFName="UR-G-12" ReqIFPrefix="UR-G-12"
-            ReqIFText="Variety reach: the system shall support at least TBD varieties without added effort for the drinker."/>
+            ReqIFText="&lt;p>Variety reach: the system shall support at least TBD varieties without added effort for the drinker.&lt;/p>&#xA;"/>
       </ownedExtensions>
       <ownedFunctionPkg xsi:type="org.polarsys.capella.core.data.oa:OperationalActivityPkg"
           id="c1828807-9016-4c85-9c6c-7b1429f20cd6" name="Operational Activities">
@@ -261,6 +261,21 @@
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
                 id="73d68363-f408-49e4-a974-83adc4447365" involved="#75662e78-eaa8-415d-97f2-0c7ee41ae8f8"/>
           </ownedFunctionalChains>
+          <ownedFunctionalChains xsi:type="org.polarsys.capella.core.data.oa:OperationalProcess"
+              id="669a4b93-b61a-4f28-8d63-6f53278a2c7c" name="Operate Safely">
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="f0739542-11b1-4868-9be8-d140380fb387" involved="#7a53877c-d1b0-4cc8-b491-b5a90617e2f9"
+                source="#79b60cdb-1a0b-43ff-92a3-8b7f9b9cd072" target="#a9ab48e3-9480-46c7-ba88-1dea77ce36c8"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="a9ab48e3-9480-46c7-ba88-1dea77ce36c8" involved="#b788c035-ac84-4115-9e6d-53c2505d9dea"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="79b60cdb-1a0b-43ff-92a3-8b7f9b9cd072" involved="#d4e61441-5a8f-47d4-bc43-31e59d896bf5"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="bb37bc39-4cdf-4cd2-b05f-bd121a8cd3a0" involved="#d7f6ac1c-df2c-4f0d-bb83-75ea1598f5b9"
+                source="#a9ab48e3-9480-46c7-ba88-1dea77ce36c8" target="#b8982ed0-de96-42b9-aedb-01c6f6d29282"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="b8982ed0-de96-42b9-aedb-01c6f6d29282" involved="#30d58150-a1d2-405b-89d1-9cae77c5590d"/>
+          </ownedFunctionalChains>
           <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
               id="30d58150-a1d2-405b-89d1-9cae77c5590d" name="Choose and request the serving"
               description="The drinker decides the variety, amount and strength of the serving and asks for it. Supports: Tailor the serving to the occasion; Prepare a serving of hot coffee on demand. Draft: NOTE-0007."/>
@@ -343,6 +358,8 @@
           <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
               id="681f2ab8-c54c-499f-8e8b-118e4b8d0ddc" name="Provide electrical power"
               description="The utilities supply provides electrical power. Supports: Make the equipment ready for use; Return to readiness after idle. Draft: NOTE-0007."/>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
+              id="b788c035-ac84-4115-9e6d-53c2505d9dea" name="Operate Safely "/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
               id="8fbb88f5-ac07-4fb8-9279-98fbbe208fa1" name="Prepare a serving of coffee"
               description="The drinker&amp;#x27;s request for a serving. Draft: NOTE-0007, process PR1."
@@ -465,6 +482,15 @@
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
               id="c2064719-97a4-469c-8846-7c2373dabe87" name="Heat Command" description="&lt;p>Heat Command causes the water to begin heating again after the system had been in reduce energy due to being idle.&lt;/p>&#xA;"
               target="#a6b8ba51-8c1c-40e1-9e3a-c9c04c3f90ad" source="#195532e2-518e-41ec-9383-3c1b756bcd78"/>
+          <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
+              id="7a53877c-d1b0-4cc8-b491-b5a90617e2f9" name="Interaction 30" target="#b788c035-ac84-4115-9e6d-53c2505d9dea"
+              source="#d4e61441-5a8f-47d4-bc43-31e59d896bf5"/>
+          <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
+              id="d7f6ac1c-df2c-4f0d-bb83-75ea1598f5b9" name="Interaction 31" target="#30d58150-a1d2-405b-89d1-9cae77c5590d"
+              source="#b788c035-ac84-4115-9e6d-53c2505d9dea"/>
+          <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
+              id="1a90b941-d134-4872-b49b-ee8d480c9d30" name="Interaction 32" target="#b788c035-ac84-4115-9e6d-53c2505d9dea"
+              source="#ea71ea52-cb34-46f2-bace-1f74757004e7"/>
         </ownedOperationalActivities>
       </ownedFunctionPkg>
       <ownedAbstractCapabilityPkg xsi:type="org.polarsys.capella.core.data.oa:OperationalCapabilityPkg"
@@ -479,11 +505,14 @@
               id="bb859874-b3e6-4fbe-a566-1c3b88898584" ReqIFLongName="Satisfy" source="#b9407bbc-98fa-4479-bdf4-7d82b519bcd8"
               target="#c9d15656-7110-46c0-91bc-c8120aaa9ac0"/>
           <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
-              id="5c46012b-2a15-440b-9576-4b9d5b50a88e" source="#b9407bbc-98fa-4479-bdf4-7d82b519bcd8"
+              id="5c46012b-2a15-440b-9576-4b9d5b50a88e" ReqIFLongName="Satisfy" source="#b9407bbc-98fa-4479-bdf4-7d82b519bcd8"
               target="#6ab84657-c61b-414c-b652-78ba6a97f022"/>
           <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
-              id="d8ad4671-73c2-4851-b7bd-55c5a5545251" source="#b9407bbc-98fa-4479-bdf4-7d82b519bcd8"
+              id="d8ad4671-73c2-4851-b7bd-55c5a5545251" ReqIFLongName="Satisfy" source="#b9407bbc-98fa-4479-bdf4-7d82b519bcd8"
               target="#b5be317d-2622-4779-ad3c-c9e1bb459b89"/>
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="39c0af79-2188-4819-abbb-298b13c84656" ReqIFLongName="Satisfy" source="#b9407bbc-98fa-4479-bdf4-7d82b519bcd8"
+              target="#ff85fdf8-2640-4cb6-bae0-feeabda496f5"/>
           <ownedFunctionalChainAbstractCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.interaction:FunctionalChainAbstractCapabilityInvolvement"
               id="96933d67-8053-48ac-b636-53282bd84c23" involved="#de06b2ea-91b3-4235-99ba-ae41900d2db5"/>
           <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
@@ -524,7 +553,7 @@
               id="9452e840-688b-40e4-91ac-0b5c489cfb24" ReqIFLongName="Satisfy" source="#74ad58bb-90ae-4017-99ae-f41510b8681b"
               target="#f34532ba-3bb1-42ce-8e8d-f972852a1f66"/>
           <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
-              id="433ef4af-8822-4201-9039-870e39dfb149" source="#74ad58bb-90ae-4017-99ae-f41510b8681b"
+              id="433ef4af-8822-4201-9039-870e39dfb149" ReqIFLongName="Satisfy" source="#74ad58bb-90ae-4017-99ae-f41510b8681b"
               target="#3db696ec-8102-463c-a714-5fdfcace19b2"/>
           <ownedFunctionalChainAbstractCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.interaction:FunctionalChainAbstractCapabilityInvolvement"
               id="2ae07ef4-62e3-4791-b925-a86d587f1866" involved="#53b4edf5-32ba-4011-8fa0-1e5674af37c2"/>
@@ -576,7 +605,7 @@
               id="56eb2243-e282-4b37-a684-4cee3f96d440" ReqIFLongName="Satisfy" source="#371f5f4d-b390-4b68-9a48-cb5a8bb5a6de"
               target="#88b90f2f-0f33-4841-beae-3f839583471a"/>
           <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
-              id="130775a6-1fc9-4d4b-97c4-85bfe6136ace" source="#371f5f4d-b390-4b68-9a48-cb5a8bb5a6de"
+              id="130775a6-1fc9-4d4b-97c4-85bfe6136ace" ReqIFLongName="Satisfy" source="#371f5f4d-b390-4b68-9a48-cb5a8bb5a6de"
               target="#d3a7b156-986c-43e0-b9df-019d4ba8a963"/>
           <ownedAbstractFunctionAbstractCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.interaction:AbstractFunctionAbstractCapabilityInvolvement"
               id="941a3f31-877d-4852-8d77-0d6c4500d6db" involved="#b19c58f6-5bf3-425f-99f3-f519de54930b"/>
@@ -654,8 +683,8 @@
         <ownedOperationalCapabilities xsi:type="org.polarsys.capella.core.data.oa:OperationalCapability"
             id="cecc4011-9128-4234-a027-4c8e71121ec7" name="Operate safely around heat, electricity and sharp parts"
             description="Need served: safe everyday use. Drivers: none. May become a cross-cutting constraint when tuning. Draft: NOTE-0002 revision 2, capability 11.">
-          <ownedAbstractFunctionAbstractCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.interaction:AbstractFunctionAbstractCapabilityInvolvement"
-              id="7fe38de3-5f83-47b2-b83a-a68f4c550935" involved="#d4e61441-5a8f-47d4-bc43-31e59d896bf5"/>
+          <ownedFunctionalChainAbstractCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.interaction:FunctionalChainAbstractCapabilityInvolvement"
+              id="3c884211-d8ce-4148-8bb7-351578298b83" involved="#669a4b93-b61a-4f28-8d63-6f53278a2c7c"/>
           <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
               id="c2f538a4-a381-4186-a737-d232754f0ce4" involved="#689a685b-ebfd-4b53-bc72-e55c5727210d"/>
           <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
@@ -768,6 +797,9 @@
               sourceElement="#689a685b-ebfd-4b53-bc72-e55c5727210d"/>
           <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
               id="978b9eff-a56e-4a2a-bc28-adaf909e4a4c" targetElement="#75662e78-eaa8-415d-97f2-0c7ee41ae8f8"
+              sourceElement="#689a685b-ebfd-4b53-bc72-e55c5727210d"/>
+          <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
+              id="19587b71-8e6b-457f-b3f2-8407e16f6e39" targetElement="#b788c035-ac84-4115-9e6d-53c2505d9dea"
               sourceElement="#689a685b-ebfd-4b53-bc72-e55c5727210d"/>
         </ownedEntities>
         <ownedEntities xsi:type="org.polarsys.capella.core.data.oa:Entity" id="65342e93-d242-4b83-8a78-cffa08d58b16"
