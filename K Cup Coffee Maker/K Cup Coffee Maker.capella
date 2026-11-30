@@ -14,6 +14,7 @@
     xmlns:org.polarsys.capella.core.data.information="http://www.polarsys.org/capella/core/information/6.0.0"
     xmlns:org.polarsys.capella.core.data.information.datatype="http://www.polarsys.org/capella/core/information/datatype/6.0.0"
     xmlns:org.polarsys.capella.core.data.information.datavalue="http://www.polarsys.org/capella/core/information/datavalue/6.0.0"
+    xmlns:org.polarsys.capella.core.data.interaction="http://www.polarsys.org/capella/core/interaction/6.0.0"
     xmlns:org.polarsys.capella.core.data.la="http://www.polarsys.org/capella/core/la/6.0.0"
     xmlns:org.polarsys.capella.core.data.oa="http://www.polarsys.org/capella/core/oa/6.0.0"
     xmlns:org.polarsys.capella.core.data.pa="http://www.polarsys.org/capella/core/pa/6.0.0"
@@ -115,210 +116,355 @@
           id="c1828807-9016-4c85-9c6c-7b1429f20cd6" name="Operational Activities">
         <ownedOperationalActivities xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
             id="e390c4f0-b08f-4c51-92f6-1a0af895226e" name="Root Operational Activity">
+          <ownedFunctionalChains xsi:type="org.polarsys.capella.core.data.oa:OperationalProcess"
+              id="de06b2ea-91b3-4235-99ba-ae41900d2db5" name="Prepare a Serving of Coffee">
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="41e31a41-abbd-4fe4-819c-ef4f861c86b3" involved="#8fbb88f5-ac07-4fb8-9279-98fbbe208fa1"
+                source="#d968e1b9-4790-4e80-9669-5b40224b1d02" target="#b50275da-d351-4c7b-9826-08a37ea855d1"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="b50275da-d351-4c7b-9826-08a37ea855d1" involved="#50291089-5a75-4ef2-ad24-d800694b4a32"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="d968e1b9-4790-4e80-9669-5b40224b1d02" involved="#30d58150-a1d2-405b-89d1-9cae77c5590d"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="74858999-04ed-48ec-add8-8b1216194dae" involved="#3beb58ed-d5dd-4d19-97fb-0ba724c912d3"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="66a5c7fb-fcc8-440f-97ab-aa1b1928e121" involved="#bdc541f1-e8a1-4fc1-aed4-ea3d63fd61e8"
+                source="#b50275da-d351-4c7b-9826-08a37ea855d1" target="#74858999-04ed-48ec-add8-8b1216194dae"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="324bce7a-1822-4ad3-aa40-c3a2493e113f" involved="#e654e7c5-fe06-42fc-b201-8d92a95b9565"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="87b349d0-871b-4403-b642-cbf521d4e89c" involved="#e589d080-cb87-4a92-aba5-2a968f0a9aac"
+                source="#324bce7a-1822-4ad3-aa40-c3a2493e113f" target="#74858999-04ed-48ec-add8-8b1216194dae"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="f33fa08e-72a3-4cfa-9f7d-e0605262a20a" involved="#03ed2682-ac97-4d85-98e1-8d33ff783d95"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="1a8bf2cb-2a5f-435b-aaf0-35888ed0f166" involved="#e6a3dd4b-6449-4e63-ac13-8c20a11298ab"
+                source="#74858999-04ed-48ec-add8-8b1216194dae" target="#f33fa08e-72a3-4cfa-9f7d-e0605262a20a"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="ebf5fdba-0ab5-40bb-bd2b-c4b55061ce4a" involved="#598b1745-4e7a-4128-9c5b-f6cdab9e9d16"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="72274d83-4019-4f5b-b2d0-d05ac488e8d1" involved="#3d4e1940-797a-4a80-aecb-6ad2a75522ed"
+                source="#f33fa08e-72a3-4cfa-9f7d-e0605262a20a" target="#ebf5fdba-0ab5-40bb-bd2b-c4b55061ce4a"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="92b7c786-96c9-48a3-beae-0fc9c23e6741" involved="#a6b8ba51-8c1c-40e1-9e3a-c9c04c3f90ad"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="8cae634a-3aa5-40ca-bb01-199b802ff8cc" involved="#7321f89d-1a46-457a-a185-8ad819829fbd"
+                source="#92b7c786-96c9-48a3-beae-0fc9c23e6741" target="#f33fa08e-72a3-4cfa-9f7d-e0605262a20a"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="0384d0e5-0749-4b97-9d87-80b34042f7dd" involved="#681f2ab8-c54c-499f-8e8b-118e4b8d0ddc"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="4e5b003f-3b2b-4550-9490-a665beb2ac99" involved="#83638ec8-0de3-4e1e-a96d-f1d9584d032b"
+                source="#0384d0e5-0749-4b97-9d87-80b34042f7dd" target="#92b7c786-96c9-48a3-beae-0fc9c23e6741"/>
+          </ownedFunctionalChains>
+          <ownedFunctionalChains xsi:type="org.polarsys.capella.core.data.oa:OperationalProcess"
+              id="53b4edf5-32ba-4011-8fa0-1e5674af37c2" name="Obtain and load coffee supplies">
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="f48d56c2-364a-4abf-84ed-7dbafbaaa7b0" involved="#a5df38d4-66b5-421d-b5a4-db73d97654b3"
+                source="#fe4d31c5-47fb-447b-8235-70af6acc4998" target="#b0dc2a22-07c3-43ea-bbb2-551a3e23e59e"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="b0dc2a22-07c3-43ea-bbb2-551a3e23e59e" involved="#2b8cb2b3-6ab5-48ae-a89c-e8247bbc5c2f"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="fe4d31c5-47fb-447b-8235-70af6acc4998" involved="#a6487ed3-4bca-42ff-b53e-776544565ec1"/>
+          </ownedFunctionalChains>
+          <ownedFunctionalChains xsi:type="org.polarsys.capella.core.data.oa:OperationalProcess"
+              id="dfef492c-1e2a-48d9-aabb-0d8d3b540bad" name="Keep the equipment supplied with water">
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="acdf35b8-ff02-4843-bda4-41e2f5929fc6" involved="#9d016659-b1d6-4ebd-8023-b52fd278e7e3"
+                source="#64c264a6-f001-40c2-8a86-abcf35f7602f" target="#8f26e0da-5b70-482f-ab02-1b2343ab58c0"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="8f26e0da-5b70-482f-ab02-1b2343ab58c0" involved="#1a16e831-c317-4713-8c89-fd17c259ba4f"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="64c264a6-f001-40c2-8a86-abcf35f7602f" involved="#c23099be-e5f7-48d4-83ca-54c6bfc11127"/>
+          </ownedFunctionalChains>
+          <ownedFunctionalChains xsi:type="org.polarsys.capella.core.data.oa:OperationalProcess"
+              id="9090f476-841a-4cd4-b594-5dcd4b222a60" name="Contain Spills and Drips">
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="a5228355-f7c6-41b8-9225-4f3b628a5f59" involved="#e4f1b527-4b7a-4719-8bc8-97b49b8458e1"
+                source="#6831aada-3326-48b0-abb9-cf18d003ce2a" target="#45048b16-84de-4d70-a30b-385271c980d6"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="45048b16-84de-4d70-a30b-385271c980d6" involved="#d02985a7-d179-4af8-b5e2-bc1847890fe2"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="6831aada-3326-48b0-abb9-cf18d003ce2a" involved="#0e59860f-8f28-480f-a63f-17ead380e7a4"/>
+          </ownedFunctionalChains>
+          <ownedFunctionalChains xsi:type="org.polarsys.capella.core.data.oa:OperationalProcess"
+              id="5e1d3f9e-65f5-4351-b7ae-cb1a0926ba03" name="Dispose of used coffee supplies">
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="b8c62c16-acb4-420b-aa37-d1dbeef14a03" involved="#8434e18f-3f32-45cd-8238-3203961c64c8"
+                source="#c01b50f0-3b5b-4c3a-8725-c0f111a03612" target="#67a0af15-bb95-4bd7-9849-7d616ebc0b9d"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="67a0af15-bb95-4bd7-9849-7d616ebc0b9d" involved="#9337eee7-e243-4d2e-9a11-bc4faccaab67"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="c01b50f0-3b5b-4c3a-8725-c0f111a03612" involved="#ffa75148-3e8a-4e74-b0a5-2f128d970d69"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="92a79ce7-e8f5-4db3-aac2-025695e499a1" involved="#27ff9e7b-7957-41d1-8623-e0c4f1ba2112"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="1cd90142-983f-43bd-a58c-bcf5e11c7d92" involved="#9b09941f-8821-420b-9a73-556861ea8c7e"
+                source="#67a0af15-bb95-4bd7-9849-7d616ebc0b9d" target="#92a79ce7-e8f5-4db3-aac2-025695e499a1"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="f9ad911f-7f96-4f91-8f6e-2860637b59e6" involved="#0ab157a6-b616-492e-aead-250495ec353f"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="4fdedd3d-e487-4383-b3a8-5e38d0da568d" involved="#8be09181-df60-425a-8d0b-b29c36b7610b"
+                source="#92a79ce7-e8f5-4db3-aac2-025695e499a1" target="#f9ad911f-7f96-4f91-8f6e-2860637b59e6"/>
+          </ownedFunctionalChains>
+          <ownedFunctionalChains xsi:type="org.polarsys.capella.core.data.oa:OperationalProcess"
+              id="745de158-89c4-4aef-98d9-7a731044bbc9" name="Return to Readiness After Idkle">
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="ddffec79-75b0-4eb0-967e-63917f3b2cce" involved="#26d1f688-11a3-42bf-bea5-d2748a06f904"
+                source="#d7e29de4-fd3c-4a89-9b83-340b7812c00f" target="#c3cbcd92-fc19-46af-8134-197cbcb0fade"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="c3cbcd92-fc19-46af-8134-197cbcb0fade" involved="#195532e2-518e-41ec-9383-3c1b756bcd78"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="d7e29de4-fd3c-4a89-9b83-340b7812c00f" involved="#50291089-5a75-4ef2-ad24-d800694b4a32"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="0e39752d-b6be-49d2-b07f-3bf9239da064" involved="#40e1e589-ddcf-451b-a345-11592702cb82"
+                source="#c3cbcd92-fc19-46af-8134-197cbcb0fade" target="#6b2c067d-b4e0-47e4-98f0-0c96af2cd382"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="6b2c067d-b4e0-47e4-98f0-0c96af2cd382" involved="#a949c5be-e801-4d2c-82ea-b444173f4515"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="2f4c779a-7777-4580-8ed3-95ed7563608f" involved="#f4f7554d-067f-4842-952f-35928f193f97"
+                source="#6b2c067d-b4e0-47e4-98f0-0c96af2cd382" target="#5229fb36-47f1-4412-a74d-a99765e7817b"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="5229fb36-47f1-4412-a74d-a99765e7817b" involved="#ea71ea52-cb34-46f2-bace-1f74757004e7"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="15c7f34a-2040-4b92-90ad-dd4cb44c0085" involved="#a6b8ba51-8c1c-40e1-9e3a-c9c04c3f90ad"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="0a1887a4-39b2-4749-b919-ed52e1eeb0d4" involved="#c2064719-97a4-469c-8846-7c2373dabe87"
+                source="#c3cbcd92-fc19-46af-8134-197cbcb0fade" target="#15c7f34a-2040-4b92-90ad-dd4cb44c0085"/>
+          </ownedFunctionalChains>
+          <ownedFunctionalChains xsi:type="org.polarsys.capella.core.data.oa:OperationalProcess"
+              id="748d2267-a862-4c05-a46d-58648fb073e5" name="Keep the Equipment Clean and performing">
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="33109535-5f88-4ddb-a3af-52d03b5cae76" involved="#7304716e-9076-4990-978e-e66f753ed28e"
+                source="#a4e74815-7ee2-4c54-a566-21ce1b889cb2" target="#fc858611-9d8d-4e7d-95bb-c252aabef020"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="fc858611-9d8d-4e7d-95bb-c252aabef020" involved="#663e61ea-21e1-402c-8b36-126a71362da1"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="a4e74815-7ee2-4c54-a566-21ce1b889cb2" involved="#1a16e831-c317-4713-8c89-fd17c259ba4f"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="bf791b32-5e22-46f1-891e-5a4c66c95d07" involved="#d21fe10f-34b9-489d-b87d-30632c75b7ce"
+                source="#b9014018-bebb-4600-8919-5f0224b6385a" target="#fc858611-9d8d-4e7d-95bb-c252aabef020"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="b9014018-bebb-4600-8919-5f0224b6385a" involved="#ea71ea52-cb34-46f2-bace-1f74757004e7"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="39580624-61e3-4b52-a0d9-fc36e5bb6fdc" involved="#65fae332-e731-4cfc-a40b-fcc911dbdf43"
+                source="#fc858611-9d8d-4e7d-95bb-c252aabef020" target="#f7ddd6a6-16b6-49db-a5f2-98043c68588b"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="f7ddd6a6-16b6-49db-a5f2-98043c68588b" involved="#27ff9e7b-7957-41d1-8623-e0c4f1ba2112"/>
+          </ownedFunctionalChains>
+          <ownedFunctionalChains xsi:type="org.polarsys.capella.core.data.oa:OperationalProcess"
+              id="5c7c2577-4efa-47e0-9a93-2feb3ab4fe92" name="Store. move and obtain support or replacement parts">
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="80b855cd-39fc-466e-9c10-1a7e62a78a1d" involved="#aa536459-eddd-44ee-b143-a572a343a905"
+                source="#73d68363-f408-49e4-a974-83adc4447365" target="#1cd4f673-51a3-4f2a-a5ad-65ebf45f1817"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="1cd4f673-51a3-4f2a-a5ad-65ebf45f1817" involved="#d4e61441-5a8f-47d4-bc43-31e59d896bf5"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="73d68363-f408-49e4-a974-83adc4447365" involved="#75662e78-eaa8-415d-97f2-0c7ee41ae8f8"/>
+          </ownedFunctionalChains>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
+              id="30d58150-a1d2-405b-89d1-9cae77c5590d" name="Choose and request the serving"
+              description="The drinker decides the variety, amount and strength of the serving and asks for it. Supports: Tailor the serving to the occasion; Prepare a serving of hot coffee on demand. Draft: NOTE-0007."/>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
+              id="2b8cb2b3-6ab5-48ae-a89c-e8247bbc5c2f" name="Obtain coffee supplies"
+              description="The drinker gets ready-to-use coffee supplies from the supply chain. Supports: Obtain ready-to-use coffee supplies in variety. Draft: NOTE-0007."/>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
+              id="e654e7c5-fe06-42fc-b201-8d92a95b9565" name="Load coffee supplies"
+              description="The drinker places the coffee supplies where the equipment can use them. Supports: Prepare a serving of hot coffee on demand. Draft: NOTE-0007."/>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
+              id="598b1745-4e7a-4128-9c5b-f6cdab9e9d16" name="Collect and enjoy the served coffee"
+              description="The drinker takes the served coffee and drinks it. Supports: Prepare a serving of hot coffee on demand. Draft: NOTE-0007."/>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
+              id="ffa75148-3e8a-4e74-b0a5-2f128d970d69" name="Remove used coffee remains and packaging"
+              description="The drinker takes out what is left after a serving. Supports: Dispose of used coffee remains and packaging without mess. Draft: NOTE-0007."/>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
+              id="9337eee7-e243-4d2e-9a11-bc4faccaab67" name="Hand over discards for recovery or disposal"
+              description="The drinker passes the used coffee remains and packaging on to waste handling. Supports: Dispose of used coffee remains and packaging without mess. Draft: NOTE-0007."/>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
+              id="d02985a7-d179-4af8-b5e2-bc1847890fe2" name="Clear spills and drips"
+              description="The drinker clears whatever the equipment has captured. Supports: Contain and clear spills and drips. Draft: NOTE-0007."/>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
+              id="1a16e831-c317-4713-8c89-fd17c259ba4f" name="Supply water to the equipment"
+              description="The drinker provides the water the equipment needs. Supports: Keep the equipment supplied with water. Draft: NOTE-0007."/>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
+              id="b19c58f6-5bf3-425f-99f3-f519de54930b" name="Prepare the equipment for use"
+              description="The drinker gets the equipment ready for first use or after storage. Supports: Make the equipment ready for use. Draft: NOTE-0007."/>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
+              id="ea71ea52-cb34-46f2-bace-1f74757004e7" name="Check equipment status"
+              description="The drinker looks at what the equipment indicates about its state. Supports: Make the equipment ready for use; Keep the equipment supplied with water. Draft: NOTE-0007."/>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
+              id="663e61ea-21e1-402c-8b36-126a71362da1" name="Maintain the equipment"
+              description="The drinker carries out routine cleaning and descaling. Supports: Keep the equipment clean and performing. Draft: NOTE-0007."/>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
+              id="bafc5e5a-adde-495a-abee-d24fad6f1f51" name="Store or move the equipment"
+              description="The drinker stores or moves the equipment between uses. Supports: Store, move, and obtain support or replacement parts. Draft: NOTE-0007."/>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
+              id="75662e78-eaa8-415d-97f2-0c7ee41ae8f8" name="Request support or replacement parts"
+              description="The drinker asks for guidance, replacement parts or warranty service. Supports: Store, move, and obtain support or replacement parts. Draft: NOTE-0007."/>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
+              id="50291089-5a75-4ef2-ad24-d800694b4a32" name="Receive the serving request"
+              description="The equipment accepts the drinker&amp;#x27;s request for a serving. Supports: Prepare a serving of hot coffee on demand. Draft: NOTE-0007."/>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
+              id="a6b8ba51-8c1c-40e1-9e3a-c9c04c3f90ad" name="Condition the water"
+              description="The equipment brings the water to the condition needed for the serving. Supports: Prepare a serving of hot coffee on demand. Draft: NOTE-0007."/>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
+              id="3beb58ed-d5dd-4d19-97fb-0ba724c912d3" name="Prepare the serving"
+              description="The equipment combines the coffee supplies and conditioned water into the serving, to the selected amount and strength. Supports: Prepare a serving of hot coffee on demand; Tailor the serving to the occasion. Draft: NOTE-0007."/>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
+              id="03ed2682-ac97-4d85-98e1-8d33ff783d95" name="Deliver the served coffee"
+              description="The equipment delivers the served coffee into the drinker&amp;#x27;s vessel. Supports: Prepare a serving of hot coffee on demand. Draft: NOTE-0007."/>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
+              id="0e59860f-8f28-480f-a63f-17ead380e7a4" name="Capture spills and drips"
+              description="The equipment captures what spills or drips. Supports: Contain and clear spills and drips. Draft: NOTE-0007."/>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
+              id="a949c5be-e801-4d2c-82ea-b444173f4515" name="Indicate equipment status"
+              description="The equipment shows its state to the drinker. Supports: Make the equipment ready for use; Keep the equipment supplied with water. Draft: NOTE-0007."/>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
+              id="f8fd7075-f86d-4a56-83c3-ee06d015f2d5" name="Reduce energy use when idle"
+              description="The equipment lowers its energy use when it is not in use. Supports: Return to readiness after idle. Draft: NOTE-0007."/>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
+              id="195532e2-518e-41ec-9383-3c1b756bcd78" name="Return to ready state"
+              description="The equipment returns to its ready state when needed. Supports: Return to readiness after idle. Draft: NOTE-0007."/>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
+              id="a6487ed3-4bca-42ff-b53e-776544565ec1" name="Provide ready-to-use coffee supplies in variety"
+              description="The supply chain makes, packages, distributes and sells ready-to-use coffee supplies in several varieties. Supports: Obtain ready-to-use coffee supplies in variety. Draft: NOTE-0007."/>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
+              id="be45ec9c-9c13-48c3-8b57-e49b42434e6f" name="Mark packaging with disposal guidance"
+              description="The supply chain marks the packaging so the drinker knows how to dispose of it. Supports: Obtain ready-to-use coffee supplies in variety; Dispose of used coffee remains and packaging without mess. Draft: NOTE-0007 (assumed; expresses UR-G-02)."/>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
+              id="d4e61441-5a8f-47d4-bc43-31e59d896bf5" name="Provide guidance, parts and warranty service"
+              description="The manufacturer&amp;#x27;s support gives guidance, replacement parts and warranty service. Supports: Store, move, and obtain support or replacement parts. Draft: NOTE-0007."/>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
+              id="27ff9e7b-7957-41d1-8623-e0c4f1ba2112" name="Receive discards" description="Waste handling receives what the drinker discards. Supports: Dispose of used coffee remains and packaging without mess. Draft: NOTE-0007."/>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
+              id="0ab157a6-b616-492e-aead-250495ec353f" name="Route discards to recovery or disposal"
+              description="Waste handling routes discards to recycling, composting or disposal. Supports: Dispose of used coffee remains and packaging without mess. Draft: NOTE-0007."/>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
+              id="c23099be-e5f7-48d4-83ca-54c6bfc11127" name="Provide water" description="The utilities supply provides water. Supports: Keep the equipment supplied with water. Draft: NOTE-0007."/>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
+              id="681f2ab8-c54c-499f-8e8b-118e4b8d0ddc" name="Provide electrical power"
+              description="The utilities supply provides electrical power. Supports: Make the equipment ready for use; Return to readiness after idle. Draft: NOTE-0007."/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="8fbb88f5-ac07-4fb8-9279-98fbbe208fa1" description="The drinker&amp;#x27;s request for a serving. Draft: NOTE-0007, process PR1."
-              name="Serving request" source="#30d58150-a1d2-405b-89d1-9cae77c5590d"
-              target="#50291089-5a75-4ef2-ad24-d800694b4a32" exchangedItems="#d203b7b6-af1c-4c4e-a7ea-bf7ce4283676"/>
+              id="8fbb88f5-ac07-4fb8-9279-98fbbe208fa1" name="Prepare a serving of coffee"
+              description="The drinker&amp;#x27;s request for a serving. Draft: NOTE-0007, process PR1."
+              target="#50291089-5a75-4ef2-ad24-d800694b4a32" source="#30d58150-a1d2-405b-89d1-9cae77c5590d"
+              exchangedItems="#d203b7b6-af1c-4c4e-a7ea-bf7ce4283676"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="bdc541f1-e8a1-4fc1-aed4-ea3d63fd61e8" description="PR1. Passes the request on for preparation. Draft: NOTE-0007."
-              name="Serving request" source="#50291089-5a75-4ef2-ad24-d800694b4a32"
-              target="#3beb58ed-d5dd-4d19-97fb-0ba724c912d3" exchangedItems="#d203b7b6-af1c-4c4e-a7ea-bf7ce4283676"/>
+              id="bdc541f1-e8a1-4fc1-aed4-ea3d63fd61e8" name="Serving request" description="PR1. Passes the request on for preparation. Draft: NOTE-0007."
+              target="#3beb58ed-d5dd-4d19-97fb-0ba724c912d3" source="#50291089-5a75-4ef2-ad24-d800694b4a32"
+              exchangedItems="#d203b7b6-af1c-4c4e-a7ea-bf7ce4283676"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="e589d080-cb87-4a92-aba5-2a968f0a9aac" description="PR1. The loaded supplies go into the serving. Draft: NOTE-0007."
-              name="Coffee supplies" source="#e654e7c5-fe06-42fc-b201-8d92a95b9565"
-              target="#3beb58ed-d5dd-4d19-97fb-0ba724c912d3" exchangedItems="#34815d9c-1ce5-4f34-84ee-7e97a0717b40"/>
+              id="e589d080-cb87-4a92-aba5-2a968f0a9aac" name="Coffee supplies" description="PR1. The loaded supplies go into the serving. Draft: NOTE-0007."
+              target="#3beb58ed-d5dd-4d19-97fb-0ba724c912d3" source="#e654e7c5-fe06-42fc-b201-8d92a95b9565"
+              exchangedItems="#34815d9c-1ce5-4f34-84ee-7e97a0717b40"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="7321f89d-1a46-457a-a185-8ad819829fbd" description="PR1. Conditioned water goes into the serving. Draft: NOTE-0007."
-              name="Water" source="#a6b8ba51-8c1c-40e1-9e3a-c9c04c3f90ad" target="#3beb58ed-d5dd-4d19-97fb-0ba724c912d3"
+              id="7321f89d-1a46-457a-a185-8ad819829fbd" name="Water" description="PR1. Conditioned water goes into the serving. Draft: NOTE-0007."
+              target="#03ed2682-ac97-4d85-98e1-8d33ff783d95" source="#a6b8ba51-8c1c-40e1-9e3a-c9c04c3f90ad"
               exchangedItems="#0f9acb52-203f-4322-a968-e85ec8e9dd95"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="e6a3dd4b-6449-4e63-ac13-8c20a11298ab" description="PR1. The prepared coffee goes on for delivery. Draft: NOTE-0007."
-              name="Prepared coffee" source="#3beb58ed-d5dd-4d19-97fb-0ba724c912d3"
-              target="#03ed2682-ac97-4d85-98e1-8d33ff783d95" exchangedItems="#3f74b8c7-d2c3-4015-b234-a8af81f614ac"/>
+              id="e6a3dd4b-6449-4e63-ac13-8c20a11298ab" name="Prepared coffee" description="PR1. The prepared coffee goes on for delivery. Draft: NOTE-0007."
+              target="#03ed2682-ac97-4d85-98e1-8d33ff783d95" source="#3beb58ed-d5dd-4d19-97fb-0ba724c912d3"
+              exchangedItems="#3f74b8c7-d2c3-4015-b234-a8af81f614ac"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="3d4e1940-797a-4a80-aecb-6ad2a75522ed" description="PR1. The served coffee reaches the drinker. Serving temperature and strength apply here. Draft: NOTE-0007."
-              name="Served coffee" source="#03ed2682-ac97-4d85-98e1-8d33ff783d95"
-              target="#598b1745-4e7a-4128-9c5b-f6cdab9e9d16" exchangedItems="#2db6667c-f098-4269-a40c-1381ef0f2332"/>
+              id="3d4e1940-797a-4a80-aecb-6ad2a75522ed" name="Served coffee" description="PR1. The served coffee reaches the drinker. Serving temperature and strength apply here. Draft: NOTE-0007."
+              target="#598b1745-4e7a-4128-9c5b-f6cdab9e9d16" source="#03ed2682-ac97-4d85-98e1-8d33ff783d95"
+              exchangedItems="#2db6667c-f098-4269-a40c-1381ef0f2332"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="83638ec8-0de3-4e1e-a96d-f1d9584d032b" description="PR1. Power for conditioning the water. Draft: NOTE-0007."
-              name="Electrical power" source="#681f2ab8-c54c-499f-8e8b-118e4b8d0ddc"
-              target="#a6b8ba51-8c1c-40e1-9e3a-c9c04c3f90ad" exchangedItems="#00802451-859e-4891-965b-89a9c2dbf11e"/>
+              id="83638ec8-0de3-4e1e-a96d-f1d9584d032b" name="Electrical power" description="PR1. Power for conditioning the water. Draft: NOTE-0007."
+              target="#a6b8ba51-8c1c-40e1-9e3a-c9c04c3f90ad" source="#681f2ab8-c54c-499f-8e8b-118e4b8d0ddc"
+              exchangedItems="#00802451-859e-4891-965b-89a9c2dbf11e"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="a5df38d4-66b5-421d-b5a4-db73d97654b3" description="PR2. The supply chain provides supplies to the drinker. Draft: NOTE-0007."
-              name="Coffee supplies" source="#a6487ed3-4bca-42ff-b53e-776544565ec1"
-              target="#2b8cb2b3-6ab5-48ae-a89c-e8247bbc5c2f" exchangedItems="#34815d9c-1ce5-4f34-84ee-7e97a0717b40"/>
+              id="a5df38d4-66b5-421d-b5a4-db73d97654b3" name="Coffee supplies" description="PR2. The supply chain provides supplies to the drinker. Draft: NOTE-0007."
+              target="#2b8cb2b3-6ab5-48ae-a89c-e8247bbc5c2f" source="#a6487ed3-4bca-42ff-b53e-776544565ec1"
+              exchangedItems="#34815d9c-1ce5-4f34-84ee-7e97a0717b40"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="cc69342b-4639-4e5f-9fb3-aa4989f5b8e4" description="PR2. Obtained supplies are loaded for use. Draft: NOTE-0007."
-              name="Coffee supplies" source="#2b8cb2b3-6ab5-48ae-a89c-e8247bbc5c2f"
-              target="#e654e7c5-fe06-42fc-b201-8d92a95b9565" exchangedItems="#34815d9c-1ce5-4f34-84ee-7e97a0717b40"/>
+              id="cc69342b-4639-4e5f-9fb3-aa4989f5b8e4" name="Coffee supplies" description="PR2. Obtained supplies are loaded for use. Draft: NOTE-0007."
+              target="#e654e7c5-fe06-42fc-b201-8d92a95b9565" source="#2b8cb2b3-6ab5-48ae-a89c-e8247bbc5c2f"
+              exchangedItems="#34815d9c-1ce5-4f34-84ee-7e97a0717b40"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="8f606fb9-906b-4120-ac27-bc6f910a9608" description="PR2. Packaging marking tells the drinker how to dispose of it. Draft: NOTE-0007 (assumed)."
-              name="Disposal guidance" source="#be45ec9c-9c13-48c3-8b57-e49b42434e6f"
-              target="#9337eee7-e243-4d2e-9a11-bc4faccaab67" exchangedItems="#0f3d9465-6615-4baa-be24-2b7deaf66d90"/>
+              id="8f606fb9-906b-4120-ac27-bc6f910a9608" name="Disposal guidance" description="PR2. Packaging marking tells the drinker how to dispose of it. Draft: NOTE-0007 (assumed)."
+              target="#9337eee7-e243-4d2e-9a11-bc4faccaab67" source="#be45ec9c-9c13-48c3-8b57-e49b42434e6f"
+              exchangedItems="#0f3d9465-6615-4baa-be24-2b7deaf66d90"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="c1188056-2ce1-49a6-850e-1be396720f78" description="PR3. What is left after a serving is passed to the drinker. Draft: NOTE-0007."
-              name="Used coffee remains and packaging" source="#3beb58ed-d5dd-4d19-97fb-0ba724c912d3"
-              target="#ffa75148-3e8a-4e74-b0a5-2f128d970d69" exchangedItems="#f9c9a333-de23-4d0c-aa63-f870dad684ae"/>
+              id="c1188056-2ce1-49a6-850e-1be396720f78" name="Used coffee remains and packaging"
+              description="PR3. What is left after a serving is passed to the drinker. Draft: NOTE-0007."
+              target="#ffa75148-3e8a-4e74-b0a5-2f128d970d69" source="#3beb58ed-d5dd-4d19-97fb-0ba724c912d3"
+              exchangedItems="#f9c9a333-de23-4d0c-aa63-f870dad684ae"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="8434e18f-3f32-45cd-8238-3203961c64c8" description="PR3. Removed items are handed over. Draft: NOTE-0007."
-              name="Used coffee remains and packaging" source="#ffa75148-3e8a-4e74-b0a5-2f128d970d69"
-              target="#9337eee7-e243-4d2e-9a11-bc4faccaab67" exchangedItems="#f9c9a333-de23-4d0c-aa63-f870dad684ae"/>
+              id="8434e18f-3f32-45cd-8238-3203961c64c8" name="Used coffee remains and packaging"
+              description="PR3. Removed items are handed over. Draft: NOTE-0007."
+              target="#9337eee7-e243-4d2e-9a11-bc4faccaab67" source="#ffa75148-3e8a-4e74-b0a5-2f128d970d69"
+              exchangedItems="#f9c9a333-de23-4d0c-aa63-f870dad684ae"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="9b09941f-8821-420b-9a73-556861ea8c7e" description="PR3. The drinker hands discards to waste handling. Draft: NOTE-0007."
-              name="Used coffee remains and packaging" source="#9337eee7-e243-4d2e-9a11-bc4faccaab67"
-              target="#27ff9e7b-7957-41d1-8623-e0c4f1ba2112" exchangedItems="#f9c9a333-de23-4d0c-aa63-f870dad684ae"/>
+              id="9b09941f-8821-420b-9a73-556861ea8c7e" name="Used coffee remains and packaging"
+              description="PR3. The drinker hands discards to waste handling. Draft: NOTE-0007."
+              target="#27ff9e7b-7957-41d1-8623-e0c4f1ba2112" source="#9337eee7-e243-4d2e-9a11-bc4faccaab67"
+              exchangedItems="#f9c9a333-de23-4d0c-aa63-f870dad684ae"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="8be09181-df60-425a-8d0b-b29c36b7610b" description="PR3. Waste handling routes what it received. Draft: NOTE-0007."
-              name="Used coffee remains and packaging" source="#27ff9e7b-7957-41d1-8623-e0c4f1ba2112"
-              target="#0ab157a6-b616-492e-aead-250495ec353f" exchangedItems="#f9c9a333-de23-4d0c-aa63-f870dad684ae"/>
+              id="8be09181-df60-425a-8d0b-b29c36b7610b" name="Used coffee remains and packaging"
+              description="PR3. Waste handling routes what it received. Draft: NOTE-0007."
+              target="#0ab157a6-b616-492e-aead-250495ec353f" source="#27ff9e7b-7957-41d1-8623-e0c4f1ba2112"
+              exchangedItems="#f9c9a333-de23-4d0c-aa63-f870dad684ae"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="375874ba-5b54-4073-bac1-1ec433ae8da2" description="PR4. Spills and drips from delivery are captured. Draft: NOTE-0007."
-              name="Spills and drips" source="#03ed2682-ac97-4d85-98e1-8d33ff783d95"
-              target="#0e59860f-8f28-480f-a63f-17ead380e7a4" exchangedItems="#467474d1-00f7-4432-b348-a8cec71cac6c"/>
+              id="375874ba-5b54-4073-bac1-1ec433ae8da2" name="Spills and drips" description="PR4. Spills and drips from delivery are captured. Draft: NOTE-0007."
+              target="#0e59860f-8f28-480f-a63f-17ead380e7a4" source="#03ed2682-ac97-4d85-98e1-8d33ff783d95"
+              exchangedItems="#467474d1-00f7-4432-b348-a8cec71cac6c"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="e4f1b527-4b7a-4719-8bc8-97b49b8458e1" description="PR4. The drinker clears what was captured. Draft: NOTE-0007."
-              name="Spills and drips" source="#0e59860f-8f28-480f-a63f-17ead380e7a4"
-              target="#d02985a7-d179-4af8-b5e2-bc1847890fe2" exchangedItems="#467474d1-00f7-4432-b348-a8cec71cac6c"/>
+              id="e4f1b527-4b7a-4719-8bc8-97b49b8458e1" name="Spills and drips" description="PR4. The drinker clears what was captured. Draft: NOTE-0007."
+              target="#d02985a7-d179-4af8-b5e2-bc1847890fe2" source="#0e59860f-8f28-480f-a63f-17ead380e7a4"
+              exchangedItems="#467474d1-00f7-4432-b348-a8cec71cac6c"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="9d016659-b1d6-4ebd-8023-b52fd278e7e3" description="PR5. The utilities supply provides water to the drinker. Draft: NOTE-0007."
-              name="Water" source="#c23099be-e5f7-48d4-83ca-54c6bfc11127" target="#1a16e831-c317-4713-8c89-fd17c259ba4f"
+              id="9d016659-b1d6-4ebd-8023-b52fd278e7e3" name="Water" description="PR5. The utilities supply provides water to the drinker. Draft: NOTE-0007."
+              target="#1a16e831-c317-4713-8c89-fd17c259ba4f" source="#c23099be-e5f7-48d4-83ca-54c6bfc11127"
               exchangedItems="#0f9acb52-203f-4322-a968-e85ec8e9dd95"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="77ff7585-0710-4831-a6cf-5a5c892917cf" description="PR5. The drinker supplies water to the equipment. Draft: NOTE-0007."
-              name="Water" source="#1a16e831-c317-4713-8c89-fd17c259ba4f" target="#a6b8ba51-8c1c-40e1-9e3a-c9c04c3f90ad"
+              id="77ff7585-0710-4831-a6cf-5a5c892917cf" name="Water" description="PR5. The drinker supplies water to the equipment. Draft: NOTE-0007."
+              target="#a6b8ba51-8c1c-40e1-9e3a-c9c04c3f90ad" source="#1a16e831-c317-4713-8c89-fd17c259ba4f"
               exchangedItems="#0f9acb52-203f-4322-a968-e85ec8e9dd95"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="f4f7554d-067f-4842-952f-35928f193f97" description="PR5. The equipment shows its state to the drinker. Draft: NOTE-0007."
-              name="Equipment status" source="#a949c5be-e801-4d2c-82ea-b444173f4515"
-              target="#ea71ea52-cb34-46f2-bace-1f74757004e7" exchangedItems="#88002060-fd8d-44e5-a32b-1691d5d21fac"/>
+              id="f4f7554d-067f-4842-952f-35928f193f97" name="Equipment status" description="PR5. The equipment shows its state to the drinker. Draft: NOTE-0007."
+              target="#ea71ea52-cb34-46f2-bace-1f74757004e7" source="#a949c5be-e801-4d2c-82ea-b444173f4515"
+              exchangedItems="#88002060-fd8d-44e5-a32b-1691d5d21fac"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="8590bdea-e2ab-4fe6-a186-29576719ccbe" description="PR6. Power while the equipment is idle. Draft: NOTE-0007."
-              name="Electrical power" source="#681f2ab8-c54c-499f-8e8b-118e4b8d0ddc"
-              target="#f8fd7075-f86d-4a56-83c3-ee06d015f2d5" exchangedItems="#00802451-859e-4891-965b-89a9c2dbf11e"/>
+              id="8590bdea-e2ab-4fe6-a186-29576719ccbe" name="Electrical power" description="PR6. Power while the equipment is idle. Draft: NOTE-0007."
+              target="#f8fd7075-f86d-4a56-83c3-ee06d015f2d5" source="#681f2ab8-c54c-499f-8e8b-118e4b8d0ddc"
+              exchangedItems="#00802451-859e-4891-965b-89a9c2dbf11e"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="ddacf8c8-6196-4977-867b-75e6de5b7cb8" description="PR6. Water for set-up. Draft: NOTE-0007."
-              name="Water" source="#1a16e831-c317-4713-8c89-fd17c259ba4f" target="#b19c58f6-5bf3-425f-99f3-f519de54930b"
+              id="87f81702-452e-46c8-a67e-f04f26f3aa02" name="Equipment status" description="PR6. The idle state is carried into the return to ready. Draft: NOTE-0007."
+              target="#195532e2-518e-41ec-9383-3c1b756bcd78" source="#f8fd7075-f86d-4a56-83c3-ee06d015f2d5"
+              exchangedItems="#88002060-fd8d-44e5-a32b-1691d5d21fac"/>
+          <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
+              id="26d1f688-11a3-42bf-bea5-d2748a06f904" name="Serving request" description="PR6. A request received while idle returns the equipment to ready. Draft: NOTE-0007."
+              target="#195532e2-518e-41ec-9383-3c1b756bcd78" source="#50291089-5a75-4ef2-ad24-d800694b4a32"
+              exchangedItems="#d203b7b6-af1c-4c4e-a7ea-bf7ce4283676"/>
+          <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
+              id="40e1e589-ddcf-451b-a345-11592702cb82" name="Equipment status" description="PR6. The equipment shows that it is ready. Draft: NOTE-0007."
+              target="#a949c5be-e801-4d2c-82ea-b444173f4515" source="#195532e2-518e-41ec-9383-3c1b756bcd78"
+              exchangedItems="#88002060-fd8d-44e5-a32b-1691d5d21fac"/>
+          <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
+              id="d21fe10f-34b9-489d-b87d-30632c75b7ce" name="Equipment status" description="PR7. The drinker acts on the indicated status. Draft: NOTE-0007."
+              target="#663e61ea-21e1-402c-8b36-126a71362da1" source="#ea71ea52-cb34-46f2-bace-1f74757004e7"
+              exchangedItems="#88002060-fd8d-44e5-a32b-1691d5d21fac"/>
+          <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
+              id="7304716e-9076-4990-978e-e66f753ed28e" name="Water" description="PR7. Water used for cleaning and descaling. Draft: NOTE-0007."
+              target="#663e61ea-21e1-402c-8b36-126a71362da1" source="#1a16e831-c317-4713-8c89-fd17c259ba4f"
               exchangedItems="#0f9acb52-203f-4322-a968-e85ec8e9dd95"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="a734e961-bd0d-49f1-a78a-ddfd64bac582" description="PR6. Water used when preparing the equipment goes to the equipment. Draft: NOTE-0007."
-              name="Water" source="#b19c58f6-5bf3-425f-99f3-f519de54930b" target="#a6b8ba51-8c1c-40e1-9e3a-c9c04c3f90ad"
-              exchangedItems="#0f9acb52-203f-4322-a968-e85ec8e9dd95"/>
+              id="65fae332-e731-4cfc-a40b-fcc911dbdf43" name="Used cleaning liquid"
+              description="PR7. Liquid left after cleaning goes to waste handling. Draft: NOTE-0007 (inferred)."
+              target="#27ff9e7b-7957-41d1-8623-e0c4f1ba2112" source="#663e61ea-21e1-402c-8b36-126a71362da1"
+              exchangedItems="#0c3b13e8-f03d-4176-8c5b-6af1024d52d2"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="87f81702-452e-46c8-a67e-f04f26f3aa02" description="PR6. The idle state is carried into the return to ready. Draft: NOTE-0007."
-              name="Equipment status" source="#f8fd7075-f86d-4a56-83c3-ee06d015f2d5"
-              target="#195532e2-518e-41ec-9383-3c1b756bcd78" exchangedItems="#88002060-fd8d-44e5-a32b-1691d5d21fac"/>
+              id="aa536459-eddd-44ee-b143-a572a343a905" name="Support request" description="PR8. The drinker asks for support. Draft: NOTE-0007."
+              target="#d4e61441-5a8f-47d4-bc43-31e59d896bf5" source="#75662e78-eaa8-415d-97f2-0c7ee41ae8f8"
+              exchangedItems="#462467f9-9d1f-48d8-938f-394127299fa9"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="26d1f688-11a3-42bf-bea5-d2748a06f904" description="PR6. A request received while idle returns the equipment to ready. Draft: NOTE-0007."
-              name="Serving request" source="#50291089-5a75-4ef2-ad24-d800694b4a32"
-              target="#195532e2-518e-41ec-9383-3c1b756bcd78" exchangedItems="#d203b7b6-af1c-4c4e-a7ea-bf7ce4283676"/>
+              id="894f98ca-974c-4438-878f-5e4ed84e46a4" name="Guidance and replacement parts"
+              description="PR8. Support responds with guidance, parts or service. Draft: NOTE-0007."
+              target="#75662e78-eaa8-415d-97f2-0c7ee41ae8f8" source="#d4e61441-5a8f-47d4-bc43-31e59d896bf5"
+              exchangedItems="#d0140981-4849-4483-a061-3c494c2dcc59"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="40e1e589-ddcf-451b-a345-11592702cb82" description="PR6. The equipment shows that it is ready. Draft: NOTE-0007."
-              name="Equipment status" source="#195532e2-518e-41ec-9383-3c1b756bcd78"
-              target="#a949c5be-e801-4d2c-82ea-b444173f4515" exchangedItems="#88002060-fd8d-44e5-a32b-1691d5d21fac"/>
-          <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="d21fe10f-34b9-489d-b87d-30632c75b7ce" description="PR7. The drinker acts on the indicated status. Draft: NOTE-0007."
-              name="Equipment status" source="#ea71ea52-cb34-46f2-bace-1f74757004e7"
-              target="#663e61ea-21e1-402c-8b36-126a71362da1" exchangedItems="#88002060-fd8d-44e5-a32b-1691d5d21fac"/>
-          <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="7304716e-9076-4990-978e-e66f753ed28e" description="PR7. Water used for cleaning and descaling. Draft: NOTE-0007."
-              name="Water" source="#1a16e831-c317-4713-8c89-fd17c259ba4f" target="#663e61ea-21e1-402c-8b36-126a71362da1"
-              exchangedItems="#0f9acb52-203f-4322-a968-e85ec8e9dd95"/>
-          <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="65fae332-e731-4cfc-a40b-fcc911dbdf43" description="PR7. Liquid left after cleaning goes to waste handling. Draft: NOTE-0007 (inferred)."
-              name="Used cleaning liquid" source="#663e61ea-21e1-402c-8b36-126a71362da1"
-              target="#27ff9e7b-7957-41d1-8623-e0c4f1ba2112" exchangedItems="#0c3b13e8-f03d-4176-8c5b-6af1024d52d2"/>
-          <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="aa536459-eddd-44ee-b143-a572a343a905" description="PR8. The drinker asks for support. Draft: NOTE-0007."
-              name="Support request" source="#75662e78-eaa8-415d-97f2-0c7ee41ae8f8"
-              target="#d4e61441-5a8f-47d4-bc43-31e59d896bf5" exchangedItems="#462467f9-9d1f-48d8-938f-394127299fa9"/>
-          <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="894f98ca-974c-4438-878f-5e4ed84e46a4" description="PR8. Support responds with guidance, parts or service. Draft: NOTE-0007."
-              name="Guidance and replacement parts" source="#d4e61441-5a8f-47d4-bc43-31e59d896bf5"
-              target="#75662e78-eaa8-415d-97f2-0c7ee41ae8f8" exchangedItems="#d0140981-4849-4483-a061-3c494c2dcc59"/>
-          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
-              id="30d58150-a1d2-405b-89d1-9cae77c5590d" description="The drinker decides the variety, amount and strength of the serving and asks for it. Supports: Tailor the serving to the occasion; Prepare a serving of hot coffee on demand. Draft: NOTE-0007."
-              name="Choose and request the serving"/>
-          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
-              id="2b8cb2b3-6ab5-48ae-a89c-e8247bbc5c2f" description="The drinker gets ready-to-use coffee supplies from the supply chain. Supports: Obtain ready-to-use coffee supplies in variety. Draft: NOTE-0007."
-              name="Obtain coffee supplies"/>
-          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
-              id="e654e7c5-fe06-42fc-b201-8d92a95b9565" description="The drinker places the coffee supplies where the equipment can use them. Supports: Prepare a serving of hot coffee on demand. Draft: NOTE-0007."
-              name="Load coffee supplies"/>
-          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
-              id="598b1745-4e7a-4128-9c5b-f6cdab9e9d16" description="The drinker takes the served coffee and drinks it. Supports: Prepare a serving of hot coffee on demand. Draft: NOTE-0007."
-              name="Collect and enjoy the served coffee"/>
-          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
-              id="ffa75148-3e8a-4e74-b0a5-2f128d970d69" description="The drinker takes out what is left after a serving. Supports: Dispose of used coffee remains and packaging without mess. Draft: NOTE-0007."
-              name="Remove used coffee remains and packaging"/>
-          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
-              id="9337eee7-e243-4d2e-9a11-bc4faccaab67" description="The drinker passes the used coffee remains and packaging on to waste handling. Supports: Dispose of used coffee remains and packaging without mess. Draft: NOTE-0007."
-              name="Hand over discards for recovery or disposal"/>
-          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
-              id="d02985a7-d179-4af8-b5e2-bc1847890fe2" description="The drinker clears whatever the equipment has captured. Supports: Contain and clear spills and drips. Draft: NOTE-0007."
-              name="Clear spills and drips"/>
-          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
-              id="1a16e831-c317-4713-8c89-fd17c259ba4f" description="The drinker provides the water the equipment needs. Supports: Keep the equipment supplied with water. Draft: NOTE-0007."
-              name="Supply water to the equipment"/>
-          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
-              id="b19c58f6-5bf3-425f-99f3-f519de54930b" description="The drinker gets the equipment ready for first use or after storage. Supports: Make the equipment ready for use. Draft: NOTE-0007."
-              name="Prepare the equipment for use"/>
-          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
-              id="ea71ea52-cb34-46f2-bace-1f74757004e7" description="The drinker looks at what the equipment indicates about its state. Supports: Make the equipment ready for use; Keep the equipment supplied with water. Draft: NOTE-0007."
-              name="Check equipment status"/>
-          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
-              id="663e61ea-21e1-402c-8b36-126a71362da1" description="The drinker carries out routine cleaning and descaling. Supports: Keep the equipment clean and performing. Draft: NOTE-0007."
-              name="Maintain the equipment"/>
-          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
-              id="bafc5e5a-adde-495a-abee-d24fad6f1f51" description="The drinker stores or moves the equipment between uses. Supports: Store, move, and obtain support or replacement parts. Draft: NOTE-0007."
-              name="Store or move the equipment"/>
-          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
-              id="75662e78-eaa8-415d-97f2-0c7ee41ae8f8" description="The drinker asks for guidance, replacement parts or warranty service. Supports: Store, move, and obtain support or replacement parts. Draft: NOTE-0007."
-              name="Request support or replacement parts"/>
-          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
-              id="50291089-5a75-4ef2-ad24-d800694b4a32" description="The equipment accepts the drinker&amp;#x27;s request for a serving. Supports: Prepare a serving of hot coffee on demand. Draft: NOTE-0007."
-              name="Receive the serving request"/>
-          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
-              id="a6b8ba51-8c1c-40e1-9e3a-c9c04c3f90ad" description="The equipment brings the water to the condition needed for the serving. Supports: Prepare a serving of hot coffee on demand. Draft: NOTE-0007."
-              name="Condition the water"/>
-          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
-              id="3beb58ed-d5dd-4d19-97fb-0ba724c912d3" description="The equipment combines the coffee supplies and conditioned water into the serving, to the selected amount and strength. Supports: Prepare a serving of hot coffee on demand; Tailor the serving to the occasion. Draft: NOTE-0007."
-              name="Prepare the serving"/>
-          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
-              id="03ed2682-ac97-4d85-98e1-8d33ff783d95" description="The equipment delivers the served coffee into the drinker&amp;#x27;s vessel. Supports: Prepare a serving of hot coffee on demand. Draft: NOTE-0007."
-              name="Deliver the served coffee"/>
-          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
-              id="0e59860f-8f28-480f-a63f-17ead380e7a4" description="The equipment captures what spills or drips. Supports: Contain and clear spills and drips. Draft: NOTE-0007."
-              name="Capture spills and drips"/>
-          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
-              id="a949c5be-e801-4d2c-82ea-b444173f4515" description="The equipment shows its state to the drinker. Supports: Make the equipment ready for use; Keep the equipment supplied with water. Draft: NOTE-0007."
-              name="Indicate equipment status"/>
-          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
-              id="f8fd7075-f86d-4a56-83c3-ee06d015f2d5" description="The equipment lowers its energy use when it is not in use. Supports: Return to readiness after idle. Draft: NOTE-0007."
-              name="Reduce energy use when idle"/>
-          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
-              id="195532e2-518e-41ec-9383-3c1b756bcd78" description="The equipment returns to its ready state when needed. Supports: Return to readiness after idle. Draft: NOTE-0007."
-              name="Return to ready state"/>
-          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
-              id="a6487ed3-4bca-42ff-b53e-776544565ec1" description="The supply chain makes, packages, distributes and sells ready-to-use coffee supplies in several varieties. Supports: Obtain ready-to-use coffee supplies in variety. Draft: NOTE-0007."
-              name="Provide ready-to-use coffee supplies in variety"/>
-          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
-              id="be45ec9c-9c13-48c3-8b57-e49b42434e6f" description="The supply chain marks the packaging so the drinker knows how to dispose of it. Supports: Obtain ready-to-use coffee supplies in variety; Dispose of used coffee remains and packaging without mess. Draft: NOTE-0007 (assumed; expresses UR-G-02)."
-              name="Mark packaging with disposal guidance"/>
-          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
-              id="d4e61441-5a8f-47d4-bc43-31e59d896bf5" description="The manufacturer&amp;#x27;s support gives guidance, replacement parts and warranty service. Supports: Store, move, and obtain support or replacement parts. Draft: NOTE-0007."
-              name="Provide guidance, parts and warranty service"/>
-          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
-              id="27ff9e7b-7957-41d1-8623-e0c4f1ba2112" description="Waste handling receives what the drinker discards. Supports: Dispose of used coffee remains and packaging without mess. Draft: NOTE-0007."
-              name="Receive discards"/>
-          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
-              id="0ab157a6-b616-492e-aead-250495ec353f" description="Waste handling routes discards to recycling, composting or disposal. Supports: Dispose of used coffee remains and packaging without mess. Draft: NOTE-0007."
-              name="Route discards to recovery or disposal"/>
-          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
-              id="c23099be-e5f7-48d4-83ca-54c6bfc11127" description="The utilities supply provides water. Supports: Keep the equipment supplied with water. Draft: NOTE-0007."
-              name="Provide water"/>
-          <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
-              id="681f2ab8-c54c-499f-8e8b-118e4b8d0ddc" description="The utilities supply provides electrical power. Supports: Make the equipment ready for use; Return to readiness after idle. Draft: NOTE-0007."
-              name="Provide electrical power"/>
+              id="c2064719-97a4-469c-8846-7c2373dabe87" name="Heat Command" target="#a6b8ba51-8c1c-40e1-9e3a-c9c04c3f90ad"
+              source="#195532e2-518e-41ec-9383-3c1b756bcd78"/>
         </ownedOperationalActivities>
       </ownedFunctionPkg>
       <ownedAbstractCapabilityPkg xsi:type="org.polarsys.capella.core.data.oa:OperationalCapabilityPkg"
@@ -332,6 +478,14 @@
           <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
               id="bb859874-b3e6-4fbe-a566-1c3b88898584" ReqIFLongName="Satisfy" source="#b9407bbc-98fa-4479-bdf4-7d82b519bcd8"
               target="#c9d15656-7110-46c0-91bc-c8120aaa9ac0"/>
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="5c46012b-2a15-440b-9576-4b9d5b50a88e" source="#b9407bbc-98fa-4479-bdf4-7d82b519bcd8"
+              target="#6ab84657-c61b-414c-b652-78ba6a97f022"/>
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="d8ad4671-73c2-4851-b7bd-55c5a5545251" source="#b9407bbc-98fa-4479-bdf4-7d82b519bcd8"
+              target="#b5be317d-2622-4779-ad3c-c9e1bb459b89"/>
+          <ownedFunctionalChainAbstractCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.interaction:FunctionalChainAbstractCapabilityInvolvement"
+              id="96933d67-8053-48ac-b636-53282bd84c23" involved="#de06b2ea-91b3-4235-99ba-ae41900d2db5"/>
           <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
               id="0d19cdd8-de0b-46f4-9c9a-6a340d5b4acb" involved="#689a685b-ebfd-4b53-bc72-e55c5727210d"/>
           <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
@@ -348,6 +502,10 @@
           <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
               id="56d1bedb-008a-4afa-902f-2d31bbfb136a" ReqIFLongName="Satisfy" source="#6c286e47-703d-42d3-a74b-13bf27484acb"
               target="#ae623cc6-3380-4b94-a316-5fb3fd7ced9a"/>
+          <ownedAbstractFunctionAbstractCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.interaction:AbstractFunctionAbstractCapabilityInvolvement"
+              id="694ac190-ac97-4561-a5ed-7deff53085a8" involved="#e654e7c5-fe06-42fc-b201-8d92a95b9565"/>
+          <ownedAbstractFunctionAbstractCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.interaction:AbstractFunctionAbstractCapabilityInvolvement"
+              id="dfe2e393-698f-47d4-8869-64551d7ae4fe" involved="#30d58150-a1d2-405b-89d1-9cae77c5590d"/>
           <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
               id="f4475630-6b65-41bf-978f-538897fce58e" involved="#689a685b-ebfd-4b53-bc72-e55c5727210d"/>
           <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
@@ -365,6 +523,11 @@
           <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
               id="9452e840-688b-40e4-91ac-0b5c489cfb24" ReqIFLongName="Satisfy" source="#74ad58bb-90ae-4017-99ae-f41510b8681b"
               target="#f34532ba-3bb1-42ce-8e8d-f972852a1f66"/>
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="433ef4af-8822-4201-9039-870e39dfb149" source="#74ad58bb-90ae-4017-99ae-f41510b8681b"
+              target="#3db696ec-8102-463c-a714-5fdfcace19b2"/>
+          <ownedFunctionalChainAbstractCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.interaction:FunctionalChainAbstractCapabilityInvolvement"
+              id="2ae07ef4-62e3-4791-b925-a86d587f1866" involved="#53b4edf5-32ba-4011-8fa0-1e5674af37c2"/>
           <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
               id="2850c5fb-5392-4a2f-ba29-55086595f7c3" involved="#689a685b-ebfd-4b53-bc72-e55c5727210d"/>
           <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
@@ -382,6 +545,10 @@
           <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
               id="0037a12f-dc4f-4449-89ab-cede80b95964" ReqIFLongName="Satisfy" source="#4dc6f3e5-d7bd-421f-91c0-dfe5b65aed10"
               target="#80b14453-5e2f-4483-8e93-ce73c6baaa3b"/>
+          <ownedFunctionalChainAbstractCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.interaction:FunctionalChainAbstractCapabilityInvolvement"
+              id="7e6926ca-1fda-491f-8d56-15b30f76f114" involved="#5e1d3f9e-65f5-4351-b7ae-cb1a0926ba03"/>
+          <ownedAbstractFunctionAbstractCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.interaction:AbstractFunctionAbstractCapabilityInvolvement"
+              id="d7049775-2fbc-46fc-867f-d3f77fe5ce6f" involved="#be45ec9c-9c13-48c3-8b57-e49b42434e6f"/>
           <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
               id="cf06f8eb-43a3-41b1-aa92-c6a331b0fc23" involved="#689a685b-ebfd-4b53-bc72-e55c5727210d"/>
           <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
@@ -392,6 +559,8 @@
         <ownedOperationalCapabilities xsi:type="org.polarsys.capella.core.data.oa:OperationalCapability"
             id="966c2c17-8f77-460c-b588-4954e59b6724" name="Contain and clear spills and drips"
             description="Need served: a clean counter, any vessel. Drivers: lack of mess. Draft: NOTE-0002 revision 2, capability 5.">
+          <ownedFunctionalChainAbstractCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.interaction:FunctionalChainAbstractCapabilityInvolvement"
+              id="3edfd1fd-9ec3-4055-a3bc-478fe2b6c9e9" involved="#9090f476-841a-4cd4-b594-5dcd4b222a60"/>
           <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
               id="06aca530-4d7a-4a78-b630-fb22bbfe30d6" involved="#65342e93-d242-4b83-8a78-cffa08d58b16"/>
           <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
@@ -409,6 +578,8 @@
           <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
               id="1fbae34b-106d-4ac9-8c4a-fdee87bf99d0" source="#371f5f4d-b390-4b68-9a48-cb5a8bb5a6de"
               target="#f34532ba-3bb1-42ce-8e8d-f972852a1f66"/>
+          <ownedAbstractFunctionAbstractCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.interaction:AbstractFunctionAbstractCapabilityInvolvement"
+              id="941a3f31-877d-4852-8d77-0d6c4500d6db" involved="#b19c58f6-5bf3-425f-99f3-f519de54930b"/>
           <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
               id="a742f5f5-60f9-4587-b7b0-f42f3b4e6d4b" involved="#689a685b-ebfd-4b53-bc72-e55c5727210d"/>
           <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
@@ -422,6 +593,8 @@
           <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
               id="80f06499-4d01-44de-9320-e34abe86d555" ReqIFLongName="Satisfy" source="#dbe3d6d0-1aec-4c2c-8dde-178c975cc9b0"
               target="#88b90f2f-0f33-4841-beae-3f839583471a"/>
+          <ownedFunctionalChainAbstractCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.interaction:FunctionalChainAbstractCapabilityInvolvement"
+              id="f8caa848-403e-4f4e-b64e-4a2a8cce56e0" involved="#dfef492c-1e2a-48d9-aabb-0d8d3b540bad"/>
           <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
               id="bf1f73b1-494d-4f17-b066-4077a7c208f2" involved="#689a685b-ebfd-4b53-bc72-e55c5727210d"/>
           <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
@@ -438,6 +611,8 @@
           <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
               id="9e1c4f72-0243-49da-8f7e-5896fb6b774e" ReqIFLongName="Satisfy" source="#f0785c42-386a-42c3-a129-dc98443695a1"
               target="#d3a7b156-986c-43e0-b9df-019d4ba8a963"/>
+          <ownedAbstractFunctionAbstractCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.interaction:AbstractFunctionAbstractCapabilityInvolvement"
+              id="d0335eda-0f47-4250-9e41-97c8da4e3cde" involved="#f8fd7075-f86d-4a56-83c3-ee06d015f2d5"/>
           <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
               id="4eddb7fa-918d-445a-97f7-2c395d98e5f7" involved="#65342e93-d242-4b83-8a78-cffa08d58b16"/>
           <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
@@ -446,6 +621,8 @@
         <ownedOperationalCapabilities xsi:type="org.polarsys.capella.core.data.oa:OperationalCapability"
             id="61cc6b71-b307-43f0-9b06-d58b33fbc086" name="Operate across a range of conditions"
             description="Need served: same simple routine at altitude and with different vessels. Drivers: convenience. May move to System Analysis when tuning. Draft: NOTE-0002 revision 2, capability 9.">
+          <ownedFunctionalChainAbstractCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.interaction:FunctionalChainAbstractCapabilityInvolvement"
+              id="4b142794-6375-4119-934f-e939e2467cb8" involved="#de06b2ea-91b3-4235-99ba-ae41900d2db5"/>
           <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
               id="93a7e5ba-3a10-4e2f-bf85-74244f79e70c" involved="#65342e93-d242-4b83-8a78-cffa08d58b16"/>
           <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
@@ -463,6 +640,8 @@
           <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
               id="1b1abb42-c997-43d2-8999-a52e482d1a25" ReqIFLongName="Satisfy" source="#4089362a-51a6-45ae-be7a-4c937d779134"
               target="#60f7a974-25a0-4efa-a1ee-9810ceca3aed"/>
+          <ownedFunctionalChainAbstractCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.interaction:FunctionalChainAbstractCapabilityInvolvement"
+              id="8ac2e731-a94f-4bad-9fc6-800e23f404b3" involved="#748d2267-a862-4c05-a46d-58648fb073e5"/>
           <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
               id="d2411395-b117-497a-a51f-ed49a1dee1e7" involved="#689a685b-ebfd-4b53-bc72-e55c5727210d"/>
           <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
@@ -484,6 +663,10 @@
           <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
               id="91c0c6e4-493d-4cdb-abd5-14d81fb4cb30" ReqIFLongName="Satisfy" source="#91dacebd-278e-4d6e-b810-21ef965ceeb4"
               target="#60f7a974-25a0-4efa-a1ee-9810ceca3aed"/>
+          <ownedFunctionalChainAbstractCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.interaction:FunctionalChainAbstractCapabilityInvolvement"
+              id="2bd1168d-b0ff-485b-ab44-e66cefa0a8e9" involved="#5c7c2577-4efa-47e0-9a93-2feb3ab4fe92"/>
+          <ownedAbstractFunctionAbstractCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.interaction:AbstractFunctionAbstractCapabilityInvolvement"
+              id="94fed194-a63f-4921-bf79-43a10b91bd54" involved="#bafc5e5a-adde-495a-abee-d24fad6f1f51"/>
           <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
               id="3da493ca-fad3-4469-b119-76b101aa035b" involved="#689a685b-ebfd-4b53-bc72-e55c5727210d"/>
           <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
@@ -495,44 +678,34 @@
       <ownedDataPkg xsi:type="org.polarsys.capella.core.data.information:DataPkg"
           id="8dc8c796-8579-45db-8196-6ae58a39c600" name="Data">
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
-            id="d203b7b6-af1c-4c4e-a7ea-bf7ce4283676" description="The drinker&amp;#x27;s request for a serving, with the chosen variety, amount and strength. Draft: NOTE-0007."
-            name="Serving request"/>
+            id="d203b7b6-af1c-4c4e-a7ea-bf7ce4283676" name="Serving request" description="The drinker&amp;#x27;s request for a serving, with the chosen variety, amount and strength. Draft: NOTE-0007."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
-            id="34815d9c-1ce5-4f34-84ee-7e97a0717b40" description="Ready-to-use coffee supplies with their packaging. Packaging mass per serving and the packaging-to-coffee ratio are measured here (UR-G-04). Draft: NOTE-0007."
-            name="Coffee supplies"/>
+            id="34815d9c-1ce5-4f34-84ee-7e97a0717b40" name="Coffee supplies" description="Ready-to-use coffee supplies with their packaging. Packaging mass per serving and the packaging-to-coffee ratio are measured here (UR-G-04). Draft: NOTE-0007."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
-            id="0f9acb52-203f-4322-a968-e85ec8e9dd95" description="Water used for the serving, for set-up and for cleaning. Water use beyond the beverage is measured here (UR-G-06). Draft: NOTE-0007."
-            name="Water"/>
+            id="0f9acb52-203f-4322-a968-e85ec8e9dd95" name="Water" description="Water used for the serving, for set-up and for cleaning. Water use beyond the beverage is measured here (UR-G-06). Draft: NOTE-0007."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
-            id="00802451-859e-4891-965b-89a9c2dbf11e" description="Electrical power used by the equipment. Energy per serving and idle energy per day are measured here (UR-G-05). Draft: NOTE-0007."
-            name="Electrical power"/>
+            id="00802451-859e-4891-965b-89a9c2dbf11e" name="Electrical power" description="Electrical power used by the equipment. Energy per serving and idle energy per day are measured here (UR-G-05). Draft: NOTE-0007."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
-            id="3f74b8c7-d2c3-4015-b234-a8af81f614ac" description="The coffee as prepared by the equipment, before it is delivered. Draft: NOTE-0007."
-            name="Prepared coffee"/>
+            id="3f74b8c7-d2c3-4015-b234-a8af81f614ac" name="Prepared coffee" description="The coffee as prepared by the equipment, before it is delivered. Draft: NOTE-0007."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
-            id="2db6667c-f098-4269-a40c-1381ef0f2332" description="The coffee as delivered to the drinker. Serving temperature (UR-B-02) and strength (UR-B-03) are properties of this item. Draft: NOTE-0007."
-            name="Served coffee"/>
+            id="2db6667c-f098-4269-a40c-1381ef0f2332" name="Served coffee" description="The coffee as delivered to the drinker. Serving temperature (UR-B-02) and strength (UR-B-03) are properties of this item. Draft: NOTE-0007."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
-            id="f9c9a333-de23-4d0c-aa63-f870dad684ae" description="What is left after a serving: the used coffee remains and the packaging. Waste beyond used coffee remains is measured here (UR-G-01, UR-G-03). Draft: NOTE-0007."
-            name="Used coffee remains and packaging"/>
+            id="f9c9a333-de23-4d0c-aa63-f870dad684ae" name="Used coffee remains and packaging"
+            description="What is left after a serving: the used coffee remains and the packaging. Waste beyond used coffee remains is measured here (UR-G-01, UR-G-03). Draft: NOTE-0007."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
-            id="0f3d9465-6615-4baa-be24-2b7deaf66d90" description="Marking on the packaging that tells the drinker how to dispose of it (UR-G-02). Draft: NOTE-0007 (assumed)."
-            name="Disposal guidance"/>
+            id="0f3d9465-6615-4baa-be24-2b7deaf66d90" name="Disposal guidance" description="Marking on the packaging that tells the drinker how to dispose of it (UR-G-02). Draft: NOTE-0007 (assumed)."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
-            id="467474d1-00f7-4432-b348-a8cec71cac6c" description="Liquid that spills or drips during or after a serving. Draft: NOTE-0007."
-            name="Spills and drips"/>
+            id="467474d1-00f7-4432-b348-a8cec71cac6c" name="Spills and drips" description="Liquid that spills or drips during or after a serving. Draft: NOTE-0007."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
-            id="88002060-fd8d-44e5-a32b-1691d5d21fac" description="What the equipment shows about its state, for example ready, needing water or needing cleaning. Draft: NOTE-0007."
-            name="Equipment status"/>
+            id="88002060-fd8d-44e5-a32b-1691d5d21fac" name="Equipment status" description="What the equipment shows about its state, for example ready, needing water or needing cleaning. Draft: NOTE-0007."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
-            id="0c3b13e8-f03d-4176-8c5b-6af1024d52d2" description="Liquid left after cleaning and descaling the equipment. Draft: NOTE-0007 (inferred)."
-            name="Used cleaning liquid"/>
+            id="0c3b13e8-f03d-4176-8c5b-6af1024d52d2" name="Used cleaning liquid"
+            description="Liquid left after cleaning and descaling the equipment. Draft: NOTE-0007 (inferred)."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
-            id="462467f9-9d1f-48d8-938f-394127299fa9" description="The drinker&amp;#x27;s request for guidance, replacement parts or warranty service. Draft: NOTE-0007."
-            name="Support request"/>
+            id="462467f9-9d1f-48d8-938f-394127299fa9" name="Support request" description="The drinker&amp;#x27;s request for guidance, replacement parts or warranty service. Draft: NOTE-0007."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
-            id="d0140981-4849-4483-a061-3c494c2dcc59" description="The support given in response to a support request. Draft: NOTE-0007."
-            name="Guidance and replacement parts"/>
+            id="d0140981-4849-4483-a061-3c494c2dcc59" name="Guidance and replacement parts"
+            description="The support given in response to a support request. Draft: NOTE-0007."/>
       </ownedDataPkg>
       <ownedRolePkg xsi:type="org.polarsys.capella.core.data.oa:RolePkg" id="df33aede-3f05-436e-a177-ac315a1325cf"
           name="Roles"/>
@@ -599,9 +772,6 @@
               id="757ec505-7c2e-4e75-89e7-f366bbee04db" targetElement="#50291089-5a75-4ef2-ad24-d800694b4a32"
               sourceElement="#65342e93-d242-4b83-8a78-cffa08d58b16"/>
           <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
-              id="60c2bd8e-9ce8-4bda-9801-09679c6d0e08" targetElement="#a6b8ba51-8c1c-40e1-9e3a-c9c04c3f90ad"
-              sourceElement="#65342e93-d242-4b83-8a78-cffa08d58b16"/>
-          <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
               id="6986fbc6-9870-4e6a-bf10-36533f585d42" targetElement="#3beb58ed-d5dd-4d19-97fb-0ba724c912d3"
               sourceElement="#65342e93-d242-4b83-8a78-cffa08d58b16"/>
           <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
@@ -618,6 +788,9 @@
               sourceElement="#65342e93-d242-4b83-8a78-cffa08d58b16"/>
           <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
               id="b77e1fd3-2b95-466b-aed8-f15e2fa1b38c" targetElement="#195532e2-518e-41ec-9383-3c1b756bcd78"
+              sourceElement="#65342e93-d242-4b83-8a78-cffa08d58b16"/>
+          <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
+              id="60c2bd8e-9ce8-4bda-9801-09679c6d0e08" targetElement="#a6b8ba51-8c1c-40e1-9e3a-c9c04c3f90ad"
               sourceElement="#65342e93-d242-4b83-8a78-cffa08d58b16"/>
         </ownedEntities>
         <ownedEntities xsi:type="org.polarsys.capella.core.data.oa:Entity" id="9a67ade9-4d1a-4689-815d-e257c98195eb"
