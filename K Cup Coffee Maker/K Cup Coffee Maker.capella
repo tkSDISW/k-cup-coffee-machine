@@ -207,7 +207,7 @@
                 source="#92a79ce7-e8f5-4db3-aac2-025695e499a1" target="#f9ad911f-7f96-4f91-8f6e-2860637b59e6"/>
           </ownedFunctionalChains>
           <ownedFunctionalChains xsi:type="org.polarsys.capella.core.data.oa:OperationalProcess"
-              id="745de158-89c4-4aef-98d9-7a731044bbc9" name="Return to Readiness After Idkle">
+              id="745de158-89c4-4aef-98d9-7a731044bbc9" name="Return to Readiness After Idle">
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
                 id="ddffec79-75b0-4eb0-967e-63917f3b2cce" involved="#26d1f688-11a3-42bf-bea5-d2748a06f904"
                 source="#d7e29de4-fd3c-4a89-9b83-340b7812c00f" target="#c3cbcd92-fc19-46af-8134-197cbcb0fade"/>
@@ -252,7 +252,7 @@
                 id="f7ddd6a6-16b6-49db-a5f2-98043c68588b" involved="#27ff9e7b-7957-41d1-8623-e0c4f1ba2112"/>
           </ownedFunctionalChains>
           <ownedFunctionalChains xsi:type="org.polarsys.capella.core.data.oa:OperationalProcess"
-              id="5c7c2577-4efa-47e0-9a93-2feb3ab4fe92" name="Store. move and obtain support or replacement parts">
+              id="5c7c2577-4efa-47e0-9a93-2feb3ab4fe92" name="Store, move and obtain support or replacement parts">
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
                 id="80b855cd-39fc-466e-9c10-1a7e62a78a1d" involved="#aa536459-eddd-44ee-b143-a572a343a905"
                 source="#73d68363-f408-49e4-a974-83adc4447365" target="#1cd4f673-51a3-4f2a-a5ad-65ebf45f1817"/>
@@ -308,7 +308,7 @@
               description="The equipment brings the water to the condition needed for the serving. Supports: Prepare a serving of hot coffee on demand. Draft: NOTE-0007."/>
           <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
               id="3beb58ed-d5dd-4d19-97fb-0ba724c912d3" name="Prepare the serving"
-              description="The equipment combines the coffee supplies and conditioned water into the serving, to the selected amount and strength. Supports: Prepare a serving of hot coffee on demand; Tailor the serving to the occasion. Draft: NOTE-0007."/>
+              description="The equipment prepares the serving from the coffee supplies, to the selected amount and strength, as requested. The conditioned water goes on to the delivery step. Supports: Prepare a serving of hot coffee on demand; Tailor the serving to the occasion. Draft: NOTE-0007, updated to match the engineer&amp;#x27;s process changes (DEC-0017)."/>
           <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
               id="03ed2682-ac97-4d85-98e1-8d33ff783d95" name="Deliver the served coffee"
               description="The equipment delivers the served coffee into the drinker&amp;#x27;s vessel. Supports: Prepare a serving of hot coffee on demand. Draft: NOTE-0007."/>
@@ -357,7 +357,7 @@
               target="#3beb58ed-d5dd-4d19-97fb-0ba724c912d3" source="#e654e7c5-fe06-42fc-b201-8d92a95b9565"
               exchangedItems="#34815d9c-1ce5-4f34-84ee-7e97a0717b40"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="7321f89d-1a46-457a-a185-8ad819829fbd" name="Water" description="PR1. Conditioned water goes into the serving. Draft: NOTE-0007."
+              id="7321f89d-1a46-457a-a185-8ad819829fbd" name="Water" description="PR1. Conditioned water goes on to the delivery of the served coffee. Draft: NOTE-0007, updated to match the engineer&amp;#x27;s process changes (DEC-0017)."
               target="#03ed2682-ac97-4d85-98e1-8d33ff783d95" source="#a6b8ba51-8c1c-40e1-9e3a-c9c04c3f90ad"
               exchangedItems="#0f9acb52-203f-4322-a968-e85ec8e9dd95"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
