@@ -463,8 +463,8 @@
               target="#75662e78-eaa8-415d-97f2-0c7ee41ae8f8" source="#d4e61441-5a8f-47d4-bc43-31e59d896bf5"
               exchangedItems="#d0140981-4849-4483-a061-3c494c2dcc59"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="c2064719-97a4-469c-8846-7c2373dabe87" name="Heat Command" target="#a6b8ba51-8c1c-40e1-9e3a-c9c04c3f90ad"
-              source="#195532e2-518e-41ec-9383-3c1b756bcd78"/>
+              id="c2064719-97a4-469c-8846-7c2373dabe87" name="Heat Command" description="&lt;p>Heat Command causes the water to begin heating again after the system had been in reduce energy due to being idle.&lt;/p>&#xA;"
+              target="#a6b8ba51-8c1c-40e1-9e3a-c9c04c3f90ad" source="#195532e2-518e-41ec-9383-3c1b756bcd78"/>
         </ownedOperationalActivities>
       </ownedFunctionPkg>
       <ownedAbstractCapabilityPkg xsi:type="org.polarsys.capella.core.data.oa:OperationalCapabilityPkg"
@@ -576,8 +576,8 @@
               id="56eb2243-e282-4b37-a684-4cee3f96d440" ReqIFLongName="Satisfy" source="#371f5f4d-b390-4b68-9a48-cb5a8bb5a6de"
               target="#88b90f2f-0f33-4841-beae-3f839583471a"/>
           <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
-              id="1fbae34b-106d-4ac9-8c4a-fdee87bf99d0" source="#371f5f4d-b390-4b68-9a48-cb5a8bb5a6de"
-              target="#f34532ba-3bb1-42ce-8e8d-f972852a1f66"/>
+              id="130775a6-1fc9-4d4b-97c4-85bfe6136ace" source="#371f5f4d-b390-4b68-9a48-cb5a8bb5a6de"
+              target="#d3a7b156-986c-43e0-b9df-019d4ba8a963"/>
           <ownedAbstractFunctionAbstractCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.interaction:AbstractFunctionAbstractCapabilityInvolvement"
               id="941a3f31-877d-4852-8d77-0d6c4500d6db" involved="#b19c58f6-5bf3-425f-99f3-f519de54930b"/>
           <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
@@ -611,6 +611,8 @@
           <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
               id="9e1c4f72-0243-49da-8f7e-5896fb6b774e" ReqIFLongName="Satisfy" source="#f0785c42-386a-42c3-a129-dc98443695a1"
               target="#d3a7b156-986c-43e0-b9df-019d4ba8a963"/>
+          <ownedFunctionalChainAbstractCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.interaction:FunctionalChainAbstractCapabilityInvolvement"
+              id="97c8051b-8751-4af7-8eb4-876cf56eec57" involved="#745de158-89c4-4aef-98d9-7a731044bbc9"/>
           <ownedAbstractFunctionAbstractCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.interaction:AbstractFunctionAbstractCapabilityInvolvement"
               id="d0335eda-0f47-4250-9e41-97c8da4e3cde" involved="#f8fd7075-f86d-4a56-83c3-ee06d015f2d5"/>
           <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
@@ -652,6 +654,8 @@
         <ownedOperationalCapabilities xsi:type="org.polarsys.capella.core.data.oa:OperationalCapability"
             id="cecc4011-9128-4234-a027-4c8e71121ec7" name="Operate safely around heat, electricity and sharp parts"
             description="Need served: safe everyday use. Drivers: none. May become a cross-cutting constraint when tuning. Draft: NOTE-0002 revision 2, capability 11.">
+          <ownedAbstractFunctionAbstractCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.interaction:AbstractFunctionAbstractCapabilityInvolvement"
+              id="7fe38de3-5f83-47b2-b83a-a68f4c550935" involved="#d4e61441-5a8f-47d4-bc43-31e59d896bf5"/>
           <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
               id="c2f538a4-a381-4186-a737-d232754f0ce4" involved="#689a685b-ebfd-4b53-bc72-e55c5727210d"/>
           <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
