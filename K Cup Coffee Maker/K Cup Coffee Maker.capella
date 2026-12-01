@@ -772,6 +772,12 @@
             description="The support given in response to a support request. Draft: NOTE-0007."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
             id="f3dbf739-ea5f-4c1a-88ed-c60bfb7a6197" name="Heat command" description="The instruction that makes the water begin heating again after the equipment reduced its energy use while idle. Carried from Return to ready state to Condition the water."/>
+        <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
+            id="e8a8a241-f753-4fea-854e-c4b27cbc61c4" description="Guidance from support on using the equipment safely, including around heat, electricity and sharp parts. Carried from Provide guidance, parts and warranty service to Operate Safely. Draft: DEC-0019 tidy-up."
+            name="Safety guidance"/>
+        <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
+            id="5d7fc986-974c-4b0b-9ec0-04ef2bb4ae60" description="The drinker&amp;#x27;s go-ahead that the equipment can be used safely for a serving, based on safety guidance and the equipment&amp;#x27;s status. Carried from Operate Safely to Choose and request the serving. Draft: DEC-0019 tidy-up (assumed; to confirm)."
+            name="Safe operating condition"/>
       </ownedDataPkg>
       <ownedRolePkg xsi:type="org.polarsys.capella.core.data.oa:RolePkg" id="df33aede-3f05-436e-a177-ac315a1325cf"
           name="Roles"/>
