@@ -964,6 +964,22 @@
           <ownedRelations xsi:type="Requirements:InternalRelation" id="b3a67978-9165-4ff6-bcb7-2d2c58f5cc2b"
               source="#02d02594-517e-4907-b96e-c5bca712bfba" target="#a6b27b20-ed5b-442c-9bbf-4e7b4053aeb1"/>
         </ownedRequirements>
+        <ownedRequirements xsi:type="Requirements:Requirement" id="a82273bf-24bb-4ebf-b73d-55f9b54d64c3"
+            ReqIFDescription="Rationale: effort to clear a spill is the second half of lack of mess (DEC-0005). Refines: UR-G-13. Scenario: QAS-6 Clearing effort, chain Contain Spills and Drips. Property: max_steps (3). Verification: Demonstration (proposed category), counting the drinker's steps from the first action until the system is ready again. Value basis: the K-Duo guide describes about 3 to 4 actions to empty its drip tray (slide out, empty, clean, replace); 3 is a reach goal (NOTE-0014). Proposed value, to confirm. Draft: NOTE-0014."
+            ReqIFLongName="Clearing effort, steps" ReqIFName="CR-06-A" ReqIFPrefix="CR-06-A"
+            ReqIFText="Upon the drinker clearing the liquid the system has captured, the system shall allow it to be cleared in no more than 3 drinker steps."/>
+        <ownedRequirements xsi:type="Requirements:Requirement" id="645f79a8-89c5-4abc-b863-bb5494741f60"
+            ReqIFDescription="Rationale: clearing a spill should be quick. Refines: UR-G-13. Scenario: QAS-6 Clearing effort, chain Contain Spills and Drips. Property: max_time_s (30 s). Verification: Test (proposed category), timed from the first action until the system is ready again, after a full large serving has been captured. Value basis: an assumption, confirmed by the engineer; no published figure found (NOTE-0014). Draft: NOTE-0014."
+            ReqIFLongName="Clearing effort, time" ReqIFName="CR-06-B" ReqIFPrefix="CR-06-B"
+            ReqIFText="Upon the drinker clearing the liquid the system has captured, the system shall allow it to be cleared in no more than 30 seconds."/>
+        <ownedRequirements xsi:type="Requirements:Requirement" id="acb9ec3c-a803-45db-a838-4d3aa34079cb"
+            ReqIFDescription="Rationale: clearing a spill should need nothing beyond the drinker's hands. Refines: UR-G-13. Scenario: QAS-6 Clearing effort, chain Contain Spills and Drips. Property: tools_required (none). Verification: Demonstration (proposed category). Evidence: U for the need. Draft: NOTE-0014."
+            ReqIFLongName="Clearing effort, no tools" ReqIFName="CR-06-C" ReqIFPrefix="CR-06-C"
+            ReqIFText="Upon the drinker clearing the liquid the system has captured, the system shall allow it to be cleared without tools."/>
+        <ownedRequirements xsi:type="Requirements:Requirement" id="5f0cb4c5-a564-4f2e-8cf2-2c805feb8033"
+            ReqIFDescription="Rationale: clearing a spill should not leave the drinker handling loose material, in keeping with the mess thesis. Refines: UR-G-13. Scenario: QAS-6 Clearing effort, chain Contain Spills and Drips. Property: loose_waste_handled (none). Verification: Demonstration (proposed category). Evidence: U for the need. Draft: NOTE-0014."
+            ReqIFLongName="Clearing effort, no loose waste" ReqIFName="CR-06-D" ReqIFPrefix="CR-06-D"
+            ReqIFText="Upon the drinker clearing the liquid the system has captured, the system shall allow it to be cleared without the drinker handling loose waste."/>
       </ownedExtensions>
       <ownedFunctionPkg xsi:type="org.polarsys.capella.core.data.ctx:SystemFunctionPkg"
           id="5b14bee8-7cbe-4bef-9590-72cdf36ca901" name="System Functions">
