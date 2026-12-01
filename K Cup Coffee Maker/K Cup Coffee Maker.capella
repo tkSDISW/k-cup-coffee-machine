@@ -718,6 +718,8 @@
               id="c2f538a4-a381-4186-a737-d232754f0ce4" involved="#689a685b-ebfd-4b53-bc72-e55c5727210d"/>
           <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
               id="e232a372-c99a-47ca-828f-84a22461fb25" involved="#65342e93-d242-4b83-8a78-cffa08d58b16"/>
+          <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
+              id="bb5182bb-7147-4498-a8dc-df80a23fb035" involved="#95643ac7-ff7b-46e2-95a9-98f8518311de"/>
         </ownedOperationalCapabilities>
         <ownedOperationalCapabilities xsi:type="org.polarsys.capella.core.data.oa:OperationalCapability"
             id="91dacebd-278e-4d6e-b810-21ef965ceeb4" name="Store, move, and obtain support or replacement parts"
