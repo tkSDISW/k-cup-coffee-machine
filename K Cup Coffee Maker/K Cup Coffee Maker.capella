@@ -1177,7 +1177,21 @@
                 sourceElement="#7e173187-ebd5-44ad-9a0d-13358037d92a"/>
           </ownedFunctionalChains>
           <ownedFunctionalChains xsi:type="org.polarsys.capella.core.data.fa:FunctionalChain"
-              id="46790a86-85c8-4f79-a86d-5c2cece3793a" name="Contain Spills and Drips">
+              id="46790a86-85c8-4f79-a86d-5c2cece3793a" name="Contain Spills and Drips"
+              appliedPropertyValueGroups="#5a191832-dae9-4fe6-b8a2-48304562fb7a">
+            <ownedPropertyValueGroups xsi:type="org.polarsys.capella.core.data.capellacore:PropertyValueGroup"
+                id="5a191832-dae9-4fe6-b8a2-48304562fb7a" name="QAS-5 Spill containment">
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="d8c30fca-f3d8-45f6-9f4f-ba09aaabde9b" name="measure" value="Liquid reaching the surrounding surface when no vessel is in place; liquid escaping the vessel per serving"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="2a9ec8b4-899e-4880-9446-344742f38482" name="refines" value="UR-B-05"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="b87c6d68-7bf8-42df-9293-6b90c9d242f9" name="containment_no_vessel_ml"
+                  value="TBD"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="b090c79f-c93f-4ab3-b7ce-58d97ebd4476" name="max_escape_with_vessel_ml"
+                  value="TBD"/>
+            </ownedPropertyValueGroups>
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
                 id="bbb20163-d513-4f0a-97ad-1bed9e3d2430" involved="#1f86cfde-ce6a-441a-aaa5-f11b775f2784"
                 source="#4bb1966c-e2f9-45f0-9d94-3098551c7679" target="#a5150536-d373-4634-bd2c-af6e6b2e84ca"/>
