@@ -98,7 +98,11 @@
         <ownedRequirements xsi:type="Requirements:Requirement" id="88b90f2f-0f33-4841-beae-3f839583471a"
             ReqIFDescription="Rationale: maintenance and set-up can use water in addition to the beverage. Capabilities (NOTE-0002): 6, 7, 10. Verification: Test (proposed category). Evidence: I. Draft: NOTE-0004 revision 2."
             ReqIFLongName="Water use per serving beyond the beverage" ReqIFName="UR-G-06"
-            ReqIFPrefix="UR-G-06" ReqIFText="Water use per serving beyond the beverage itself (rinse, priming, cleaning and descaling, averaged over a defined period) shall not exceed TBD millilitres."/>
+            ReqIFPrefix="UR-G-06" ReqIFText="Water use per serving beyond the beverage itself (rinse, priming, cleaning and descaling, averaged over a defined period) shall not exceed TBD millilitres.">
+          <ownedRelations xsi:type="CapellaRequirements:CapellaIncomingRelation" id="40cb0b79-5302-4a69-8638-1dc9316964e3"
+              ReqIFLongName="Satisfy" source="#88b90f2f-0f33-4841-beae-3f839583471a"
+              target="#ef8a1130-24a2-4e09-8ef9-eb2ed1228d15"/>
+        </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="f048070e-743f-4b1b-b983-045c48403679"
             ReqIFDescription="Rationale: descaling agents and similar items add to by-products and drinker effort. Capabilities (NOTE-0002): 10. Verification: Analysis (proposed category). Evidence: I. Draft: NOTE-0004 revision 2."
             ReqIFLongName="Cleaning and maintenance consumables" ReqIFName="UR-G-07"
@@ -1882,6 +1886,21 @@
         <ownedCapabilities xsi:type="org.polarsys.capella.core.data.ctx:Capability"
             id="6f009645-7b2d-4961-af00-4a86d50b74a0" name="Prepare a serving of hot coffee on demand"
             description="Need served: a cup when wanted, without preparing more than needed. Drivers: convenience. Draft: NOTE-0002 revision 2, capability 1.">
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="d901befe-45bd-492f-b3e2-3ea038e605f4" ReqIFLongName="Satisfy" source="#6f009645-7b2d-4961-af00-4a86d50b74a0"
+              target="#c9d15656-7110-46c0-91bc-c8120aaa9ac0"/>
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="891caa85-0eeb-4e78-8c70-0261ba39bdb4" ReqIFLongName="Satisfy" source="#6f009645-7b2d-4961-af00-4a86d50b74a0"
+              target="#d3a7b156-986c-43e0-b9df-019d4ba8a963"/>
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="ceb82166-71d0-47e7-89e2-93a4f5b78fd2" ReqIFLongName="Satisfy" source="#6f009645-7b2d-4961-af00-4a86d50b74a0"
+              target="#6ab84657-c61b-414c-b652-78ba6a97f022"/>
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="f4da0803-77d3-4589-8fdd-0e8338302566" ReqIFLongName="Satisfy" source="#6f009645-7b2d-4961-af00-4a86d50b74a0"
+              target="#b5be317d-2622-4779-ad3c-c9e1bb459b89"/>
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="a973d631-1311-48f0-aab3-8b655b45ad15" ReqIFLongName="Satisfy" source="#6f009645-7b2d-4961-af00-4a86d50b74a0"
+              target="#ff85fdf8-2640-4cb6-bae0-feeabda496f5"/>
           <ownedTraces xsi:type="org.polarsys.capella.core.data.capellacommon:TransfoLink"
               id="13cdfd49-f52a-4bdd-8bc3-b5b580eeb314" targetElement="#96933d67-8053-48ac-b636-53282bd84c23"
               sourceElement="#fa7094f9-168a-44b7-80c0-6ac3b87807d5"/>
@@ -1909,6 +1928,15 @@
         <ownedCapabilities xsi:type="org.polarsys.capella.core.data.ctx:Capability"
             id="d9efe384-d660-4528-a80a-46e2718eb920" name="Tailor the serving to the occasion"
             description="Need served: different cups for different moods and vessels (amount and strength). Drivers: convenience. Draft: NOTE-0002 revision 2, capability 2.">
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="3832e460-9859-40c9-9f08-41ebf0fec237" ReqIFLongName="Satisfy" source="#d9efe384-d660-4528-a80a-46e2718eb920"
+              target="#b9ec03d9-dc96-43dd-a29d-9980479f0ab3"/>
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="c1c6ccbd-5d25-4cdd-94cc-a81c5ab00b82" ReqIFLongName="Satisfy" source="#d9efe384-d660-4528-a80a-46e2718eb920"
+              target="#ae623cc6-3380-4b94-a316-5fb3fd7ced9a"/>
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="59548231-8247-4419-96d6-1f20c7e56205" ReqIFLongName="Satisfy" source="#d9efe384-d660-4528-a80a-46e2718eb920"
+              target="#365add41-25bc-470f-89fd-961eb59278f5"/>
           <ownedTraces xsi:type="org.polarsys.capella.core.data.capellacommon:TransfoLink"
               id="56707982-9783-4585-a173-ddc3af724447" targetElement="#694ac190-ac97-4561-a5ed-7deff53085a8"
               sourceElement="#578e191b-2013-427e-a18b-76c32f869b82"/>
@@ -1936,6 +1964,15 @@
         <ownedCapabilities xsi:type="org.polarsys.capella.core.data.ctx:Capability"
             id="121545e4-7a5f-455f-8967-2bcb6a97db04" name="Obtain ready-to-use coffee supplies in variety"
             description="Need served: coffee without measuring or handling loose ingredients. Drivers: convenience, lack of mess. Draft: NOTE-0002 revision 2, capability 3.">
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="c8f503ed-37e0-4239-a5ca-937334cf68b7" ReqIFLongName="Satisfy" source="#121545e4-7a5f-455f-8967-2bcb6a97db04"
+              target="#b9ec03d9-dc96-43dd-a29d-9980479f0ab3"/>
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="4772cdde-de55-4788-be9b-532acef2ea85" ReqIFLongName="Satisfy" source="#121545e4-7a5f-455f-8967-2bcb6a97db04"
+              target="#80b14453-5e2f-4483-8e93-ce73c6baaa3b"/>
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="f8bdec92-569c-4edc-b494-70abcfe17d9f" ReqIFLongName="Satisfy" source="#121545e4-7a5f-455f-8967-2bcb6a97db04"
+              target="#f34532ba-3bb1-42ce-8e8d-f972852a1f66"/>
           <ownedTraces xsi:type="org.polarsys.capella.core.data.capellacommon:TransfoLink"
               id="3e058b32-fdbe-4b8b-8d8a-575e5a136003" targetElement="#2850c5fb-5392-4a2f-ba29-55086595f7c3"
               sourceElement="#82d75d24-329b-4300-8d24-5a14b6ddb2b3"/>
@@ -1958,6 +1995,15 @@
         <ownedCapabilities xsi:type="org.polarsys.capella.core.data.ctx:Capability"
             id="7d6b0b26-fc62-4d05-b3bc-39666dc83fe9" name="Make the equipment ready for use"
             description="Need served: go from box or storage to a first cup quickly (first use and after storage). Drivers: convenience. Draft: NOTE-0002 revision 2, capability 6.">
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="e4ba3f25-e427-45ee-bbf4-8fa705909ac7" ReqIFLongName="Satisfy" source="#7d6b0b26-fc62-4d05-b3bc-39666dc83fe9"
+              target="#d3a7b156-986c-43e0-b9df-019d4ba8a963"/>
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="2b9aa11a-9ff4-4603-823a-f1b5fa723f82" ReqIFLongName="Satisfy" source="#7d6b0b26-fc62-4d05-b3bc-39666dc83fe9"
+              target="#728ed50f-4b50-4430-8c17-7351c43d74c8"/>
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="76c6c69a-7db4-41ce-93cd-f7d611c404c5" ReqIFLongName="Satisfy" source="#7d6b0b26-fc62-4d05-b3bc-39666dc83fe9"
+              target="#88b90f2f-0f33-4841-beae-3f839583471a"/>
           <ownedTraces xsi:type="org.polarsys.capella.core.data.capellacommon:TransfoLink"
               id="640cf0de-5258-4acd-95c7-145a766b8df9" targetElement="#a742f5f5-60f9-4587-b7b0-f42f3b4e6d4b"
               sourceElement="#80c92eb8-949c-473e-8b46-c81338dc0330"/>
@@ -1985,6 +2031,9 @@
         <ownedCapabilities xsi:type="org.polarsys.capella.core.data.ctx:Capability"
             id="ad6f9854-ceb6-41a2-a201-379cb686381c" name="Keep the equipment supplied with water"
             description="Need served: a ready water supply. Drivers: convenience. Draft: NOTE-0002 revision 2, capability 7.">
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="82aed11b-6eff-4466-8c27-b53a29245eab" ReqIFLongName="Satisfy" source="#ad6f9854-ceb6-41a2-a201-379cb686381c"
+              target="#3db696ec-8102-463c-a714-5fdfcace19b2"/>
           <ownedTraces xsi:type="org.polarsys.capella.core.data.capellacommon:TransfoLink"
               id="eb3de45d-9d11-4e39-be0c-ce67248e9a62" targetElement="#f8caa848-403e-4f4e-b64e-4a2a8cce56e0"
               sourceElement="#50e0d3d6-7155-4afe-a375-f0b008a1e273"/>
@@ -2012,6 +2061,15 @@
         <ownedCapabilities xsi:type="org.polarsys.capella.core.data.ctx:Capability"
             id="710bd390-3b8e-4b26-b867-7ba16918474b" name="Dispose of used coffee remains and packaging without mess"
             description="Need served: clean and quick clean-up after a cup. Drivers: lack of mess. Draft: NOTE-0002 revision 2, capability 4.">
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="4cfc47f7-2983-4da6-91c7-9884a58fec7e" ReqIFLongName="Satisfy" source="#710bd390-3b8e-4b26-b867-7ba16918474b"
+              target="#6a5c7cea-45b7-47f5-bcca-d522da78000d"/>
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="7b39a2ec-f716-48b1-9bc5-9adba961ad03" ReqIFLongName="Satisfy" source="#710bd390-3b8e-4b26-b867-7ba16918474b"
+              target="#80b14453-5e2f-4483-8e93-ce73c6baaa3b"/>
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="85dc11dd-fd66-423a-af01-ba21e47398ed" ReqIFLongName="Satisfy" source="#710bd390-3b8e-4b26-b867-7ba16918474b"
+              target="#365add41-25bc-470f-89fd-961eb59278f5"/>
           <ownedTraces xsi:type="org.polarsys.capella.core.data.capellacommon:TransfoLink"
               id="4cba7be3-0113-41b8-8a36-b7074e61a526" targetElement="#d7049775-2fbc-46fc-867f-d3f77fe5ce6f"
               sourceElement="#16566262-af93-423a-bcac-d51484ecb465"/>
@@ -2044,6 +2102,12 @@
         <ownedCapabilities xsi:type="org.polarsys.capella.core.data.ctx:Capability"
             id="16306f9d-584d-4fb5-9e8c-fe48a14c37ae" name="Contain and clear spills and drips"
             description="Need served: a clean counter, any vessel. Drivers: lack of mess. Draft: NOTE-0002 revision 2, capability 5.">
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="bcd0188c-54f8-48c5-8830-235fe9fdefe8" ReqIFLongName="Satisfy" source="#16306f9d-584d-4fb5-9e8c-fe48a14c37ae"
+              target="#a6b27b20-ed5b-442c-9bbf-4e7b4053aeb1"/>
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="1269921b-fb64-4f9a-8729-3b4bc495de2e" ReqIFLongName="Satisfy" source="#16306f9d-584d-4fb5-9e8c-fe48a14c37ae"
+              target="#0ae068bc-8780-4314-b200-46989e8c88ca"/>
           <ownedTraces xsi:type="org.polarsys.capella.core.data.capellacommon:TransfoLink"
               id="092fafd7-d9e3-4ba9-b5a7-0689ccdd349c" targetElement="#06aca530-4d7a-4a78-b630-fb22bbfe30d6"
               sourceElement="#fbe7bde8-1303-4fd8-9a8f-62ead033ce73"/>
@@ -2066,6 +2130,15 @@
         <ownedCapabilities xsi:type="org.polarsys.capella.core.data.ctx:Capability"
             id="d5ce5cb4-eb6b-492c-9309-fe2dc71543d7" name="Return to readiness after idle"
             description="Need served: save energy without a long wait. Drivers: convenience. May move to System Analysis when tuning. Draft: NOTE-0002 revision 2, capability 8.">
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="85c33f4a-4ef6-4ca9-ae3b-19adb3c9711d" ReqIFLongName="Satisfy" source="#d5ce5cb4-eb6b-492c-9309-fe2dc71543d7"
+              target="#d3a7b156-986c-43e0-b9df-019d4ba8a963"/>
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="0e220f0e-8f5f-4bd8-8b0c-457d7c07cdc5" ReqIFLongName="Satisfy" source="#d5ce5cb4-eb6b-492c-9309-fe2dc71543d7"
+              target="#f34532ba-3bb1-42ce-8e8d-f972852a1f66"/>
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="d7f382ab-b1a1-4d25-9b82-57ca6798fe98" ReqIFLongName="Satisfy" source="#d5ce5cb4-eb6b-492c-9309-fe2dc71543d7"
+              target="#728ed50f-4b50-4430-8c17-7351c43d74c8"/>
           <ownedTraces xsi:type="org.polarsys.capella.core.data.capellacommon:TransfoLink"
               id="8b2be011-68a4-495c-a5a4-d12c645c8df7" targetElement="#4eddb7fa-918d-445a-97f7-2c395d98e5f7"
               sourceElement="#af6f2e0c-3e18-4d91-af91-1c2abafb94ce"/>
@@ -2093,6 +2166,12 @@
         <ownedCapabilities xsi:type="org.polarsys.capella.core.data.ctx:Capability"
             id="c9135281-b35b-4d01-a9cc-dc2485dfa057" name="Operate across a range of conditions"
             description="Need served: same simple routine at altitude and with different vessels. Drivers: convenience. May move to System Analysis when tuning. Draft: NOTE-0002 revision 2, capability 9.">
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="8ccdb560-acc5-4c35-b30a-247cf3249e07" ReqIFLongName="Satisfy" source="#c9135281-b35b-4d01-a9cc-dc2485dfa057"
+              target="#51de8dc9-b1d8-42c9-acbb-d9600af0a3ea"/>
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="a8b1ddac-21f1-4878-a30d-9a5604e31953" ReqIFLongName="Satisfy" source="#c9135281-b35b-4d01-a9cc-dc2485dfa057"
+              target="#f048070e-743f-4b1b-b983-045c48403679"/>
           <ownedTraces xsi:type="org.polarsys.capella.core.data.capellacommon:TransfoLink"
               id="f3178a4f-642b-4505-943e-5b4c73e271cc" targetElement="#4b142794-6375-4119-934f-e939e2467cb8"
               sourceElement="#d06da5e4-9dca-4621-8726-8a4cdeea4de4"/>
@@ -2115,6 +2194,15 @@
         <ownedCapabilities xsi:type="org.polarsys.capella.core.data.ctx:Capability"
             id="ef8a1130-24a2-4e09-8ef9-eb2ed1228d15" name="Keep the equipment clean and performing"
             description="Need served: consistent cups over time with modest effort (routine cleaning and descaling). Drivers: convenience, lack of mess. May combine with capability 12 when tuning. Draft: NOTE-0002 revision 2, capability 10.">
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="479a5bec-a3e9-4f42-a4fd-a69cd3670cef" ReqIFLongName="Satisfy" source="#ef8a1130-24a2-4e09-8ef9-eb2ed1228d15"
+              target="#88b90f2f-0f33-4841-beae-3f839583471a"/>
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="48562d9a-8152-43c3-9abe-6cfa44fe8aab" ReqIFLongName="Satisfy" source="#ef8a1130-24a2-4e09-8ef9-eb2ed1228d15"
+              target="#f048070e-743f-4b1b-b983-045c48403679"/>
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="9e595e05-6451-4065-a7ac-4afd4cb81c34" ReqIFLongName="Satisfy" source="#ef8a1130-24a2-4e09-8ef9-eb2ed1228d15"
+              target="#60f7a974-25a0-4efa-a1ee-9810ceca3aed"/>
           <ownedTraces xsi:type="org.polarsys.capella.core.data.capellacommon:TransfoLink"
               id="e27bdccd-767b-4006-94a3-c98980529fae" targetElement="#d2411395-b117-497a-a51f-ed49a1dee1e7"
               sourceElement="#eebc28c3-1d72-4c56-908d-6427ef0ece2c"/>
@@ -2142,6 +2230,9 @@
         <ownedCapabilities xsi:type="org.polarsys.capella.core.data.ctx:Capability"
             id="900e0f2b-996d-4fc6-a75e-79909d78edd9" name="Operate safely around heat, electricity and sharp parts"
             description="Need served: safe everyday use. Drivers: none. May become a cross-cutting constraint when tuning. Draft: NOTE-0002 revision 2, capability 11.">
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="98f2b520-b041-4f77-a344-4d6922fbb8cf" ReqIFLongName="Satisfy" source="#900e0f2b-996d-4fc6-a75e-79909d78edd9"
+              target="#6df41463-15ae-48c0-890b-4f581d8f33af"/>
           <ownedTraces xsi:type="org.polarsys.capella.core.data.capellacommon:TransfoLink"
               id="c83daca9-ad02-43cc-979c-9737a535f79a" targetElement="#c2f538a4-a381-4186-a737-d232754f0ce4"
               sourceElement="#e8780390-d318-49a0-9b1d-7ba96fce371d"/>
@@ -2169,6 +2260,9 @@
         <ownedCapabilities xsi:type="org.polarsys.capella.core.data.ctx:Capability"
             id="76f09ebf-dbf1-45f2-95ed-cd0268a8a9cf" name="Store, move, and obtain support or replacement parts"
             description="Need served: the whole ownership lifetime. Drivers: convenience. May combine with capability 10 when tuning. Draft: NOTE-0002 revision 2, capability 12.">
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="f9cbd4ee-9670-45c3-bba9-f94aab7a287d" ReqIFLongName="Satisfy" source="#76f09ebf-dbf1-45f2-95ed-cd0268a8a9cf"
+              target="#60f7a974-25a0-4efa-a1ee-9810ceca3aed"/>
           <ownedTraces xsi:type="org.polarsys.capella.core.data.capellacommon:TransfoLink"
               id="7066b090-45ea-4d61-8b13-2b53e9636ecf" targetElement="#94fed194-a63f-4921-bf79-43a10b91bd54"
               sourceElement="#66872b42-a27a-488b-b932-7620265829c8"/>
