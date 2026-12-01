@@ -995,19 +995,31 @@
         <ownedRequirements xsi:type="Requirements:Requirement" id="d0acef50-c57a-4ec9-becf-c9addf400c1c"
             ReqIFDescription="Rationale: a surface the drinker can touch should not burn on brief contact. Refines: UR-B-06 (a). Scenario: QAS-7 Safe everyday use, chain Operate Safely. Property: max_touchable_surface_temp_c (55 °C). Verification: Test (proposed category), measuring surface temperatures during and after a serving and after repeated servings. Value basis: burn thresholds for brief skin contact are about 55 to 58 °C for uncoated metal at 4 to 10 seconds and higher for coated or plastic surfaces (NOTE-0015); 55 °C is a conservative proposal and the standards in CR-07-D may set other limits. Proposed value, to confirm. Draft: NOTE-0015."
             ReqIFLongName="Safe use, touchable surface temperature" ReqIFName="CR-07-A"
-            ReqIFPrefix="CR-07-A" ReqIFText="During and after a serving, the system shall keep every surface the drinker can touch during normal use at or below 55 °C."/>
+            ReqIFPrefix="CR-07-A" ReqIFText="During and after a serving, the system shall keep every surface the drinker can touch during normal use at or below 55 °C.">
+          <ownedRelations xsi:type="Requirements:InternalRelation" id="b22fc286-a24b-4111-b33d-e439fd6e5bd7"
+              target="#6df41463-15ae-48c0-890b-4f581d8f33af" source="#d0acef50-c57a-4ec9-becf-c9addf400c1c"/>
+        </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="438fdf88-f97e-463a-b1c6-4a0c8378c8a8"
             ReqIFDescription="Rationale: the drinker should meet hot liquid only in the cup. Refines: UR-B-06 (b). Scenario: QAS-7 Safe everyday use, chain Operate Safely. Property: hot_liquid_or_steam_to_drinker (none). Verification: Test (proposed category), observing a serving, including with no vessel in place and at the end of the cycle. Evidence: U for the need. Draft: NOTE-0015."
             ReqIFLongName="Safe use, hot liquid and steam" ReqIFName="CR-07-B" ReqIFPrefix="CR-07-B"
-            ReqIFText="During a serving, the system shall not let hot liquid or steam reach the drinker, other than in the served coffee."/>
+            ReqIFText="During a serving, the system shall not let hot liquid or steam reach the drinker, other than in the served coffee.">
+          <ownedRelations xsi:type="Requirements:InternalRelation" id="fbec30fc-39ba-49df-b1a7-2d57005b0beb"
+              target="#6df41463-15ae-48c0-890b-4f581d8f33af" source="#438fdf88-f97e-463a-b1c6-4a0c8378c8a8"/>
+        </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="93cfc5a3-0164-44c7-b119-f5ddc5aac6b7"
             ReqIFDescription="Rationale: sharp or moving parts should be out of the drinker's reach in normal use; the K-Duo guide cautions about sharp parts (OBS-0006). Refines: UR-B-06 (c). Scenario: QAS-7 Safe everyday use, chain Operate Safely. Property: reachable_sharp_or_moving_parts (none) and access_probe. Verification: Test (proposed category) with the standard test finger (probe B of IEC 61032), and the child test finger where IEC 60335-1 requires it. Evidence: S for the probe (IEC 60335-1 uses probe B for access to hazardous parts); U for the need. Draft: NOTE-0015."
             ReqIFLongName="Safe use, no reachable sharp or moving parts" ReqIFName="CR-07-C"
-            ReqIFPrefix="CR-07-C" ReqIFText="During normal use, the system shall not allow the drinker to reach sharp or moving parts with the standard test finger."/>
+            ReqIFPrefix="CR-07-C" ReqIFText="During normal use, the system shall not allow the drinker to reach sharp or moving parts with the standard test finger.">
+          <ownedRelations xsi:type="Requirements:InternalRelation" id="c6ceb599-18ac-431f-bcf5-7bd59b5b93bf"
+              target="#6df41463-15ae-48c0-890b-4f581d8f33af" source="#93cfc5a3-0164-44c7-b119-f5ddc5aac6b7"/>
+        </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="6fbd4a35-22fa-4219-9435-0cc31bedc908"
             ReqIFDescription="Rationale: recognized standards give tested limits and methods for appliances that heat liquids. Refines: UR-B-06 (d). Scenario: QAS-7 Safe everyday use, chain Operate Safely. Property: standards. Verification: Analysis and Inspection (proposed category), by a compliance review against the listed standards. Evidence: S for the candidates' scope (IEC 60335-2-15 lists coffee-makers; NOTE-0008); which standards apply depends on the market, so the list is to be confirmed. Draft: NOTE-0015."
             ReqIFLongName="Safe use, applicable standards met" ReqIFName="CR-07-D"
-            ReqIFPrefix="CR-07-D" ReqIFText="The system shall meet the household appliance safety standards that apply to it, which shall be identified and listed (candidates: IEC 60335-1 and IEC 60335-2-15)."/>
+            ReqIFPrefix="CR-07-D" ReqIFText="The system shall meet the household appliance safety standards that apply to it, which shall be identified and listed (candidates: IEC 60335-1 and IEC 60335-2-15).">
+          <ownedRelations xsi:type="Requirements:InternalRelation" id="1684f464-5d9b-4d6a-beff-3e7a0a1483ee"
+              target="#6df41463-15ae-48c0-890b-4f581d8f33af" source="#6fbd4a35-22fa-4219-9435-0cc31bedc908"/>
+        </ownedRequirements>
       </ownedExtensions>
       <ownedFunctionPkg xsi:type="org.polarsys.capella.core.data.ctx:SystemFunctionPkg"
           id="5b14bee8-7cbe-4bef-9590-72cdf36ca901" name="System Functions">
