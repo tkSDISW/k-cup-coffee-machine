@@ -278,7 +278,7 @@
                 id="73d68363-f408-49e4-a974-83adc4447365" involved="#75662e78-eaa8-415d-97f2-0c7ee41ae8f8"/>
           </ownedFunctionalChains>
           <ownedFunctionalChains xsi:type="org.polarsys.capella.core.data.oa:OperationalProcess"
-              id="669a4b93-b61a-4f28-8d63-6f53278a2c7c" name="Operate Safely">
+              id="669a4b93-b61a-4f28-8d63-6f53278a2c7c" name="Operate Safely" description="The drinker uses the equipment safely: safety guidance from support and the equipment&amp;#x27;s status inform the decision to request a serving. Supports: Operate safely around heat, electricity and sharp parts. Draft: engineer&amp;#x27;s addition after NOTE-0007; description added in the DEC-0019 tidy-up.">
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
                 id="f0739542-11b1-4868-9be8-d140380fb387" involved="#7a53877c-d1b0-4cc8-b491-b5a90617e2f9"
                 source="#79b60cdb-1a0b-43ff-92a3-8b7f9b9cd072" target="#a9ab48e3-9480-46c7-ba88-1dea77ce36c8"/>
@@ -375,7 +375,7 @@
               id="681f2ab8-c54c-499f-8e8b-118e4b8d0ddc" name="Provide electrical power"
               description="The utilities supply provides electrical power. Supports: Make the equipment ready for use; Return to readiness after idle. Draft: NOTE-0007."/>
           <ownedFunctions xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
-              id="b788c035-ac84-4115-9e6d-53c2505d9dea" name="Operate Safely "/>
+              id="b788c035-ac84-4115-9e6d-53c2505d9dea" name="Operate Safely" description="The drinker uses the equipment safely: safety guidance and the equipment&amp;#x27;s status are taken into account before a serving is requested, and heat, electricity and sharp parts are handled with care. Supports: Operate safely around heat, electricity and sharp parts. Draft: engineer&amp;#x27;s addition after NOTE-0007; description added in the DEC-0019 tidy-up."/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
               id="8fbb88f5-ac07-4fb8-9279-98fbbe208fa1" name="Prepare a serving of coffee"
               description="The drinker&amp;#x27;s request for a serving. Draft: NOTE-0007, process PR1."
@@ -500,14 +500,18 @@
               target="#a6b8ba51-8c1c-40e1-9e3a-c9c04c3f90ad" source="#195532e2-518e-41ec-9383-3c1b756bcd78"
               exchangedItems="#f3dbf739-ea5f-4c1a-88ed-c60bfb7a6197"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="7a53877c-d1b0-4cc8-b491-b5a90617e2f9" name="Interaction 30" target="#b788c035-ac84-4115-9e6d-53c2505d9dea"
-              source="#d4e61441-5a8f-47d4-bc43-31e59d896bf5"/>
+              id="7a53877c-d1b0-4cc8-b491-b5a90617e2f9" name="Safety guidance" target="#b788c035-ac84-4115-9e6d-53c2505d9dea"
+              source="#d4e61441-5a8f-47d4-bc43-31e59d896bf5" description="Support gives the drinker guidance on using the equipment safely. Draft: DEC-0019 tidy-up."
+              exchangedItems="#e8a8a241-f753-4fea-854e-c4b27cbc61c4"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="d7f6ac1c-df2c-4f0d-bb83-75ea1598f5b9" name="Interaction 31" target="#30d58150-a1d2-405b-89d1-9cae77c5590d"
-              source="#b788c035-ac84-4115-9e6d-53c2505d9dea"/>
+              id="d7f6ac1c-df2c-4f0d-bb83-75ea1598f5b9" name="Safe operating condition"
+              target="#30d58150-a1d2-405b-89d1-9cae77c5590d" source="#b788c035-ac84-4115-9e6d-53c2505d9dea"
+              description="The drinker proceeds to choose and request a serving once the equipment can be used safely. Draft: DEC-0019 tidy-up (assumed; to confirm)."
+              exchangedItems="#5d7fc986-974c-4b0b-9ec0-04ef2bb4ae60"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="1a90b941-d134-4872-b49b-ee8d480c9d30" name="Interaction 32" target="#b788c035-ac84-4115-9e6d-53c2505d9dea"
-              source="#ea71ea52-cb34-46f2-bace-1f74757004e7"/>
+              id="1a90b941-d134-4872-b49b-ee8d480c9d30" name="Equipment status" target="#b788c035-ac84-4115-9e6d-53c2505d9dea"
+              source="#ea71ea52-cb34-46f2-bace-1f74757004e7" description="The drinker takes the equipment&amp;#x27;s status into account when operating it safely. Draft: DEC-0019 tidy-up."
+              exchangedItems="#88002060-fd8d-44e5-a32b-1691d5d21fac"/>
         </ownedOperationalActivities>
       </ownedFunctionPkg>
       <ownedAbstractCapabilityPkg xsi:type="org.polarsys.capella.core.data.oa:OperationalCapabilityPkg"
