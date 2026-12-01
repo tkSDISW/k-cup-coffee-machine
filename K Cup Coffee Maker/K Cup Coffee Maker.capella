@@ -969,56 +969,56 @@
             ReqIFLongName="Clearing effort, steps" ReqIFName="CR-06-A" ReqIFPrefix="CR-06-A"
             ReqIFText="Upon the drinker clearing the liquid the system has captured, the system shall allow it to be cleared in no more than 3 drinker steps.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="c1007210-213e-427f-adb2-d5380865db98"
-              target="#0ae068bc-8780-4314-b200-46989e8c88ca" source="#a82273bf-24bb-4ebf-b73d-55f9b54d64c3"/>
+              source="#a82273bf-24bb-4ebf-b73d-55f9b54d64c3" target="#0ae068bc-8780-4314-b200-46989e8c88ca"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="645f79a8-89c5-4abc-b863-bb5494741f60"
             ReqIFDescription="Rationale: clearing a spill should be quick. Refines: UR-G-13. Scenario: QAS-6 Clearing effort, chain Contain Spills and Drips. Property: max_time_s (30 s). Verification: Test (proposed category), timed from the first action until the system is ready again, after a full large serving has been captured. Value basis: an assumption, confirmed by the engineer; no published figure found (NOTE-0014). Draft: NOTE-0014."
             ReqIFLongName="Clearing effort, time" ReqIFName="CR-06-B" ReqIFPrefix="CR-06-B"
             ReqIFText="Upon the drinker clearing the liquid the system has captured, the system shall allow it to be cleared in no more than 30 seconds.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="167a1f26-f067-4a5e-a997-9351ff66872a"
-              target="#0ae068bc-8780-4314-b200-46989e8c88ca" source="#645f79a8-89c5-4abc-b863-bb5494741f60"/>
+              source="#645f79a8-89c5-4abc-b863-bb5494741f60" target="#0ae068bc-8780-4314-b200-46989e8c88ca"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="acb9ec3c-a803-45db-a838-4d3aa34079cb"
             ReqIFDescription="Rationale: clearing a spill should need nothing beyond the drinker's hands. Refines: UR-G-13. Scenario: QAS-6 Clearing effort, chain Contain Spills and Drips. Property: tools_required (none). Verification: Demonstration (proposed category). Evidence: U for the need. Draft: NOTE-0014."
             ReqIFLongName="Clearing effort, no tools" ReqIFName="CR-06-C" ReqIFPrefix="CR-06-C"
             ReqIFText="Upon the drinker clearing the liquid the system has captured, the system shall allow it to be cleared without tools.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="fc17c32e-c732-4bbf-9e61-2abd9d103512"
-              target="#0ae068bc-8780-4314-b200-46989e8c88ca" source="#acb9ec3c-a803-45db-a838-4d3aa34079cb"/>
+              source="#acb9ec3c-a803-45db-a838-4d3aa34079cb" target="#0ae068bc-8780-4314-b200-46989e8c88ca"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="5f0cb4c5-a564-4f2e-8cf2-2c805feb8033"
             ReqIFDescription="Rationale: clearing a spill should not leave the drinker handling loose material, in keeping with the mess thesis. Refines: UR-G-13. Scenario: QAS-6 Clearing effort, chain Contain Spills and Drips. Property: loose_waste_handled (none). Verification: Demonstration (proposed category). Evidence: U for the need. Draft: NOTE-0014."
             ReqIFLongName="Clearing effort, no loose waste" ReqIFName="CR-06-D" ReqIFPrefix="CR-06-D"
             ReqIFText="Upon the drinker clearing the liquid the system has captured, the system shall allow it to be cleared without the drinker handling loose waste.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="f8ef4824-ce23-4ed1-a537-0ed50b225cd5"
-              target="#0ae068bc-8780-4314-b200-46989e8c88ca" source="#5f0cb4c5-a564-4f2e-8cf2-2c805feb8033"/>
+              source="#5f0cb4c5-a564-4f2e-8cf2-2c805feb8033" target="#0ae068bc-8780-4314-b200-46989e8c88ca"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="d0acef50-c57a-4ec9-becf-c9addf400c1c"
             ReqIFDescription="Rationale: a surface the drinker can touch should not burn on brief contact. Refines: UR-B-06 (a). Scenario: QAS-7 Safe everyday use, chain Operate Safely. Property: max_touchable_surface_temp_c (55 °C). Verification: Test (proposed category), measuring surface temperatures during and after a serving and after repeated servings. Value basis: burn thresholds for brief skin contact are about 55 to 58 °C for uncoated metal at 4 to 10 seconds and higher for coated or plastic surfaces (NOTE-0015); 55 °C is a conservative proposal and the standards in CR-07-D may set other limits. Proposed value, to confirm. Draft: NOTE-0015."
             ReqIFLongName="Safe use, touchable surface temperature" ReqIFName="CR-07-A"
             ReqIFPrefix="CR-07-A" ReqIFText="During and after a serving, the system shall keep every surface the drinker can touch during normal use at or below 55 °C.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="b22fc286-a24b-4111-b33d-e439fd6e5bd7"
-              target="#6df41463-15ae-48c0-890b-4f581d8f33af" source="#d0acef50-c57a-4ec9-becf-c9addf400c1c"/>
+              source="#d0acef50-c57a-4ec9-becf-c9addf400c1c" target="#6df41463-15ae-48c0-890b-4f581d8f33af"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="438fdf88-f97e-463a-b1c6-4a0c8378c8a8"
             ReqIFDescription="Rationale: the drinker should meet hot liquid only in the cup. Refines: UR-B-06 (b). Scenario: QAS-7 Safe everyday use, chain Operate Safely. Property: hot_liquid_or_steam_to_drinker (none). Verification: Test (proposed category), observing a serving, including with no vessel in place and at the end of the cycle. Evidence: U for the need. Draft: NOTE-0015."
             ReqIFLongName="Safe use, hot liquid and steam" ReqIFName="CR-07-B" ReqIFPrefix="CR-07-B"
             ReqIFText="During a serving, the system shall not let hot liquid or steam reach the drinker, other than in the served coffee.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="fbec30fc-39ba-49df-b1a7-2d57005b0beb"
-              target="#6df41463-15ae-48c0-890b-4f581d8f33af" source="#438fdf88-f97e-463a-b1c6-4a0c8378c8a8"/>
+              source="#438fdf88-f97e-463a-b1c6-4a0c8378c8a8" target="#6df41463-15ae-48c0-890b-4f581d8f33af"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="93cfc5a3-0164-44c7-b119-f5ddc5aac6b7"
             ReqIFDescription="Rationale: sharp or moving parts should be out of the drinker's reach in normal use; the K-Duo guide cautions about sharp parts (OBS-0006). Refines: UR-B-06 (c). Scenario: QAS-7 Safe everyday use, chain Operate Safely. Property: reachable_sharp_or_moving_parts (none) and access_probe. Verification: Test (proposed category) with the standard test finger (probe B of IEC 61032), and the child test finger where IEC 60335-1 requires it. Evidence: S for the probe (IEC 60335-1 uses probe B for access to hazardous parts); U for the need. Draft: NOTE-0015."
             ReqIFLongName="Safe use, no reachable sharp or moving parts" ReqIFName="CR-07-C"
             ReqIFPrefix="CR-07-C" ReqIFText="During normal use, the system shall not allow the drinker to reach sharp or moving parts with the standard test finger.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="c6ceb599-18ac-431f-bcf5-7bd59b5b93bf"
-              target="#6df41463-15ae-48c0-890b-4f581d8f33af" source="#93cfc5a3-0164-44c7-b119-f5ddc5aac6b7"/>
+              source="#93cfc5a3-0164-44c7-b119-f5ddc5aac6b7" target="#6df41463-15ae-48c0-890b-4f581d8f33af"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="6fbd4a35-22fa-4219-9435-0cc31bedc908"
             ReqIFDescription="Rationale: recognized standards give tested limits and methods for appliances that heat liquids. Refines: UR-B-06 (d). Scenario: QAS-7 Safe everyday use, chain Operate Safely. Property: standards. Verification: Analysis and Inspection (proposed category), by a compliance review against the listed standards. Evidence: S for the candidates' scope (IEC 60335-2-15 lists coffee-makers; NOTE-0008); which standards apply depends on the market, so the list is to be confirmed. Draft: NOTE-0015."
             ReqIFLongName="Safe use, applicable standards met" ReqIFName="CR-07-D"
             ReqIFPrefix="CR-07-D" ReqIFText="The system shall meet the household appliance safety standards that apply to it, which shall be identified and listed (candidates: IEC 60335-1 and IEC 60335-2-15).">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="1684f464-5d9b-4d6a-beff-3e7a0a1483ee"
-              target="#6df41463-15ae-48c0-890b-4f581d8f33af" source="#6fbd4a35-22fa-4219-9435-0cc31bedc908"/>
+              source="#6fbd4a35-22fa-4219-9435-0cc31bedc908" target="#6df41463-15ae-48c0-890b-4f581d8f33af"/>
         </ownedRequirements>
       </ownedExtensions>
       <ownedFunctionPkg xsi:type="org.polarsys.capella.core.data.ctx:SystemFunctionPkg"
@@ -1464,6 +1464,11 @@
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
                 id="b50638b0-cc24-4869-ba6f-b4830b205b2b" involved="#d5352e59-8755-497b-8d0d-72769b77a2a5"
                 source="#47646f66-6a79-427d-9a61-1c059ab699f2" target="#4e9a966c-58d7-451c-b49f-37e5cf774753"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="29fa4d09-a165-46fc-aefc-382a11258b35" involved="#6f4ebab9-e934-4e0c-b39d-01b74e631a8f"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="2a500ff7-77df-47d5-ba11-aed73806d5d7" involved="#87a9091e-e760-4b6f-a816-f357a6dfbc81"
+                source="#6684724e-5d17-485e-a852-11d48ea8513a" target="#29fa4d09-a165-46fc-aefc-382a11258b35"/>
             <ownedFunctionalChainRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainRealization"
                 id="7215e841-566a-4c12-94e4-0b7295d3d885" targetElement="#669a4b93-b61a-4f28-8d63-6f53278a2c7c"
                 sourceElement="#a47442ac-9da1-4d37-b213-e362ae9abafc"/>
