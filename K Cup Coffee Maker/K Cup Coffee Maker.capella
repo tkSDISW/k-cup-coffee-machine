@@ -53,9 +53,9 @@
             ReqIFLongName="Coffee varieties" ReqIFName="UR-B-01" ReqIFPrefix="UR-B-01"
             ReqIFText="The system shall support at least three distinct coffee varieties: one preferred by a first drinker, one preferred by a second drinker, and one reduced-caffeine variety (for example half-caffeine) for daytime use."/>
         <ownedRequirements xsi:type="Requirements:Requirement" id="c9d15656-7110-46c0-91bc-c8120aaa9ac0"
-            ReqIFDescription="Rationale: coffee should be hot enough to enjoy and not hotter than a stated upper limit. Capabilities (NOTE-0002): 1. Verification: Test (proposed category). Evidence: U; values TBD. Draft: NOTE-0003 revision 2, DEC-0009."
+            ReqIFDescription="Rationale: coffee should be hot enough to enjoy and not hotter than a stated upper limit. Capabilities (NOTE-0002): 1. Verification: Test (proposed category). Evidence: U (limits needed; drinker's perspective, DEC-0009). Limits: Tmin 60 °C from the preferred drinking temperature of about 60 °C; Tmax 65 °C chosen by the engineer as the more cautious value below the 71 °C upper end of a recommended service range (NOTE-0013). Draft: NOTE-0003 revision 2, DEC-0009."
             ReqIFLongName="Serving temperature as experienced by the drinker" ReqIFName="UR-B-02"
-            ReqIFPrefix="UR-B-02" ReqIFText="The coffee shall be at a serving temperature, as experienced by the drinker at the point of delivery, of no less than Tmin and no more than Tmax (values TBD). The measurement shall be defined: vessel, probe position, and time after delivery starts."/>
+            ReqIFPrefix="UR-B-02" ReqIFText="The coffee shall be at a serving temperature, as experienced by the drinker at the point of delivery, of no less than 60 °C and no more than 65 °C. The measurement shall be defined: vessel, probe position, and time after delivery starts."/>
         <ownedRequirements xsi:type="Requirements:Requirement" id="ae623cc6-3380-4b94-a316-5fb3fd7ced9a"
             ReqIFDescription="Rationale: strength can be compared across varieties and designs only if it is defined the same way. Capabilities (NOTE-0002): 2. Verification: Test and Analysis (proposed category). Evidence: U. Draft: NOTE-0003 revision 2, DEC-0009."
             ReqIFLongName="Coffee strength defined against baselines" ReqIFName="UR-B-03"
@@ -916,44 +916,44 @@
       <ownedExtensions xsi:type="CapellaRequirements:CapellaModule" id="315e2e6b-bb14-4b55-893c-d9c519309d0e"
           ReqIFLongName="Customer Requirements">
         <ownedRequirements xsi:type="Requirements:Requirement" id="66eacbd5-3c09-40ad-ace4-8f2790ed6796"
-            ReqIFDescription="Rationale: a serving should arrive quickly when the system is ready. Refines: UR-B-04 (case a, ready). Scenario: QAS-1 Cycle time, chain Prepare a Serving of Coffee. Property: threshold_ready_s. Verification: Test (proposed category), timed runs from the serving request to the served coffee at serving temperature. Evidence: U for the need; value TBD. Draft: NOTE-0011."
+            ReqIFDescription="Rationale: a serving should arrive quickly when the system is ready. Refines: UR-B-04 (case a, ready). Scenario: QAS-1 Cycle time, chain Prepare a Serving of Coffee. Property: threshold_ready_s (90 s). Verification: Test (proposed category), timed runs from the serving request to the served coffee at serving temperature. Value basis: a threshold near published performance of a representative product (NOTE-0013). Draft: NOTE-0011."
             ReqIFLongName="Cycle time, ready state" ReqIFName="CR-01-A" ReqIFPrefix="CR-01-A"
-            ReqIFText="Upon a serving request when the system is in the Ready state, the system shall deliver the served coffee at the serving temperature of UR-B-02 within TBD seconds.">
+            ReqIFText="Upon a serving request when the system is in the Ready state, the system shall deliver the served coffee at the serving temperature of UR-B-02 within 90 seconds.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="c93a9859-1438-4acc-8f97-e8c38abcf325"
               source="#66eacbd5-3c09-40ad-ace4-8f2790ed6796" target="#d3a7b156-986c-43e0-b9df-019d4ba8a963"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="02bdf038-f482-45a1-860e-6f9aea3492b6"
-            ReqIFDescription="Rationale: a serving should still arrive in a stated time after the system has been idle or is cold. Refines: UR-B-04 (case b, idle or cold). Scenario: QAS-1 Cycle time, chains Prepare a Serving of Coffee and Return to Readiness After Idle. Property: threshold_idle_or_cold_s. Verification: Test (proposed category). Evidence: U for the need; value TBD. Draft: NOTE-0011."
+            ReqIFDescription="Rationale: a serving should still arrive in a stated time after the system has been idle or is cold. Refines: UR-B-04 (case b, idle or cold). Scenario: QAS-1 Cycle time, chains Prepare a Serving of Coffee and Return to Readiness After Idle. Property: threshold_idle_or_cold_s (300 s). Verification: Test (proposed category). Value basis: about 4 minutes of initial heating plus about 1 minute to brew, from the K-Duo guide (NOTE-0013). Draft: NOTE-0011."
             ReqIFLongName="Cycle time, idle or cold start" ReqIFName="CR-01-B" ReqIFPrefix="CR-01-B"
-            ReqIFText="&lt;p>Upon a serving request when the system is in the Idle state or cold, the system shall deliver the served coffee at the serving temperature of UR-B-02 within TBD seconds.&lt;/p>&#xA;">
+            ReqIFText="Upon a serving request when the system is in the Idle state or cold, the system shall deliver the served coffee at the serving temperature of UR-B-02 within 300 seconds.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="a337a4e7-8d52-4019-9753-690a5970aa9f"
               source="#02bdf038-f482-45a1-860e-6f9aea3492b6" target="#c9d15656-7110-46c0-91bc-c8120aaa9ac0"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="fd412fa3-74b7-4ee2-9121-56f3a684d447"
-            ReqIFDescription="Rationale: the time between consecutive servings is part of everyday use. Refines: UR-B-04 (case c, consecutive). Scenario: QAS-1 Cycle time, chain Prepare a Serving of Coffee. Property: threshold_consecutive_s. Verification: Test (proposed category). Evidence: U for the need; value TBD. Draft: NOTE-0011."
+            ReqIFDescription="Rationale: the time between consecutive servings is part of everyday use. Refines: UR-B-04 (case c, consecutive). Scenario: QAS-1 Cycle time, chain Prepare a Serving of Coffee. Property: threshold_consecutive_s (120 s). Verification: Test (proposed category). Value basis: about 1 minute of reheating plus about 1 minute to brew, from the K-Duo guide (NOTE-0013). Draft: NOTE-0011."
             ReqIFLongName="Cycle time, consecutive serving" ReqIFName="CR-01-C" ReqIFPrefix="CR-01-C"
-            ReqIFText="Upon a serving request made right after a serving was delivered, the system shall deliver the served coffee at the serving temperature of UR-B-02 within TBD seconds.">
+            ReqIFText="Upon a serving request made right after a serving was delivered, the system shall deliver the served coffee at the serving temperature of UR-B-02 within 120 seconds.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="515049a7-0bee-40ef-b019-ebe699cf37e7"
               source="#fd412fa3-74b7-4ee2-9121-56f3a684d447" target="#c9d15656-7110-46c0-91bc-c8120aaa9ac0"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="762e6c2a-72fb-4dc2-af74-d75b8d61bd4b"
-            ReqIFDescription="Rationale: a reach goal for the ready-state cycle time. Refines: UR-G-11. Scenario: QAS-1 Cycle time, chain Prepare a Serving of Coffee. Property: goal_ready_s. Verification: Test (proposed category). Evidence: A; value TBD. Draft: NOTE-0011."
+            ReqIFDescription="Rationale: a reach goal for the ready-state cycle time. Refines: UR-G-11. Scenario: QAS-1 Cycle time, chain Prepare a Serving of Coffee. Property: goal_ready_s (45 s). Verification: Test (proposed category). Value basis: a goal near the best published 8 oz times (NOTE-0013). Draft: NOTE-0011."
             ReqIFLongName="Cycle time goal, ready state" ReqIFName="CR-01-G" ReqIFPrefix="CR-01-G"
-            ReqIFText="Upon a serving request when the system is in the Ready state, the system shall deliver the served coffee within the goal time of TBD seconds.">
+            ReqIFText="Upon a serving request when the system is in the Ready state, the system shall deliver the served coffee within the goal time of 45 seconds.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="14715730-773b-4cf7-8647-26cbe86f992f"
               source="#762e6c2a-72fb-4dc2-af74-d75b8d61bd4b" target="#d3a7b156-986c-43e0-b9df-019d4ba8a963"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="a521cb8b-0048-40f6-96cb-502cc58b7446"
-            ReqIFDescription="Rationale: a serving delivered with no cup in place is the credible worst case for a spill (DEC-0018). Refines: UR-B-05 (no vessel in place). Scenario: QAS-5 Spill containment, chain Contain Spills and Drips. Property: containment_no_vessel_ml. Verification: Test (proposed category); conditions to define: serving volume and time over which liquid is collected. Evidence: U for the need; value TBD. Draft: NOTE-0011."
+            ReqIFDescription="Rationale: a serving delivered with no cup in place is the credible worst case for a spill (DEC-0018). Refines: UR-B-05 (no vessel in place). Scenario: QAS-5 Spill containment, chain Contain Spills and Drips. Property: containment_no_vessel_ml (355 mL). Verification: Test (proposed category); conditions to define: serving volume and time over which liquid is collected. Value basis: the largest serving is 12 oz, 354.9 mL (NOTE-0013); the value follows the largest serving size. Draft: NOTE-0011."
             ReqIFLongName="Spill containment, no vessel in place" ReqIFName="CR-05-A"
-            ReqIFPrefix="CR-05-A" ReqIFText="&lt;p>Upon a serving request with no vessel in place, the system shall contain the liquid of one large serving (TBD mL, the volume of the largest serving the system offers) so that none of it reaches the surrounding surface.&lt;/p>&#xA;">
+            ReqIFPrefix="CR-05-A" ReqIFText="Upon a serving request with no vessel in place, the system shall contain the liquid of one large serving (355 mL, the volume of the largest serving the system offers) so that none of it reaches the surrounding surface.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="c1330667-9035-4666-b35f-d35220b3ff59"
               source="#a521cb8b-0048-40f6-96cb-502cc58b7446" target="#a6b27b20-ed5b-442c-9bbf-4e7b4053aeb1"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="c37faad0-ed05-473e-8ddd-9ea99babaf01"
-            ReqIFDescription="Rationale: even with a cup in place, the liquid that escapes it should stay below a stated amount. Refines: UR-B-05 (vessel in place). Scenario: QAS-5 Spill containment, chain Contain Spills and Drips. Property: max_escape_with_vessel_ml. Verification: Test (proposed category); conditions to define: vessel and serving volume. Evidence: U for the need; value TBD. Draft: NOTE-0011."
+            ReqIFDescription="Rationale: even with a cup in place, the liquid that escapes it should stay below a stated amount. Refines: UR-B-05 (vessel in place). Scenario: QAS-5 Spill containment, chain Contain Spills and Drips. Property: max_escape_with_vessel_ml (2 mL). Verification: Test (proposed category); conditions to define: vessel and serving volume. Value basis: an engineer's assumption of about half a teaspoon, with no published figure (NOTE-0013). Draft: NOTE-0011."
             ReqIFLongName="Spill escape limit, vessel in place" ReqIFName="CR-05-B"
-            ReqIFPrefix="CR-05-B" ReqIFText="Upon delivery of a serving into a vessel, the system shall limit the liquid that escapes the vessel to no more than TBD millilitres per serving.">
+            ReqIFPrefix="CR-05-B" ReqIFText="Upon delivery of a serving into a vessel, the system shall limit the liquid that escapes the vessel to no more than 2 millilitres per serving.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="c0e5310b-e506-4972-96bf-e38df6a1dccd"
               source="#c37faad0-ed05-473e-8ddd-9ea99babaf01" target="#a6b27b20-ed5b-442c-9bbf-4e7b4053aeb1"/>
         </ownedRequirements>
