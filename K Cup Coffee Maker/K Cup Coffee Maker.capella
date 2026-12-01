@@ -2437,7 +2437,7 @@
             id="a655ae7a-8190-4db4-892a-e951c64d1a33" targetElement="#6c83cbaa-79b0-4c3f-974b-47f3932f205d"
             sourceElement="#8b66229a-12ee-420f-927b-a10bb84026b5"/>
         <ownedParts xsi:type="org.polarsys.capella.core.data.cs:Part" id="8b66229a-12ee-420f-927b-a10bb84026b5"
-            name="System" abstractType="#f6ba6adf-2d63-4eda-89aa-30b51365a9b3"/>
+            name="K Cup Coffer Maker" abstractType="#f6ba6adf-2d63-4eda-89aa-30b51365a9b3"/>
         <ownedParts xsi:type="org.polarsys.capella.core.data.cs:Part" id="9f1b6257-c342-4e1c-80e8-0e916d9d4ad2"
             name="Coffee Drinker" abstractType="#48cec2d7-a992-4ee4-b460-0d5af5d65ac0"/>
         <ownedParts xsi:type="org.polarsys.capella.core.data.cs:Part" id="6c2b29ab-e423-44a8-b76a-54bf6ed73c99"
@@ -2449,7 +2449,7 @@
         <ownedParts xsi:type="org.polarsys.capella.core.data.cs:Part" id="57862ae1-c172-417f-98b3-0eedf9287b2b"
             name="Utilities Supply" abstractType="#9761e399-62d6-46ac-a08d-f42597031665"/>
         <ownedSystemComponents xsi:type="org.polarsys.capella.core.data.ctx:SystemComponent"
-            id="f6ba6adf-2d63-4eda-89aa-30b51365a9b3" name="System" description="The equipment that turns supplies and water into a served cup of coffee on request, and stays ready between uses. Modeled as a generic entity; later phases describe the specific design.">
+            id="f6ba6adf-2d63-4eda-89aa-30b51365a9b3" name="K Cup Coffer Maker" description="The equipment that turns supplies and water into a served cup of coffee on request, and stays ready between uses. Modeled as a generic entity; later phases describe the specific design.">
           <ownedTraces xsi:type="org.polarsys.capella.core.data.capellacommon:TransfoLink"
               id="66a73710-4f3a-4ed1-98a8-f2a58b28f08d" targetElement="#757ec505-7c2e-4e75-89e7-f366bbee04db"
               sourceElement="#e0783beb-8e65-485a-a2f4-d0060bce7036"/>
