@@ -65,9 +65,9 @@
             ReqIFLongName="Spill and drip containment" ReqIFName="UR-B-05" ReqIFPrefix="UR-B-05"
             ReqIFText="The system shall contain the liquid of one large serving (the volume of the largest serving the system offers, 355 mL) delivered when no vessel is in place, so that it does not reach the surrounding surface. With a vessel in place, the liquid that spills or drips outside it shall not exceed 2 millilitres per serving under normal use. The measurement conditions shall be defined: vessel, serving volume, and the time over which drips are collected."/>
         <ownedRequirements xsi:type="Requirements:Requirement" id="6df41463-15ae-48c0-890b-4f581d8f33af"
-            ReqIFDescription="Rationale: everyday use involves heat, electricity and sharp parts; the K-Duo guide cautions about sharp parts and hot liquid. To satisfy: Operate safely around heat, electricity and sharp parts. Verification: Test, Inspection and Analysis (proposed category). Evidence: S (guide cautions); the 55 °C value is a proposal grounded in burn thresholds (NOTE-0015); standards are candidates to confirm for the market (IEC 60335-1 and IEC 60335-2-15). Refined by CR-07-A to CR-07-D. Draft: NOTE-0008."
+            ReqIFDescription="Rationale: everyday use involves heat, electricity and sharp parts; the K-Duo guide cautions about sharp parts and hot liquid. To satisfy: Operate safely around heat, electricity and sharp parts. Verification: Test, Inspection and Analysis (proposed category). Evidence: S (guide cautions); the 48 °C value is the engineer's choice, grounded in the burn threshold for long skin contact (NOTE-0015, DEC-0027); standards are IEC 60335-1 and IEC 60335-2-15, confirmed by the engineer. Refined by CR-07-A to CR-07-D. Draft: NOTE-0008."
             ReqIFLongName="Safe everyday use" ReqIFName="UR-B-06" ReqIFPrefix="UR-B-06"
-            ReqIFText="The system shall be safe for everyday use by a typical adult drinker: (a) surfaces the drinker can touch during normal use shall not exceed 55 °C during or after a serving; (b) hot liquid and steam shall not reach the drinker except in the served coffee; (c) sharp or moving parts shall not be reachable during normal use; (d) the safety standards that apply shall be identified and met."/>
+            ReqIFText="The system shall be safe for everyday use by a typical adult drinker: (a) surfaces the drinker can touch during normal use shall not exceed 48 °C during or after a serving; (b) hot liquid and steam shall not reach the drinker except in the served coffee; (c) sharp or moving parts shall not be reachable during normal use; (d) the safety standards that apply shall be identified and met."/>
         <ownedRequirements xsi:type="Requirements:Requirement" id="51de8dc9-b1d8-42c9-acbb-d9600af0a3ea"
             ReqIFDescription="Rationale: the same simple routine should work at altitude and with different vessels. To satisfy: Operate across a range of conditions. Verification: Test (proposed category). Evidence: S (the guide describes an altitude setting and vessel options); I (ambient and water ranges); A (values). Draft: NOTE-0008."
             ReqIFLongName="Operating conditions" ReqIFName="UR-B-07" ReqIFPrefix="UR-B-07"
@@ -993,9 +993,9 @@
               source="#5f0cb4c5-a564-4f2e-8cf2-2c805feb8033" target="#0ae068bc-8780-4314-b200-46989e8c88ca"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="d0acef50-c57a-4ec9-becf-c9addf400c1c"
-            ReqIFDescription="Rationale: a surface the drinker can touch should not burn on brief contact. Refines: UR-B-06 (a). Scenario: QAS-7 Safe everyday use, chain Operate Safely. Property: max_touchable_surface_temp_c (55 °C). Verification: Test (proposed category), measuring surface temperatures during and after a serving and after repeated servings. Value basis: burn thresholds for brief skin contact are about 55 to 58 °C for uncoated metal at 4 to 10 seconds and higher for coated or plastic surfaces (NOTE-0015); 55 °C is a conservative proposal and the standards in CR-07-D may set other limits. Proposed value, to confirm. Draft: NOTE-0015."
+            ReqIFDescription="Rationale: a surface the drinker can touch, including one held for a long time such as a handle, should not burn. Refines: UR-B-06 (a). Scenario: QAS-7 Safe everyday use, chain Operate Safely. Property: max_touchable_surface_temp_c (48 °C). Verification: Test (proposed category), measuring surface temperatures during and after a serving and after repeated servings. Value basis: the burn threshold for long skin contact is about 43 to 48 °C, and the engineer chose 48 °C as a single conservative limit for every touchable surface (NOTE-0015, DEC-0027); the standards in CR-07-D may set other limits. Draft: NOTE-0015."
             ReqIFLongName="Safe use, touchable surface temperature" ReqIFName="CR-07-A"
-            ReqIFPrefix="CR-07-A" ReqIFText="During and after a serving, the system shall keep every surface the drinker can touch during normal use at or below 55 °C.">
+            ReqIFPrefix="CR-07-A" ReqIFText="During and after a serving, the system shall keep every surface the drinker can touch during normal use at or below 48 °C.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="b22fc286-a24b-4111-b33d-e439fd6e5bd7"
               source="#d0acef50-c57a-4ec9-becf-c9addf400c1c" target="#6df41463-15ae-48c0-890b-4f581d8f33af"/>
         </ownedRequirements>
@@ -1433,7 +1433,7 @@
                   id="39b07e80-bce1-490a-9f06-c6d8f2921652" name="refines" value="UR-B-06"/>
               <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
                   id="bfaf3a34-b7fe-4d83-b735-84e8ef4a1218" name="max_touchable_surface_temp_c"
-                  value="55"/>
+                  value="48"/>
               <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
                   id="e5dfb688-82eb-4095-9828-0e401f60771c" name="hot_liquid_or_steam_to_drinker"
                   value="none"/>
