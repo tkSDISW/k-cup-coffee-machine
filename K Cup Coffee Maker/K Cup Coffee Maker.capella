@@ -2027,6 +2027,9 @@
         <ownedCapabilities xsi:type="org.polarsys.capella.core.data.ctx:Capability"
             id="ad6f9854-ceb6-41a2-a201-379cb686381c" name="Keep the equipment supplied with water"
             description="Need served: a ready water supply. Drivers: convenience. Draft: NOTE-0002 revision 2, capability 7.">
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="038918d1-6f07-4312-81b9-b0ff7b69edb4" ReqIFLongName="Satisfy" source="#ad6f9854-ceb6-41a2-a201-379cb686381c"
+              target="#88b90f2f-0f33-4841-beae-3f839583471a"/>
           <ownedTraces xsi:type="org.polarsys.capella.core.data.capellacommon:TransfoLink"
               id="eb3de45d-9d11-4e39-be0c-ce67248e9a62" targetElement="#f8caa848-403e-4f4e-b64e-4a2a8cce56e0"
               sourceElement="#50e0d3d6-7155-4afe-a375-f0b008a1e273"/>
@@ -2159,9 +2162,6 @@
           <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
               id="8ccdb560-acc5-4c35-b30a-247cf3249e07" ReqIFLongName="Satisfy" source="#c9135281-b35b-4d01-a9cc-dc2485dfa057"
               target="#51de8dc9-b1d8-42c9-acbb-d9600af0a3ea"/>
-          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
-              id="a8b1ddac-21f1-4878-a30d-9a5604e31953" ReqIFLongName="Satisfy" source="#c9135281-b35b-4d01-a9cc-dc2485dfa057"
-              target="#f048070e-743f-4b1b-b983-045c48403679"/>
           <ownedTraces xsi:type="org.polarsys.capella.core.data.capellacommon:TransfoLink"
               id="f3178a4f-642b-4505-943e-5b4c73e271cc" targetElement="#4b142794-6375-4119-934f-e939e2467cb8"
               sourceElement="#d06da5e4-9dca-4621-8726-8a4cdeea4de4"/>
@@ -2193,9 +2193,6 @@
           <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
               id="9e595e05-6451-4065-a7ac-4afd4cb81c34" ReqIFLongName="Satisfy" source="#ef8a1130-24a2-4e09-8ef9-eb2ed1228d15"
               target="#60f7a974-25a0-4efa-a1ee-9810ceca3aed"/>
-          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
-              id="964ffda7-3717-48da-a50c-ea8310e2bb97" ReqIFLongName="Satisfy" source="#ef8a1130-24a2-4e09-8ef9-eb2ed1228d15"
-              target="#88b90f2f-0f33-4841-beae-3f839583471a"/>
           <ownedTraces xsi:type="org.polarsys.capella.core.data.capellacommon:TransfoLink"
               id="e27bdccd-767b-4006-94a3-c98980529fae" targetElement="#d2411395-b117-497a-a51f-ed49a1dee1e7"
               sourceElement="#eebc28c3-1d72-4c56-908d-6427ef0ece2c"/>
