@@ -49,7 +49,7 @@
             ReqIFLongName="Coffee preparation cycle time" ReqIFName="UR-B-04" ReqIFPrefix="UR-B-04"
             ReqIFText="The coffee preparation cycle time shall be defined and bounded: (a) from request to coffee available at serving temperature when the system is ready (90 seconds); (b) from a cold or idle start (300 seconds); (c) between consecutive servings (120 seconds)."/>
         <ownedRequirements xsi:type="Requirements:Requirement" id="b9ec03d9-dc96-43dd-a29d-9980479f0ab3"
-            ReqIFDescription="Rationale: different preferences in one household; a lighter option for later in the day. Capabilities (NOTE-0002): 2, 3. Verification: Demonstration (proposed category). Evidence: U. Draft: NOTE-0003 revision 2."
+            ReqIFDescription="Rationale: different preferences in one household; a lighter option for later in the day. Capabilities (NOTE-0002): 2, 3. Verification: Demonstration (proposed category). Evidence: U. Refined by CR-04-A, CR-04-B and CR-04-C. Draft: NOTE-0003 revision 2."
             ReqIFLongName="Coffee varieties" ReqIFName="UR-B-01" ReqIFPrefix="UR-B-01"
             ReqIFText="The system shall support at least three distinct coffee varieties: one preferred by a first drinker, one preferred by a second drinker, and one reduced-caffeine variety (for example half-caffeine) for daytime use."/>
         <ownedRequirements xsi:type="Requirements:Requirement" id="c9d15656-7110-46c0-91bc-c8120aaa9ac0"
@@ -69,9 +69,9 @@
             ReqIFLongName="Safe everyday use" ReqIFName="UR-B-06" ReqIFPrefix="UR-B-06"
             ReqIFText="The system shall be safe for everyday use by a typical adult drinker: (a) surfaces the drinker can touch during normal use shall not exceed 48 °C during or after a serving; (b) hot liquid and steam shall not reach the drinker except in the served coffee; (c) sharp or moving parts shall not be reachable during normal use; (d) the safety standards that apply shall be identified and met."/>
         <ownedRequirements xsi:type="Requirements:Requirement" id="51de8dc9-b1d8-42c9-acbb-d9600af0a3ea"
-            ReqIFDescription="Rationale: the same simple routine should work at altitude and with different vessels. To satisfy: Operate across a range of conditions. Verification: Test (proposed category). Evidence: S (the guide describes an altitude setting and vessel options); I (ambient and water ranges); A (values). Draft: NOTE-0008."
+            ReqIFDescription="Rationale: the same simple routine should work at altitude and with different vessels. To satisfy: Operate across a range of conditions. Verification: Test (proposed category). Evidence: S for the altitude baseline, the water ranges and the vessel clearances; A for the ambient range; values are proposals (NOTE-0017), refined by CR-08-A to CR-08-D. Draft: NOTE-0008."
             ReqIFLongName="Operating conditions" ReqIFName="UR-B-07" ReqIFPrefix="UR-B-07"
-            ReqIFText="The system shall meet UR-B-02 (serving temperature) and UR-B-03 (strength) across the stated operating conditions: ambient temperature TBD to TBD °C; altitude up to TBD m; water supply quality TBD; and drinking vessels of height TBD to TBD mm and volume TBD to TBD mL."/>
+            ReqIFText="The system shall meet UR-B-02 (serving temperature) and UR-B-03 (strength) across the stated operating conditions: ambient temperature 10 to 35 °C; altitude up to 2000 m; water quality with total dissolved solids from 75 to 500 mg/L and total hardness up to 250 mg/L as calcium carbonate; and drinking vessels of height 70 to 200 mm and capacity 180 to 475 mL."/>
       </ownedExtensions>
       <ownedExtensions xsi:type="CapellaRequirements:CapellaModule" id="99bd934c-7d7d-43e0-9a67-4699c3d7b83a"
           ReqIFLongName="Reach Requirements">
@@ -120,9 +120,9 @@
             ReqIFLongName="Cycle time reach" ReqIFName="UR-G-11" ReqIFPrefix="UR-G-11"
             ReqIFText="Cycle time reach: the ready-state cycle time (UR-B-04 a) shall be at or below 45 seconds."/>
         <ownedRequirements xsi:type="Requirements:Requirement" id="ff85fdf8-2640-4cb6-bae0-feeabda496f5"
-            ReqIFDescription="Stretches UR-B-01. Verification: Demonstration (proposed category). Evidence: A. Draft: NOTE-0004 revision 2."
+            ReqIFDescription="Stretches UR-B-01. Verification: Demonstration (proposed category). Evidence: A; the value is a modest goal against the wider supply on offer (NOTE-0017), refined by CR-04-D. Draft: NOTE-0004 revision 2."
             ReqIFLongName="Variety reach" ReqIFName="UR-G-12" ReqIFPrefix="UR-G-12"
-            ReqIFText="&lt;p>Variety reach: the system shall support at least TBD varieties without added effort for the drinker.&lt;/p>&#xA;"/>
+            ReqIFText="Variety reach: the system shall support at least 10 varieties without added effort for the drinker."/>
         <ownedRequirements xsi:type="Requirements:Requirement" id="0ae068bc-8780-4314-b200-46989e8c88ca"
             ReqIFDescription="Rationale: effort to clear a spill is the second half of lack of mess, in the style of the steps and clean-up indicators in DEC-0005. To satisfy: Contain and clear spills and drips. Verification: Demonstration (proposed category). Evidence: I from DEC-0005 and U. Values: 3 steps from the K-Duo guide's drip tray routine and 30 seconds as an engineer-confirmed assumption (NOTE-0014), refined by CR-06-A to CR-06-D. Stretches UR-B-05. Draft: NOTE-0004 revision 2."
             ReqIFLongName="Clearing effort for spills and drips" ReqIFName="UR-G-13"
