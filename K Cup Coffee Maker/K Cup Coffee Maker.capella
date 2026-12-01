@@ -1199,7 +1199,7 @@
           <ownedFunctionalChains xsi:type="org.polarsys.capella.core.data.fa:FunctionalChain"
               id="f1eba548-68aa-40c1-a2b5-e0d454bdb04c" name="Prepare a Serving of Coffee"
               description="&lt;ul style=&quot;color: rgb(30, 41, 59); text-transform: none; text-indent: 0px; letter-spacing: normal; font-family: system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14.4px; font-style: normal; font-weight: 400; word-spacing: 0px; white-space: normal; box-sizing: border-box; orphans: 2; widows: 2; font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;>&#xA;&#x9;&lt;li style=&quot;box-sizing: border-box;&quot;>&lt;strong style=&quot;box-sizing: border-box;&quot;>Source:&lt;/strong> the Coffee Drinker. &lt;strong style=&quot;box-sizing: border-box;&quot;>Stimulus:&lt;/strong> a request for a serving. &lt;strong style=&quot;box-sizing: border-box;&quot;>Artifact:&lt;/strong> the System.&lt;/li>&#xA;&#x9;&lt;li style=&quot;box-sizing: border-box;&quot;>&lt;strong style=&quot;box-sizing: border-box;&quot;>Environment:&lt;/strong> the system&amp;#39;s state: &lt;strong style=&quot;box-sizing: border-box;&quot;>Ready&lt;/strong>; &lt;strong style=&quot;box-sizing: border-box;&quot;>Idle or cold&lt;/strong>; or a &lt;strong style=&quot;box-sizing: border-box;&quot;>consecutive&lt;/strong> serving, right after a previous one.&lt;/li>&#xA;&#x9;&lt;li style=&quot;box-sizing: border-box;&quot;>&lt;strong style=&quot;box-sizing: border-box;&quot;>Response:&lt;/strong> the served coffee is delivered at the serving temperature (UR-B-02).&lt;/li>&#xA;&#x9;&lt;li style=&quot;box-sizing: border-box;&quot;>&lt;strong style=&quot;box-sizing: border-box;&quot;>Response measure:&lt;/strong> the time from the serving request to the served coffee, with a threshold per state and a goal for the ready state.&lt;/li>&#xA;&#x9;&lt;li style=&quot;box-sizing: border-box;&quot;>&lt;strong style=&quot;box-sizing: border-box;&quot;>Chain and diagram:&lt;/strong> &lt;em style=&quot;box-sizing: border-box;&quot;>Prepare a Serving of Coffee&lt;/em> (with &lt;em style=&quot;box-sizing: border-box;&quot;>Return to Readiness After Idle&lt;/em> for the idle or cold start); the engineer creates the dedicated sequence diagram.&lt;/li>&#xA;&lt;/ul>&#xA;"
-              appliedPropertyValueGroups="#7a2b170c-07a7-4a16-914d-002856410dec">
+              appliedPropertyValueGroups="#7a2b170c-07a7-4a16-914d-002856410dec #3c5f0e4f-b2ec-4d22-81c6-90fab8580d17 #9c4d06cb-5737-450b-9644-fc9edd1484f5">
             <ownedPropertyValueGroups xsi:type="org.polarsys.capella.core.data.capellacore:PropertyValueGroup"
                 id="7a2b170c-07a7-4a16-914d-002856410dec" name="QAS-1 Cycle time">
               <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
@@ -1219,6 +1219,55 @@
                   id="a71c2545-6552-4183-8468-568320f4afc3" name="goal_ready_s" value="45"/>
               <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
                   id="de5bd65c-605d-4e23-860e-c057248d1b85" name="Units" value="Seconds"/>
+            </ownedPropertyValueGroups>
+            <ownedPropertyValueGroups xsi:type="org.polarsys.capella.core.data.capellacore:PropertyValueGroup"
+                id="3c5f0e4f-b2ec-4d22-81c6-90fab8580d17" name="QAS-2 Serving temperature">
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="a837fd58-0073-475f-bc14-d318668a018b" name="measure" value="Temperature of the served coffee at the point of delivery, as experienced by the drinker"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="eb2ff55f-b947-430b-8b68-6aaf91ff6c24" name="refines" value="UR-B-02"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="4f8db1f7-bed9-4563-8b64-a379e1232967" name="min_temp_c" value="58"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="87d786af-10a1-49b4-9d73-fda6a80388c7" name="max_temp_c" value="65"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="8d7dab7a-5e90-4fbb-8468-fc0b7906813b" name="measurement_vessel"
+                  value="ceramic mug at room temperature, 355 mL (12 oz)"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="002a5f26-9eff-42b6-bb7e-73dc362537de" name="probe_position"
+                  value="centre of the liquid"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="8f653884-8643-4ef6-8787-197cb1227c42" name="measurement_time_s"
+                  value="10"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="e7a1d8e5-e40c-45d9-b91a-3977e666cbdd" name="Units" value="Degrees Celsius and seconds"/>
+            </ownedPropertyValueGroups>
+            <ownedPropertyValueGroups xsi:type="org.polarsys.capella.core.data.capellacore:PropertyValueGroup"
+                id="9c4d06cb-5737-450b-9644-fc9edd1484f5" name="QAS-3 Strength">
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="8493fbcd-f334-4512-a58a-f9b73a61f7ac" name="measure" value="Strength of the served coffee as total dissolved solids (TDS), in percent, against the published reference and the project baseline"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="e0d6484c-9332-4e40-b3b3-a5cc5c0cc223" name="refines" value="UR-B-03; UR-G-10"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="7cb437c5-0833-43c6-97e2-9f59ca6c5fa3" name="measure_method"
+                  value="refractometer reading of TDS in percent, on a sample cooled to between 20 and 30 °C"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="90b2bf9c-c754-4343-9378-043c1f9a0485" name="published_reference_tds_min"
+                  value="1.15"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="349302f5-f379-458a-b6df-4b990a65b1d4" name="published_reference_tds_max"
+                  value="1.35"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="5722f5fa-3996-4efc-bed9-ba0dee6cac23" name="project_baseline_regular_tds"
+                  value="1.25"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="e0d4685d-09c2-47fe-8cd5-4b79562d07e6" name="strong_setting_tds_min"
+                  value="1.50"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="50694de2-79ad-4cc7-885c-917acdf85ebb" name="max_repeatability_pct_of_baseline"
+                  value="5"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="1688775f-e42c-45d7-893c-9db989706b51" name="Units" value="Percent total dissolved solids"/>
             </ownedPropertyValueGroups>
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
                 id="f4d43f4c-dedd-4c60-882b-146e2fec32ff" involved="#87a9091e-e760-4b6f-a816-f357a6dfbc81"
