@@ -1233,7 +1233,7 @@
           </ownedFunctionalChains>
           <ownedFunctionalChains xsi:type="org.polarsys.capella.core.data.fa:FunctionalChain"
               id="46790a86-85c8-4f79-a86d-5c2cece3793a" name="Contain Spills and Drips"
-              appliedPropertyValueGroups="#5a191832-dae9-4fe6-b8a2-48304562fb7a">
+              appliedPropertyValueGroups="#5a191832-dae9-4fe6-b8a2-48304562fb7a #4649f1ba-588a-4cbc-bbc4-6b4c87706cb4">
             <ownedPropertyValueGroups xsi:type="org.polarsys.capella.core.data.capellacore:PropertyValueGroup"
                 id="5a191832-dae9-4fe6-b8a2-48304562fb7a" name="QAS-5 Spill containment">
               <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
@@ -1248,6 +1248,25 @@
                   value="2"/>
               <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
                   id="7a2bcf1d-1dd5-462a-927f-70c7a8c6d02b" name="Units" value="Millilitres"/>
+            </ownedPropertyValueGroups>
+            <ownedPropertyValueGroups xsi:type="org.polarsys.capella.core.data.capellacore:PropertyValueGroup"
+                id="4649f1ba-588a-4cbc-bbc4-6b4c87706cb4" name="QAS-6 Clearing effort">
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="896efe19-6ead-4372-8ec8-c847c9b1d21d" name="measure" value="Drinker effort to clear the liquid the system has captured: steps, time, tools and handling of loose waste"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="c3a51251-fff0-4cac-84b5-249c77eb3ad6" name="refines" value="UR-G-13"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="1bed3137-278e-47c8-924f-3699930ebca0" name="max_steps" value="3"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="323a6d3d-3249-4980-920f-e4ceca06fa3a" name="max_time_s" value="30"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="6727e3af-0a08-4b2c-9bbf-b471975de382" name="tools_required"
+                  value="none"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="0850b1c1-b877-4cdc-8ed2-bab9f4c9f8d8" name="loose_waste_handled"
+                  value="none"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="ac70d64e-3db9-47cb-9a6b-84c579f87ca3" name="Units" value="Steps and seconds"/>
             </ownedPropertyValueGroups>
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
                 id="bbb20163-d513-4f0a-97ad-1bed9e3d2430" involved="#1f86cfde-ce6a-441a-aaa5-f11b775f2784"
