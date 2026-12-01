@@ -913,6 +913,8 @@
     </ownedArchitectures>
     <ownedArchitectures xsi:type="org.polarsys.capella.core.data.ctx:SystemAnalysis"
         id="cddf3958-e4a6-4587-8865-3e972deb0825" name="System Analysis">
+      <ownedExtensions xsi:type="CapellaRequirements:CapellaModule" id="315e2e6b-bb14-4b55-893c-d9c519309d0e"
+          ReqIFLongName="Customer Requirements"/>
       <ownedFunctionPkg xsi:type="org.polarsys.capella.core.data.ctx:SystemFunctionPkg"
           id="5b14bee8-7cbe-4bef-9590-72cdf36ca901" name="System Functions">
         <ownedSystemFunctions xsi:type="org.polarsys.capella.core.data.ctx:SystemFunction"
@@ -1090,6 +1092,7 @@
               sourceElement="#b170157b-ef04-4844-8698-83d048ec0f3c"/>
           <ownedFunctionalChains xsi:type="org.polarsys.capella.core.data.fa:FunctionalChain"
               id="f1eba548-68aa-40c1-a2b5-e0d454bdb04c" name="Prepare a Serving of Coffee"
+              description="&lt;ul style=&quot;color: rgb(30, 41, 59); text-transform: none; text-indent: 0px; letter-spacing: normal; font-family: system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14.4px; font-style: normal; font-weight: 400; word-spacing: 0px; white-space: normal; box-sizing: border-box; orphans: 2; widows: 2; font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;>&#xA;&#x9;&lt;li style=&quot;box-sizing: border-box;&quot;>&lt;strong style=&quot;box-sizing: border-box;&quot;>Source:&lt;/strong> the Coffee Drinker. &lt;strong style=&quot;box-sizing: border-box;&quot;>Stimulus:&lt;/strong> a request for a serving. &lt;strong style=&quot;box-sizing: border-box;&quot;>Artifact:&lt;/strong> the System.&lt;/li>&#xA;&#x9;&lt;li style=&quot;box-sizing: border-box;&quot;>&lt;strong style=&quot;box-sizing: border-box;&quot;>Environment:&lt;/strong> the system&amp;#39;s state: &lt;strong style=&quot;box-sizing: border-box;&quot;>Ready&lt;/strong>; &lt;strong style=&quot;box-sizing: border-box;&quot;>Idle or cold&lt;/strong>; or a &lt;strong style=&quot;box-sizing: border-box;&quot;>consecutive&lt;/strong> serving, right after a previous one.&lt;/li>&#xA;&#x9;&lt;li style=&quot;box-sizing: border-box;&quot;>&lt;strong style=&quot;box-sizing: border-box;&quot;>Response:&lt;/strong> the served coffee is delivered at the serving temperature (UR-B-02).&lt;/li>&#xA;&#x9;&lt;li style=&quot;box-sizing: border-box;&quot;>&lt;strong style=&quot;box-sizing: border-box;&quot;>Response measure:&lt;/strong> the time from the serving request to the served coffee, with a threshold per state and a goal for the ready state.&lt;/li>&#xA;&#x9;&lt;li style=&quot;box-sizing: border-box;&quot;>&lt;strong style=&quot;box-sizing: border-box;&quot;>Chain and diagram:&lt;/strong> &lt;em style=&quot;box-sizing: border-box;&quot;>Prepare a Serving of Coffee&lt;/em> (with &lt;em style=&quot;box-sizing: border-box;&quot;>Return to Readiness After Idle&lt;/em> for the idle or cold start); the engineer creates the dedicated sequence diagram.&lt;/li>&#xA;&lt;/ul>&#xA;"
               appliedPropertyValueGroups="#7a2b170c-07a7-4a16-914d-002856410dec">
             <ownedPropertyValueGroups xsi:type="org.polarsys.capella.core.data.capellacore:PropertyValueGroup"
                 id="7a2b170c-07a7-4a16-914d-002856410dec" name="QAS-1 Cycle time">
@@ -1108,6 +1111,8 @@
                   value="TBD"/>
               <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
                   id="a71c2545-6552-4183-8468-568320f4afc3" name="goal_ready_s" value="TBD"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="de5bd65c-605d-4e23-860e-c057248d1b85" name="Units" value="Seconds"/>
             </ownedPropertyValueGroups>
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
                 id="f4d43f4c-dedd-4c60-882b-146e2fec32ff" involved="#87a9091e-e760-4b6f-a816-f357a6dfbc81"
