@@ -1089,7 +1089,26 @@
               id="405294d9-73a2-401b-929b-10afb6aab2d9" targetElement="#4e5b003f-3b2b-4550-9490-a665beb2ac99"
               sourceElement="#b170157b-ef04-4844-8698-83d048ec0f3c"/>
           <ownedFunctionalChains xsi:type="org.polarsys.capella.core.data.fa:FunctionalChain"
-              id="f1eba548-68aa-40c1-a2b5-e0d454bdb04c" name="Prepare a Serving of Coffee">
+              id="f1eba548-68aa-40c1-a2b5-e0d454bdb04c" name="Prepare a Serving of Coffee"
+              appliedPropertyValueGroups="#7a2b170c-07a7-4a16-914d-002856410dec">
+            <ownedPropertyValueGroups xsi:type="org.polarsys.capella.core.data.capellacore:PropertyValueGroup"
+                id="7a2b170c-07a7-4a16-914d-002856410dec" name="QAS-1 Cycle time">
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="08097cd3-4d11-4c5f-aca6-8fa7954ec028" name="measure" value="Time from the serving request to the served coffee at serving temperature"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="38ff6f3b-e7f7-4f96-be1f-fcc59a75c319" name="refines" value="UR-B-04; UR-G-11"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="b18dc88a-6c76-42f3-8343-c888a721db9e" name="threshold_ready_s"
+                  value="TBD"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="ea6e0de2-477c-4b76-bf95-2fc0a23bbefc" name="threshold_idle_or_cold_s"
+                  value="TBD"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="0ea5b709-3e43-4aed-8d0c-4697298d2be0" name="threshold_consecutive_s"
+                  value="TBD"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="a71c2545-6552-4183-8468-568320f4afc3" name="goal_ready_s" value="TBD"/>
+            </ownedPropertyValueGroups>
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
                 id="f4d43f4c-dedd-4c60-882b-146e2fec32ff" involved="#87a9091e-e760-4b6f-a816-f357a6dfbc81"
                 source="#2f767a96-7a24-4a5f-8f6a-f5443208586f" target="#8a544412-218b-4c1e-a1f4-6a28eb085c5a"/>
