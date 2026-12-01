@@ -914,7 +914,36 @@
     <ownedArchitectures xsi:type="org.polarsys.capella.core.data.ctx:SystemAnalysis"
         id="cddf3958-e4a6-4587-8865-3e972deb0825" name="System Analysis">
       <ownedExtensions xsi:type="CapellaRequirements:CapellaModule" id="315e2e6b-bb14-4b55-893c-d9c519309d0e"
-          ReqIFLongName="Customer Requirements"/>
+          ReqIFLongName="Customer Requirements">
+        <ownedRequirements xsi:type="Requirements:Requirement" id="66eacbd5-3c09-40ad-ace4-8f2790ed6796"
+            ReqIFDescription="Rationale: a serving should arrive quickly when the system is ready. Refines: UR-B-04 (case a, ready). Scenario: QAS-1 Cycle time, chain Prepare a Serving of Coffee. Property: threshold_ready_s. Verification: Test (proposed category), timed runs from the serving request to the served coffee at serving temperature. Evidence: U for the need; value TBD. Draft: NOTE-0011."
+            ReqIFLongName="Cycle time, ready state" ReqIFName="CR-01-A" ReqIFPrefix="CR-01-A"
+            ReqIFText="Upon a serving request when the system is in the Ready state, the system shall deliver the served coffee at the serving temperature of UR-B-02 within TBD seconds."/>
+        <ownedRequirements xsi:type="Requirements:Requirement" id="02bdf038-f482-45a1-860e-6f9aea3492b6"
+            ReqIFDescription="Rationale: a serving should still arrive in a stated time after the system has been idle or is cold. Refines: UR-B-04 (case b, idle or cold). Scenario: QAS-1 Cycle time, chains Prepare a Serving of Coffee and Return to Readiness After Idle. Property: threshold_idle_or_cold_s. Verification: Test (proposed category). Evidence: U for the need; value TBD. Draft: NOTE-0011."
+            ReqIFLongName="Cycle time, idle or cold start" ReqIFName="CR-01-B" ReqIFPrefix="CR-01-B"
+            ReqIFText="Upon a serving request when the system is in the Idle state or cold, the system shall deliver the served coffee at the serving temperature of UR-B-02 within TBD seconds."/>
+        <ownedRequirements xsi:type="Requirements:Requirement" id="fd412fa3-74b7-4ee2-9121-56f3a684d447"
+            ReqIFDescription="Rationale: the time between consecutive servings is part of everyday use. Refines: UR-B-04 (case c, consecutive). Scenario: QAS-1 Cycle time, chain Prepare a Serving of Coffee. Property: threshold_consecutive_s. Verification: Test (proposed category). Evidence: U for the need; value TBD. Draft: NOTE-0011."
+            ReqIFLongName="Cycle time, consecutive serving" ReqIFName="CR-01-C" ReqIFPrefix="CR-01-C"
+            ReqIFText="Upon a serving request made right after a serving was delivered, the system shall deliver the served coffee at the serving temperature of UR-B-02 within TBD seconds."/>
+        <ownedRequirements xsi:type="Requirements:Requirement" id="762e6c2a-72fb-4dc2-af74-d75b8d61bd4b"
+            ReqIFDescription="Rationale: a reach goal for the ready-state cycle time. Refines: UR-G-11. Scenario: QAS-1 Cycle time, chain Prepare a Serving of Coffee. Property: goal_ready_s. Verification: Test (proposed category). Evidence: A; value TBD. Draft: NOTE-0011."
+            ReqIFLongName="Cycle time goal, ready state" ReqIFName="CR-01-G" ReqIFPrefix="CR-01-G"
+            ReqIFText="Upon a serving request when the system is in the Ready state, the system shall deliver the served coffee within the goal time of TBD seconds."/>
+        <ownedRequirements xsi:type="Requirements:Requirement" id="a521cb8b-0048-40f6-96cb-502cc58b7446"
+            ReqIFDescription="Rationale: a serving delivered with no cup in place is the credible worst case for a spill (DEC-0018). Refines: UR-B-05 (no vessel in place). Scenario: QAS-5 Spill containment, chain Contain Spills and Drips. Property: containment_no_vessel_ml. Verification: Test (proposed category); conditions to define: serving volume and time over which liquid is collected. Evidence: U for the need; value TBD. Draft: NOTE-0011."
+            ReqIFLongName="Spill containment, no vessel in place" ReqIFName="CR-05-A"
+            ReqIFPrefix="CR-05-A" ReqIFText="Upon a serving request with no vessel in place, the system shall contain the liquid of one large serving (TBD mL, the volume of the largest serving the system offers) so that none of it reaches the surrounding surface."/>
+        <ownedRequirements xsi:type="Requirements:Requirement" id="c37faad0-ed05-473e-8ddd-9ea99babaf01"
+            ReqIFDescription="Rationale: even with a cup in place, the liquid that escapes it should stay below a stated amount. Refines: UR-B-05 (vessel in place). Scenario: QAS-5 Spill containment, chain Contain Spills and Drips. Property: max_escape_with_vessel_ml. Verification: Test (proposed category); conditions to define: vessel and serving volume. Evidence: U for the need; value TBD. Draft: NOTE-0011."
+            ReqIFLongName="Spill escape limit, vessel in place" ReqIFName="CR-05-B"
+            ReqIFPrefix="CR-05-B" ReqIFText="Upon delivery of a serving into a vessel, the system shall limit the liquid that escapes the vessel to no more than TBD millilitres per serving."/>
+        <ownedRequirements xsi:type="Requirements:Requirement" id="02d02594-517e-4907-b96e-c5bca712bfba"
+            ReqIFDescription="Rationale: drips between servings also count as mess. Refines: UR-B-05 (liquid that escapes). Scenario: QAS-5 Spill containment, chain Contain Spills and Drips. Property: none (qualitative). Verification: Test (proposed category); conditions to define: time over which drips are collected. Evidence: U for the need. Draft: NOTE-0011."
+            ReqIFLongName="Drip holding between servings" ReqIFName="CR-05-C" ReqIFPrefix="CR-05-C"
+            ReqIFText="Between servings, the system shall hold any liquid that drips so that it does not reach the surrounding surface."/>
+      </ownedExtensions>
       <ownedFunctionPkg xsi:type="org.polarsys.capella.core.data.ctx:SystemFunctionPkg"
           id="5b14bee8-7cbe-4bef-9590-72cdf36ca901" name="System Functions">
         <ownedSystemFunctions xsi:type="org.polarsys.capella.core.data.ctx:SystemFunction"
