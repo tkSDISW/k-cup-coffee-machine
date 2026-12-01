@@ -1152,15 +1152,15 @@
                   id="38ff6f3b-e7f7-4f96-be1f-fcc59a75c319" name="refines" value="UR-B-04; UR-G-11"/>
               <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
                   id="b18dc88a-6c76-42f3-8343-c888a721db9e" name="threshold_ready_s"
-                  value="TBD"/>
+                  value="90"/>
               <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
                   id="ea6e0de2-477c-4b76-bf95-2fc0a23bbefc" name="threshold_idle_or_cold_s"
-                  value="TBD"/>
+                  value="300"/>
               <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
                   id="0ea5b709-3e43-4aed-8d0c-4697298d2be0" name="threshold_consecutive_s"
-                  value="TBD"/>
+                  value="120"/>
               <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
-                  id="a71c2545-6552-4183-8468-568320f4afc3" name="goal_ready_s" value="TBD"/>
+                  id="a71c2545-6552-4183-8468-568320f4afc3" name="goal_ready_s" value="45"/>
               <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
                   id="de5bd65c-605d-4e23-860e-c057248d1b85" name="Units" value="Seconds"/>
             </ownedPropertyValueGroups>
@@ -1242,10 +1242,12 @@
                   id="2a9ec8b4-899e-4880-9446-344742f38482" name="refines" value="UR-B-05"/>
               <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
                   id="b87c6d68-7bf8-42df-9293-6b90c9d242f9" name="containment_no_vessel_ml"
-                  value="TBD"/>
+                  value="355"/>
               <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
                   id="b090c79f-c93f-4ab3-b7ce-58d97ebd4476" name="max_escape_with_vessel_ml"
-                  value="TBD"/>
+                  value="2"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="7a2bcf1d-1dd5-462a-927f-70c7a8c6d02b" name="Units" value="Millilitres"/>
             </ownedPropertyValueGroups>
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
                 id="bbb20163-d513-4f0a-97ad-1bed9e3d2430" involved="#1f86cfde-ce6a-441a-aaa5-f11b775f2784"
