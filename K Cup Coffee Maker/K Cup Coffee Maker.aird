@@ -96,7 +96,7 @@
         <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/context.odesign#//@ownedViewpoints[name='System%20Analysis']/@ownedRepresentations[name='System%20Architecture%20Blank']"/>
         <target xmi:type="org.polarsys.capella.core.data.ctx:SystemComponentPkg" href="K%20Cup%20Coffee%20Maker.capella#76ba86dc-ab67-4b1e-a47a-d03f0ef40116"/>
       </ownedRepresentationDescriptors>
-      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_pnw4Wu2TEfGh-LZ-MCLfCg" documentation="&lt;ul style=&quot;color: rgb(30, 41, 59); text-transform: none; text-indent: 0px; letter-spacing: normal; font-family: system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14.4px; font-style: normal; font-weight: 400; word-spacing: 0px; white-space: normal; box-sizing: border-box; orphans: 2; widows: 2; font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;>&#xA;&#x9;&lt;li style=&quot;box-sizing: border-box;&quot;>&lt;strong style=&quot;box-sizing: border-box;&quot;>Source:&lt;/strong> the Coffee Drinker. &lt;strong style=&quot;box-sizing: border-box;&quot;>Stimulus:&lt;/strong> the drinker needs to clear the liquid the system has captured (after a spill such as QAS-5, or routine drips). &lt;strong style=&quot;box-sizing: border-box;&quot;>Artifact:&lt;/strong> the System. &lt;strong style=&quot;box-sizing: border-box;&quot;>Environment:&lt;/strong> after a full large serving has been captured, and after routine drips.&lt;/li>&#xA;&#x9;&lt;li style=&quot;box-sizing: border-box;&quot;>&lt;strong style=&quot;box-sizing: border-box;&quot;>Response:&lt;/strong> the captured liquid is cleared and the system is ready again.&lt;/li>&#xA;&#x9;&lt;li style=&quot;box-sizing: border-box;&quot;>&lt;strong style=&quot;box-sizing: border-box;&quot;>Response measure:&lt;/strong> drinker steps, time, tools, and handling of loose waste.&lt;/li>&#xA;&#x9;&lt;li style=&quot;box-sizing: border-box;&quot;>&lt;strong style=&quot;box-sizing: border-box;&quot;>Chain and diagram:&lt;/strong> &lt;em style=&quot;box-sizing: border-box;&quot;>Contain Spills and Drips&lt;/em> (the chain already carries the QAS-5 group); the engineer builds the diagram &lt;em style=&quot;box-sizing: border-box;&quot;>[SAB] QAS-6 Clearing effort&lt;/em> with the steps in NOTE-0012.&lt;/li>&#xA;&lt;/ul>&#xA;" name="[SAB] QAS-7 safe everyday use" repPath="#_pnwQge2TEfGh-LZ-MCLfCg" changeId="1796136742444">
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_pnw4Wu2TEfGh-LZ-MCLfCg" documentation="&lt;ul style=&quot;color: rgb(30, 41, 59); text-transform: none; text-indent: 0px; letter-spacing: normal; font-family: system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14.4px; font-style: normal; font-weight: 400; word-spacing: 0px; white-space: normal; box-sizing: border-box; orphans: 2; widows: 2; font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;>&#xA;&#x9;&lt;li style=&quot;box-sizing: border-box;&quot;>&lt;strong style=&quot;box-sizing: border-box;&quot;>Source:&lt;/strong> the Coffee Drinker. &lt;strong style=&quot;box-sizing: border-box;&quot;>Stimulus:&lt;/strong> the drinker needs to clear the liquid the system has captured (after a spill such as QAS-5, or routine drips). &lt;strong style=&quot;box-sizing: border-box;&quot;>Artifact:&lt;/strong> the System. &lt;strong style=&quot;box-sizing: border-box;&quot;>Environment:&lt;/strong> after a full large serving has been captured, and after routine drips.&lt;/li>&#xA;&#x9;&lt;li style=&quot;box-sizing: border-box;&quot;>&lt;strong style=&quot;box-sizing: border-box;&quot;>Response:&lt;/strong> the captured liquid is cleared and the system is ready again.&lt;/li>&#xA;&#x9;&lt;li style=&quot;box-sizing: border-box;&quot;>&lt;strong style=&quot;box-sizing: border-box;&quot;>Response measure:&lt;/strong> drinker steps, time, tools, and handling of loose waste.&lt;/li>&#xA;&#x9;&lt;li style=&quot;box-sizing: border-box;&quot;>&lt;strong style=&quot;box-sizing: border-box;&quot;>Chain and diagram:&lt;/strong> &lt;em style=&quot;box-sizing: border-box;&quot;>Contain Spills and Drips&lt;/em> (the chain already carries the QAS-5 group); the engineer builds the diagram &lt;em style=&quot;box-sizing: border-box;&quot;>[SAB] QAS-6 Clearing effort&lt;/em> with the steps in NOTE-0012.&lt;/li>&#xA;&lt;/ul>&#xA;" name="[SAB] QAS-7 safe everyday use" repPath="#_pnwQge2TEfGh-LZ-MCLfCg" changeId="1796148272082">
         <eAnnotations xmi:type="description:DAnnotation" uid="_pnwQgO2TEfGh-LZ-MCLfCg" source="http://www.polarsys.org/capella/dannotation/ContextualElements">
           <references xmi:type="org.polarsys.capella.core.data.fa:FunctionalChain" href="K%20Cup%20Coffee%20Maker.capella#a47442ac-9da1-4d37-b213-e362ae9abafc"/>
         </eAnnotations>
@@ -26289,7 +26289,7 @@
             <layoutConstraint xmi:type="notation:Bounds" xmi:id="_pnxf0-2TEfGh-LZ-MCLfCg"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_pnxf1O2TEfGh-LZ-MCLfCg" fontName="Segoe UI" fontHeight="8"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_pnxf1e2TEfGh-LZ-MCLfCg" x="440" y="170" width="20" height="20"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_pnxf1e2TEfGh-LZ-MCLfCg" x="341" y="-100" width="20" height="20"/>
         </children>
         <children xmi:type="notation:Node" xmi:id="_aSmO8O2UEfGh-LZ-MCLfCg" type="2001" element="_aR_K-O2UEfGh-LZ-MCLfCg">
           <children xmi:type="notation:Node" xmi:id="_aSm2AO2UEfGh-LZ-MCLfCg" type="5002">
@@ -26300,7 +26300,7 @@
             <layoutConstraint xmi:type="notation:Bounds" xmi:id="_aT4BVe2UEfGh-LZ-MCLfCg"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_aSmO8e2UEfGh-LZ-MCLfCg" fontName="Segoe UI" fontHeight="8"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_aSmO8u2UEfGh-LZ-MCLfCg" x="370" y="-140" width="20" height="20"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_aSmO8u2UEfGh-LZ-MCLfCg" x="317" y="-140" width="20" height="20"/>
         </children>
         <children xmi:type="notation:Node" xmi:id="_aSm2Au2UEfGh-LZ-MCLfCg" type="2002" element="_aR982O2UEfGh-LZ-MCLfCg">
           <children xmi:type="notation:Node" xmi:id="_aSm2Be2UEfGh-LZ-MCLfCg" type="5006"/>
@@ -26704,17 +26704,17 @@
         </edges>
         <edges xmi:type="notation:Edge" xmi:id="_C9Pcsu2VEfGh-LZ-MCLfCg" type="4001" element="_C9AzIO2VEfGh-LZ-MCLfCg" source="_C9O1kO2VEfGh-LZ-MCLfCg" target="_aSmO8O2UEfGh-LZ-MCLfCg">
           <children xmi:type="notation:Node" xmi:id="_C9Pctu2VEfGh-LZ-MCLfCg" type="6001">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_C9Pct-2VEfGh-LZ-MCLfCg" x="1" y="1"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_C9Pct-2VEfGh-LZ-MCLfCg" x="3" y="3"/>
           </children>
           <children xmi:type="notation:Node" xmi:id="_C9PcuO2VEfGh-LZ-MCLfCg" type="6002">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_C9Pcue2VEfGh-LZ-MCLfCg" x="4" y="20"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_C9Pcue2VEfGh-LZ-MCLfCg" x="6" y="22"/>
           </children>
           <children xmi:type="notation:Node" xmi:id="_C9Pcuu2VEfGh-LZ-MCLfCg" type="6003">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_C9Pcu-2VEfGh-LZ-MCLfCg" x="4" y="18"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_C9Pcu-2VEfGh-LZ-MCLfCg" x="6" y="18"/>
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_C9Pcs-2VEfGh-LZ-MCLfCg" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_C9PctO2VEfGh-LZ-MCLfCg" fontName="Segoe UI" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_C9Pcte2VEfGh-LZ-MCLfCg" points="[-496, -65, 100, 13]$[-586, -77, 10, 1]"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_C9Pcte2VEfGh-LZ-MCLfCg" points="[-496, -60, 153, 18]$[-639, -77, 10, 1]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_C9PcvO2VEfGh-LZ-MCLfCg" id="(0.5,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_C9Pcve2VEfGh-LZ-MCLfCg" id="(0.5,0.5)"/>
         </edges>
