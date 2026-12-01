@@ -82,7 +82,7 @@
         <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/context.odesign#//@ownedViewpoints[name='System%20Analysis']/@ownedRepresentations[name='System%20Architecture%20Blank']"/>
         <target xmi:type="org.polarsys.capella.core.data.ctx:SystemComponentPkg" href="K%20Cup%20Coffee%20Maker.capella#76ba86dc-ab67-4b1e-a47a-d03f0ef40116"/>
       </ownedRepresentationDescriptors>
-      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_yTfkgO2GEfGh-LZ-MCLfCg" documentation="&lt;ul style=&quot;color: rgb(30, 41, 59); text-transform: none; text-indent: 0px; letter-spacing: normal; font-family: system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14.4px; font-style: normal; font-weight: 400; word-spacing: 0px; white-space: normal; box-sizing: border-box; orphans: 2; widows: 2; font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;>&#xA;&#x9;&lt;li style=&quot;box-sizing: border-box;&quot;>&lt;strong style=&quot;box-sizing: border-box;&quot;>Source:&lt;/strong> the Coffee Drinker (or a misplaced cup). &lt;strong style=&quot;box-sizing: border-box;&quot;>Stimulus:&lt;/strong> a serving request &lt;strong style=&quot;box-sizing: border-box;&quot;>with no vessel in place&lt;/strong>. &lt;strong style=&quot;box-sizing: border-box;&quot;>Artifact:&lt;/strong> the System.&lt;/li>&#xA;&#x9;&lt;li style=&quot;box-sizing: border-box;&quot;>&lt;strong style=&quot;box-sizing: border-box;&quot;>Environment:&lt;/strong> normal operation, between servings and during delivery.&lt;/li>&#xA;&#x9;&lt;li style=&quot;box-sizing: border-box;&quot;>&lt;strong style=&quot;box-sizing: border-box;&quot;>Response:&lt;/strong> the liquid is captured and does not reach the surrounding surface.&lt;/li>&#xA;&#x9;&lt;li style=&quot;box-sizing: border-box;&quot;>&lt;strong style=&quot;box-sizing: border-box;&quot;>Response measure:&lt;/strong> the system holds one large serving (the volume of the largest serving it offers); with a vessel in place, the liquid that escapes it per serving stays below a limit.&lt;/li>&#xA;&#x9;&lt;li style=&quot;box-sizing: border-box;&quot;>&lt;strong style=&quot;box-sizing: border-box;&quot;>Chain and diagram:&lt;/strong> &lt;em style=&quot;box-sizing: border-box;&quot;>Contain Spills and Drips&lt;/em>; the engineer creates the dedicated sequence diagram.&lt;/li>&#xA;&lt;/ul>&#xA;" name="[SAB] QAS-5 Spill containment" repPath="#_yTdvUO2GEfGh-LZ-MCLfCg" changeId="1796131440069">
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_yTfkgO2GEfGh-LZ-MCLfCg" documentation="&lt;ul style=&quot;color: rgb(30, 41, 59); text-transform: none; text-indent: 0px; letter-spacing: normal; font-family: system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14.4px; font-style: normal; font-weight: 400; word-spacing: 0px; white-space: normal; box-sizing: border-box; orphans: 2; widows: 2; font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;>&#xA;&#x9;&lt;li style=&quot;box-sizing: border-box;&quot;>&lt;strong style=&quot;box-sizing: border-box;&quot;>Source:&lt;/strong> the Coffee Drinker (or a misplaced cup). &lt;strong style=&quot;box-sizing: border-box;&quot;>Stimulus:&lt;/strong> a serving request &lt;strong style=&quot;box-sizing: border-box;&quot;>with no vessel in place&lt;/strong>. &lt;strong style=&quot;box-sizing: border-box;&quot;>Artifact:&lt;/strong> the System.&lt;/li>&#xA;&#x9;&lt;li style=&quot;box-sizing: border-box;&quot;>&lt;strong style=&quot;box-sizing: border-box;&quot;>Environment:&lt;/strong> normal operation, between servings and during delivery.&lt;/li>&#xA;&#x9;&lt;li style=&quot;box-sizing: border-box;&quot;>&lt;strong style=&quot;box-sizing: border-box;&quot;>Response:&lt;/strong> the liquid is captured and does not reach the surrounding surface.&lt;/li>&#xA;&#x9;&lt;li style=&quot;box-sizing: border-box;&quot;>&lt;strong style=&quot;box-sizing: border-box;&quot;>Response measure:&lt;/strong> the system holds one large serving (the volume of the largest serving it offers); with a vessel in place, the liquid that escapes it per serving stays below a limit.&lt;/li>&#xA;&#x9;&lt;li style=&quot;box-sizing: border-box;&quot;>&lt;strong style=&quot;box-sizing: border-box;&quot;>Chain and diagram:&lt;/strong> &lt;em style=&quot;box-sizing: border-box;&quot;>Contain Spills and Drips&lt;/em>; the engineer creates the dedicated sequence diagram.&lt;/li>&#xA;&lt;/ul>&#xA;" name="[SAB] QAS-5 Spill containment" repPath="#_yTdvUO2GEfGh-LZ-MCLfCg" changeId="1796131534392">
         <eAnnotations xmi:type="description:DAnnotation" uid="_IJxUQO2HEfGh-LZ-MCLfCg" source="http://www.polarsys.org/capella/dannotation/ContextualElements">
           <references xmi:type="org.polarsys.capella.core.data.fa:FunctionalChain" href="K%20Cup%20Coffee%20Maker.capella#46790a86-85c8-4f79-a86d-5c2cece3793a"/>
         </eAnnotations>
@@ -23484,7 +23484,7 @@
             <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ba8qBO2HEfGh-LZ-MCLfCg" x="6"/>
           </children>
           <children xmi:type="notation:Node" xmi:id="_IQHM0O2HEfGh-LZ-MCLfCg" type="6002">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_IQHM0e2HEfGh-LZ-MCLfCg" x="9" y="5"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_IQHM0e2HEfGh-LZ-MCLfCg" x="7" y="5"/>
           </children>
           <children xmi:type="notation:Node" xmi:id="_IQHM0u2HEfGh-LZ-MCLfCg" type="6003">
             <layoutConstraint xmi:type="notation:Bounds" xmi:id="_IQHM0-2HEfGh-LZ-MCLfCg" x="10" y="3"/>
@@ -23609,19 +23609,19 @@
         </edges>
         <edges xmi:type="notation:Edge" xmi:id="_cdDf4O2KEfGh-LZ-MCLfCg" type="4001" element="_ccSq4O2KEfGh-LZ-MCLfCg" source="_Q0AZIO2KEfGh-LZ-MCLfCg" target="_bXZfYO2KEfGh-LZ-MCLfCg">
           <children xmi:type="notation:Node" xmi:id="_cdEG8O2KEfGh-LZ-MCLfCg" type="6001">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_cdEG8e2KEfGh-LZ-MCLfCg" y="-10"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_cdEG8e2KEfGh-LZ-MCLfCg" x="3" y="-10"/>
           </children>
           <children xmi:type="notation:Node" xmi:id="_cdEG8u2KEfGh-LZ-MCLfCg" type="6002">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_cdEG8-2KEfGh-LZ-MCLfCg" y="10"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_cdEG8-2KEfGh-LZ-MCLfCg" x="-2" y="10"/>
           </children>
           <children xmi:type="notation:Node" xmi:id="_cdEG9O2KEfGh-LZ-MCLfCg" type="6003">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_cdEG9e2KEfGh-LZ-MCLfCg" y="10"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_cdEG9e2KEfGh-LZ-MCLfCg" y="9"/>
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_cdDf4e2KEfGh-LZ-MCLfCg" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_cdDf4u2KEfGh-LZ-MCLfCg" fontColor="7227762" fontName="Segoe UI" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_cdDf4-2KEfGh-LZ-MCLfCg" points="[0, 0, 59, 70]$[-59, -70, 0, 0]"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_cdDf4-2KEfGh-LZ-MCLfCg" points="[0, 0, 64, 52]$[-59, -49, 5, 3]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_cdEG9u2KEfGh-LZ-MCLfCg" id="(0.30612244897959184,0.0)"/>
-          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_cdEG9-2KEfGh-LZ-MCLfCg" id="(1.0,0.23809523809523808)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_cdEG9-2KEfGh-LZ-MCLfCg" id="(0.9659863945578231,0.6666666666666666)"/>
         </edges>
         <edges xmi:type="notation:Edge" xmi:id="_dHRhkO2KEfGh-LZ-MCLfCg" type="4001" element="_dGUfUO2KEfGh-LZ-MCLfCg" source="_Q0AZJ-2KEfGh-LZ-MCLfCg" target="_bXZfYO2KEfGh-LZ-MCLfCg">
           <children xmi:type="notation:Node" xmi:id="_dHRhlO2KEfGh-LZ-MCLfCg" type="6001">
@@ -23930,6 +23930,9 @@
           </ownedStyle>
           <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/context.odesign#//@ownedViewpoints[name='System%20Analysis']/@ownedRepresentations[name='System%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='System%20Actors']/@subNodeMappings[name='CA%20System%20Function']/@borderedNodeMappings[name='CA%20Flow%20Port%20on%20System%20Function']"/>
         </ownedBorderedNodes>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
         <ownedStyle xmi:type="diagram:Square" uid="_IJ5QE-2HEfGh-LZ-MCLfCg" labelColor="9,92,46" borderSize="1" borderSizeComputationExpression="1" borderColor="9,92,46" labelPosition="node" color="197,255,166">
           <description xmi:type="style:SquareDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/context.odesign#//@ownedViewpoints[name='System%20Analysis']/@ownedRepresentations[name='System%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='System%20Actors']/@subNodeMappings[name='CA%20System%20Function']/@style"/>
         </ownedStyle>
