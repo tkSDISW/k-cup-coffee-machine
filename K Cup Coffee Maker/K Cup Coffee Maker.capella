@@ -45,9 +45,9 @@
       <ownedExtensions xsi:type="CapellaRequirements:CapellaModule" id="5f1d7c89-97d2-4721-9e9a-073746fbacd9"
           ReqIFLongName="Base User Requirements">
         <ownedRequirements xsi:type="Requirements:Requirement" id="d3a7b156-986c-43e0-b9df-019d4ba8a963"
-            ReqIFDescription="Rationale: convenience depends on how long a cup takes. Capabilities (NOTE-0002): 1, 6, 8. Verification: Test (proposed category). Evidence: U; values TBD. Draft: NOTE-0003 revision 2."
+            ReqIFDescription="Rationale: convenience depends on how long a cup takes. Capabilities (NOTE-0002): 1, 6, 8. Verification: Test (proposed category). Evidence: U; values are thresholds near published performance (NOTE-0013), refined by CR-01-A, CR-01-B and CR-01-C. Draft: NOTE-0003 revision 2."
             ReqIFLongName="Coffee preparation cycle time" ReqIFName="UR-B-04" ReqIFPrefix="UR-B-04"
-            ReqIFText="The coffee preparation cycle time shall be defined and bounded: (a) from request to coffee available at serving temperature when the system is ready (TBD); (b) from a cold or idle start (TBD); (c) between consecutive servings (TBD)."/>
+            ReqIFText="The coffee preparation cycle time shall be defined and bounded: (a) from request to coffee available at serving temperature when the system is ready (90 seconds); (b) from a cold or idle start (300 seconds); (c) between consecutive servings (120 seconds)."/>
         <ownedRequirements xsi:type="Requirements:Requirement" id="b9ec03d9-dc96-43dd-a29d-9980479f0ab3"
             ReqIFDescription="Rationale: different preferences in one household; a lighter option for later in the day. Capabilities (NOTE-0002): 2, 3. Verification: Demonstration (proposed category). Evidence: U. Draft: NOTE-0003 revision 2."
             ReqIFLongName="Coffee varieties" ReqIFName="UR-B-01" ReqIFPrefix="UR-B-01"
@@ -61,9 +61,9 @@
             ReqIFLongName="Coffee strength defined against baselines" ReqIFName="UR-B-03"
             ReqIFPrefix="UR-B-03" ReqIFText="Coffee strength shall be defined against two baselines: (a) a published reference (candidate: the brewing control chart) and (b) a project-defined named baseline. Every variety and strength setting shall be specified relative to both. The measure and the measurement method shall be recorded."/>
         <ownedRequirements xsi:type="Requirements:Requirement" id="a6b27b20-ed5b-442c-9bbf-4e7b4053aeb1"
-            ReqIFDescription="Rationale: lack of mess is the thesis (DEC-0005); a serving delivered with no cup in place is the credible worst case. To satisfy: Contain and clear spills and drips. Verification: Test (proposed category). Evidence: U for the need; values TBD. Draft: NOTE-0008, DEC-0018."
+            ReqIFDescription="Rationale: lack of mess is the thesis (DEC-0005); a serving delivered with no cup in place is the credible worst case. To satisfy: Contain and clear spills and drips. Verification: Test (proposed category). Evidence: U for the need; 355 mL is the largest serving (12 oz) and 2 mL is an assumption (NOTE-0013), refined by CR-05-A, CR-05-B and CR-05-C. Draft: NOTE-0008, DEC-0018."
             ReqIFLongName="Spill and drip containment" ReqIFName="UR-B-05" ReqIFPrefix="UR-B-05"
-            ReqIFText="The system shall contain the liquid of one large serving (the volume of the largest serving the system offers, TBD mL) delivered when no vessel is in place, so that it does not reach the surrounding surface. With a vessel in place, the liquid that spills or drips outside it shall not exceed TBD millilitres per serving under normal use. The measurement conditions shall be defined: vessel, serving volume, and the time over which drips are collected."/>
+            ReqIFText="The system shall contain the liquid of one large serving (the volume of the largest serving the system offers, 355 mL) delivered when no vessel is in place, so that it does not reach the surrounding surface. With a vessel in place, the liquid that spills or drips outside it shall not exceed 2 millilitres per serving under normal use. The measurement conditions shall be defined: vessel, serving volume, and the time over which drips are collected."/>
         <ownedRequirements xsi:type="Requirements:Requirement" id="6df41463-15ae-48c0-890b-4f581d8f33af"
             ReqIFDescription="Rationale: everyday use involves heat, electricity and sharp parts; the K-Duo guide cautions about sharp parts and hot liquid. To satisfy: Operate safely around heat, electricity and sharp parts. Verification: Test, Inspection and Analysis (proposed category). Evidence: S (guide cautions); A (limits and standards; candidate IEC 60335-2-15, to confirm for the market). Draft: NOTE-0008."
             ReqIFLongName="Safe everyday use" ReqIFName="UR-B-06" ReqIFPrefix="UR-B-06"
@@ -116,17 +116,17 @@
             ReqIFLongName="Strength repeatability" ReqIFName="UR-G-10" ReqIFPrefix="UR-G-10"
             ReqIFText="Strength repeatability: the variation in strength between servings of the same variety and setting shall not exceed TBD percent of the baseline measure."/>
         <ownedRequirements xsi:type="Requirements:Requirement" id="b5be317d-2622-4779-ad3c-c9e1bb459b89"
-            ReqIFDescription="Stretches UR-B-04. Verification: Test (proposed category). Evidence: A. Draft: NOTE-0004 revision 2."
+            ReqIFDescription="Stretches UR-B-04. Verification: Test (proposed category). Evidence: A; the value is a goal near the best published 8 oz times (NOTE-0013), refined by CR-01-G. Draft: NOTE-0004 revision 2."
             ReqIFLongName="Cycle time reach" ReqIFName="UR-G-11" ReqIFPrefix="UR-G-11"
-            ReqIFText="Cycle time reach: the ready-state cycle time (UR-B-04 a) shall be at or below TBD seconds."/>
+            ReqIFText="Cycle time reach: the ready-state cycle time (UR-B-04 a) shall be at or below 45 seconds."/>
         <ownedRequirements xsi:type="Requirements:Requirement" id="ff85fdf8-2640-4cb6-bae0-feeabda496f5"
             ReqIFDescription="Stretches UR-B-01. Verification: Demonstration (proposed category). Evidence: A. Draft: NOTE-0004 revision 2."
             ReqIFLongName="Variety reach" ReqIFName="UR-G-12" ReqIFPrefix="UR-G-12"
             ReqIFText="&lt;p>Variety reach: the system shall support at least TBD varieties without added effort for the drinker.&lt;/p>&#xA;"/>
         <ownedRequirements xsi:type="Requirements:Requirement" id="0ae068bc-8780-4314-b200-46989e8c88ca"
-            ReqIFDescription="Rationale: effort to clear a spill is the second half of lack of mess, in the style of the steps and clean-up indicators in DEC-0005. To satisfy: Contain and clear spills and drips. Verification: Demonstration (proposed category). Evidence: I from DEC-0005 and U. Stretches UR-B-05. Draft: NOTE-0008."
+            ReqIFDescription="Rationale: effort to clear a spill is the second half of lack of mess, in the style of the steps and clean-up indicators in DEC-0005. To satisfy: Contain and clear spills and drips. Verification: Demonstration (proposed category). Evidence: I from DEC-0005 and U. Values: 3 steps from the K-Duo guide's drip tray routine and 30 seconds as an engineer-confirmed assumption (NOTE-0014), refined by CR-06-A to CR-06-D. Stretches UR-B-05. Draft: NOTE-0004 revision 2."
             ReqIFLongName="Clearing effort for spills and drips" ReqIFName="UR-G-13"
-            ReqIFPrefix="UR-G-13" ReqIFText="Clearing the liquid that the system has captured shall take no more than TBD drinker steps and TBD seconds, without tools and without handling loose waste."/>
+            ReqIFPrefix="UR-G-13" ReqIFText="Clearing the liquid that the system has captured shall take no more than 3 drinker steps and 30 seconds, without tools and without handling loose waste."/>
       </ownedExtensions>
       <ownedFunctionPkg xsi:type="org.polarsys.capella.core.data.oa:OperationalActivityPkg"
           id="c1828807-9016-4c85-9c6c-7b1429f20cd6" name="Operational Activities">
