@@ -63,7 +63,7 @@
         <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/context.odesign#//@ownedViewpoints[name='System%20Analysis']/@ownedRepresentations[name='Missions%20Capabilities%20Blank']"/>
         <target xmi:type="org.polarsys.capella.core.data.ctx:CapabilityPkg" href="K%20Cup%20Coffee%20Maker.capella#3a4f1761-8e27-4585-bd88-4a10bcdb7fe2"/>
       </ownedRepresentationDescriptors>
-      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_vfvaa-0oEfGU9NdiGUe-5w" name="[MCB] Capabilities and reach" repPath="#_vfuzIO0oEfGU9NdiGUe-5w" changeId="1796091104470">
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_vfvaa-0oEfGU9NdiGUe-5w" name="[MCB] Capabilities and reach" repPath="#_vfuzIO0oEfGU9NdiGUe-5w" changeId="1796091639332">
         <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/context.odesign#//@ownedViewpoints[name='System%20Analysis']/@ownedRepresentations[name='Missions%20Capabilities%20Blank']"/>
         <target xmi:type="org.polarsys.capella.core.data.ctx:CapabilityPkg" href="K%20Cup%20Coffee%20Maker.capella#3a4f1761-8e27-4585-bd88-4a10bcdb7fe2"/>
       </ownedRepresentationDescriptors>
@@ -14315,22 +14315,6 @@
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_H5pc-u0sEfGU9NdiGUe-5w" id="(0.6,1.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_H5pc--0sEfGU9NdiGUe-5w" id="(0.28688524590163933,0.0)"/>
         </edges>
-        <edges xmi:type="notation:Edge" xmi:id="_J2zGIO0sEfGU9NdiGUe-5w" type="4001" element="_J1h60O0sEfGU9NdiGUe-5w" source="_vfvade0oEfGU9NdiGUe-5w" target="_3Y35ru0oEfGU9NdiGUe-5w">
-          <children xmi:type="notation:Node" xmi:id="_J2zGJO0sEfGU9NdiGUe-5w" type="6001">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_J2zGJe0sEfGU9NdiGUe-5w" y="-10"/>
-          </children>
-          <children xmi:type="notation:Node" xmi:id="_J2zGJu0sEfGU9NdiGUe-5w" type="6002">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_J2zGJ-0sEfGU9NdiGUe-5w" y="10"/>
-          </children>
-          <children xmi:type="notation:Node" xmi:id="_J2zGKO0sEfGU9NdiGUe-5w" type="6003">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_J2zGKe0sEfGU9NdiGUe-5w" y="10"/>
-          </children>
-          <styles xmi:type="notation:ConnectorStyle" xmi:id="_J2zGIe0sEfGU9NdiGUe-5w" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
-          <styles xmi:type="notation:FontStyle" xmi:id="_J2zGIu0sEfGU9NdiGUe-5w" fontColor="7227762" fontName="Segoe UI" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_J2zGI-0sEfGU9NdiGUe-5w" points="[0, 0, 199, -62]$[-199, 62, 0, 0]"/>
-          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_J2zGKu0sEfGU9NdiGUe-5w" id="(0.0,0.5)"/>
-          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_J2zGK-0sEfGU9NdiGUe-5w" id="(1.0,0.23809523809523808)"/>
-        </edges>
         <edges xmi:type="notation:Edge" xmi:id="_L1WdgO0sEfGU9NdiGUe-5w" type="4001" element="_Lzs3sO0sEfGU9NdiGUe-5w" source="_vfvafe0oEfGU9NdiGUe-5w" target="_3Y35p-0oEfGU9NdiGUe-5w">
           <children xmi:type="notation:Node" xmi:id="_L1XEkO0sEfGU9NdiGUe-5w" type="6001">
             <layoutConstraint xmi:type="notation:Bounds" xmi:id="_L1XEke0sEfGU9NdiGUe-5w" y="-10"/>
@@ -14362,22 +14346,6 @@
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_MiJ5I-0sEfGU9NdiGUe-5w" points="[0, 0, 320, 256]$[-320, -256, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_MiJ5Ku0sEfGU9NdiGUe-5w" id="(0.3142857142857143,0.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_MiJ5K-0sEfGU9NdiGUe-5w" id="(0.6086956521739131,1.0)"/>
-        </edges>
-        <edges xmi:type="notation:Edge" xmi:id="_NVyVgO0sEfGU9NdiGUe-5w" type="4001" element="_NUkNgO0sEfGU9NdiGUe-5w" source="_vfvaje0oEfGU9NdiGUe-5w" target="_3Y5HxO0oEfGU9NdiGUe-5w">
-          <children xmi:type="notation:Node" xmi:id="_NVyVhO0sEfGU9NdiGUe-5w" type="6001">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_NVyVhe0sEfGU9NdiGUe-5w" y="-10"/>
-          </children>
-          <children xmi:type="notation:Node" xmi:id="_NVyVhu0sEfGU9NdiGUe-5w" type="6002">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_NVyVh-0sEfGU9NdiGUe-5w" y="10"/>
-          </children>
-          <children xmi:type="notation:Node" xmi:id="_NVyViO0sEfGU9NdiGUe-5w" type="6003">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_NVyVie0sEfGU9NdiGUe-5w" y="10"/>
-          </children>
-          <styles xmi:type="notation:ConnectorStyle" xmi:id="_NVyVge0sEfGU9NdiGUe-5w" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
-          <styles xmi:type="notation:FontStyle" xmi:id="_NVyVgu0sEfGU9NdiGUe-5w" fontColor="7227762" fontName="Segoe UI" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_NVyVg-0sEfGU9NdiGUe-5w" points="[0, 0, 205, -55]$[-205, 55, 0, 0]"/>
-          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_NVyViu0sEfGU9NdiGUe-5w" id="(0.0,0.5)"/>
-          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_NVyVi-0sEfGU9NdiGUe-5w" id="(1.0,0.19047619047619047)"/>
         </edges>
         <edges xmi:type="notation:Edge" xmi:id="_O-upQO0sEfGU9NdiGUe-5w" type="4001" element="_O9X-YO0sEfGU9NdiGUe-5w" source="_vfvale0oEfGU9NdiGUe-5w" target="_3Y35oO0oEfGU9NdiGUe-5w">
           <children xmi:type="notation:Node" xmi:id="_O-upRO0sEfGU9NdiGUe-5w" type="6001">
@@ -14491,22 +14459,6 @@
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_WI6_Gu0sEfGU9NdiGUe-5w" id="(0.6,1.0)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_WI6_G-0sEfGU9NdiGUe-5w" id="(1.0,0.5)"/>
         </edges>
-        <edges xmi:type="notation:Edge" xmi:id="_YCCc0O0sEfGU9NdiGUe-5w" type="4001" element="_YAwDYO0sEfGU9NdiGUe-5w" source="_vfvape0oEfGU9NdiGUe-5w" target="_3Y35te0oEfGU9NdiGUe-5w">
-          <children xmi:type="notation:Node" xmi:id="_YCCc1O0sEfGU9NdiGUe-5w" type="6001">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_YCCc1e0sEfGU9NdiGUe-5w" y="-10"/>
-          </children>
-          <children xmi:type="notation:Node" xmi:id="_YCCc1u0sEfGU9NdiGUe-5w" type="6002">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_YCCc1-0sEfGU9NdiGUe-5w" y="10"/>
-          </children>
-          <children xmi:type="notation:Node" xmi:id="_YCCc2O0sEfGU9NdiGUe-5w" type="6003">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_YCCc2e0sEfGU9NdiGUe-5w" y="10"/>
-          </children>
-          <styles xmi:type="notation:ConnectorStyle" xmi:id="_YCCc0e0sEfGU9NdiGUe-5w" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
-          <styles xmi:type="notation:FontStyle" xmi:id="_YCCc0u0sEfGU9NdiGUe-5w" fontColor="7227762" fontName="Segoe UI" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_YCCc0-0sEfGU9NdiGUe-5w" points="[0, 0, 199, -82]$[-199, 82, 0, 0]"/>
-          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_YCCc2u0sEfGU9NdiGUe-5w" id="(0.0,0.5)"/>
-          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_YCCc2-0sEfGU9NdiGUe-5w" id="(1.0,0.36363636363636365)"/>
-        </edges>
         <edges xmi:type="notation:Edge" xmi:id="_YWtsUO0sEfGU9NdiGUe-5w" type="4001" element="_YVPssO0sEfGU9NdiGUe-5w" source="_vfvape0oEfGU9NdiGUe-5w" target="_3Y4gsO0oEfGU9NdiGUe-5w">
           <children xmi:type="notation:Node" xmi:id="_YWtsVO0sEfGU9NdiGUe-5w" type="6001">
             <layoutConstraint xmi:type="notation:Bounds" xmi:id="_YWtsVe0sEfGU9NdiGUe-5w" y="-10"/>
@@ -14538,22 +14490,6 @@
           <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_ZvXhU-0sEfGU9NdiGUe-5w" points="[0, 0, 214, -64]$[-214, 64, 0, 0]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ZvYIYO0sEfGU9NdiGUe-5w" id="(0.0,0.34782608695652173)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ZvYIYe0sEfGU9NdiGUe-5w" id="(1.0,0.5)"/>
-        </edges>
-        <edges xmi:type="notation:Edge" xmi:id="_coaLAO0sEfGU9NdiGUe-5w" type="4001" element="_cnJmwO0sEfGU9NdiGUe-5w" source="_3Y4gt-0oEfGU9NdiGUe-5w" target="_vfvate0oEfGU9NdiGUe-5w">
-          <children xmi:type="notation:Node" xmi:id="_coaLBO0sEfGU9NdiGUe-5w" type="6001">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_coaLBe0sEfGU9NdiGUe-5w" y="-10"/>
-          </children>
-          <children xmi:type="notation:Node" xmi:id="_coayEO0sEfGU9NdiGUe-5w" type="6002">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_coayEe0sEfGU9NdiGUe-5w" y="10"/>
-          </children>
-          <children xmi:type="notation:Node" xmi:id="_coayEu0sEfGU9NdiGUe-5w" type="6003">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_coayE-0sEfGU9NdiGUe-5w" y="10"/>
-          </children>
-          <styles xmi:type="notation:ConnectorStyle" xmi:id="_coaLAe0sEfGU9NdiGUe-5w" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
-          <styles xmi:type="notation:FontStyle" xmi:id="_coaLAu0sEfGU9NdiGUe-5w" fontColor="7227762" fontName="Segoe UI" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_coaLA-0sEfGU9NdiGUe-5w" points="[0, 0, -248, 147]$[248, -147, 0, 0]"/>
-          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_coayFO0sEfGU9NdiGUe-5w" id="(0.8547008547008547,0.0)"/>
-          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_coayFe0sEfGU9NdiGUe-5w" id="(0.0,0.5)"/>
         </edges>
         <edges xmi:type="notation:Edge" xmi:id="_dJiiIO0sEfGU9NdiGUe-5w" type="4001" element="_dIR94O0sEfGU9NdiGUe-5w" source="_vfvate0oEfGU9NdiGUe-5w" target="_3Y4gvu0oEfGU9NdiGUe-5w">
           <children xmi:type="notation:Node" xmi:id="_dJiiJO0sEfGU9NdiGUe-5w" type="6001">
@@ -14603,6 +14539,38 @@
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_jj7ysu0sEfGU9NdiGUe-5w" id="(0.0,0.5217391304347826)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_jj7ys-0sEfGU9NdiGUe-5w" id="(1.0,0.2)"/>
         </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_UG7csO0tEfGU9NdiGUe-5w" type="4001" element="_UFrfgO0tEfGU9NdiGUe-5w" source="_vfvate0oEfGU9NdiGUe-5w" target="_3Y4gt-0oEfGU9NdiGUe-5w">
+          <children xmi:type="notation:Node" xmi:id="_UG8Dw-0tEfGU9NdiGUe-5w" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UG8DxO0tEfGU9NdiGUe-5w" x="-18" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_UG8Dxe0tEfGU9NdiGUe-5w" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UG8Dxu0tEfGU9NdiGUe-5w" x="-6" y="9"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_UG8Dx-0tEfGU9NdiGUe-5w" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UG8DyO0tEfGU9NdiGUe-5w" x="-3" y="11"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_UG8DwO0tEfGU9NdiGUe-5w" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_UG8Dwe0tEfGU9NdiGUe-5w" fontColor="7227762" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_UG8Dwu0tEfGU9NdiGUe-5w" points="[3, 0, 310, -156]$[-129, 60, 178, -96]$[-290, 147, 17, -9]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_UG8Dye0tEfGU9NdiGUe-5w" id="(0.0,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_UG8Dyu0tEfGU9NdiGUe-5w" id="(0.6025641025641025,0.21428571428571427)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_Xw07kO0tEfGU9NdiGUe-5w" type="4001" element="_XvoowO0tEfGU9NdiGUe-5w" source="_vfvafe0oEfGU9NdiGUe-5w" target="_3Y5HxO0oEfGU9NdiGUe-5w">
+          <children xmi:type="notation:Node" xmi:id="_Xw07lO0tEfGU9NdiGUe-5w" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Xw07le0tEfGU9NdiGUe-5w" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_Xw07lu0tEfGU9NdiGUe-5w" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Xw07l-0tEfGU9NdiGUe-5w" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_Xw07mO0tEfGU9NdiGUe-5w" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Xw07me0tEfGU9NdiGUe-5w" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_Xw07ke0tEfGU9NdiGUe-5w" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_Xw07ku0tEfGU9NdiGUe-5w" fontColor="7227762" fontName="Segoe UI" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Xw07k-0tEfGU9NdiGUe-5w" points="[0, 0, 205, 0]$[-205, 0, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Xw07mu0tEfGU9NdiGUe-5w" id="(0.0,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Xw07m-0tEfGU9NdiGUe-5w" id="(1.0,0.19047619047619047)"/>
+        </edges>
       </data>
     </ownedAnnotationEntries>
     <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_vfuzIu0oEfGU9NdiGUe-5w" source="DANNOTATION_CUSTOMIZATION_KEY">
@@ -14616,7 +14584,7 @@
       </ownedStyle>
       <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/context.odesign#//@ownedViewpoints[name='System%20Analysis']/@ownedRepresentations[name='Missions%20Capabilities%20Blank']/@defaultLayer/@nodeMappings[name='CapabilityNode4']"/>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DNode" uid="_vfuzJu0oEfGU9NdiGUe-5w" name="Tailor the serving to the occasion" outgoingEdges="_vfvaNO0oEfGU9NdiGUe-5w _J1h60O0sEfGU9NdiGUe-5w" width="7" height="7" resizeKind="NSEW">
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_vfuzJu0oEfGU9NdiGUe-5w" name="Tailor the serving to the occasion" outgoingEdges="_vfvaNO0oEfGU9NdiGUe-5w" width="7" height="7" resizeKind="NSEW">
       <target xmi:type="org.polarsys.capella.core.data.ctx:Capability" href="K%20Cup%20Coffee%20Maker.capella#d9efe384-d660-4528-a80a-46e2718eb920"/>
       <semanticElements xmi:type="org.polarsys.capella.core.data.ctx:Capability" href="K%20Cup%20Coffee%20Maker.capella#d9efe384-d660-4528-a80a-46e2718eb920"/>
       <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_vfuzJ-0oEfGU9NdiGUe-5w" showIcon="false" workspacePath="/org.polarsys.capella.core.sirius.analysis/description/images/Capability.svg">
@@ -14624,7 +14592,7 @@
       </ownedStyle>
       <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/context.odesign#//@ownedViewpoints[name='System%20Analysis']/@ownedRepresentations[name='Missions%20Capabilities%20Blank']/@defaultLayer/@nodeMappings[name='CapabilityNode4']"/>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DNode" uid="_vfuzKO0oEfGU9NdiGUe-5w" name="Obtain ready-to-use coffee supplies in variety" outgoingEdges="_vfvaN-0oEfGU9NdiGUe-5w _vfvaOu0oEfGU9NdiGUe-5w _Lzs3sO0sEfGU9NdiGUe-5w _Mg8_QO0sEfGU9NdiGUe-5w" width="7" height="7" resizeKind="NSEW">
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_vfuzKO0oEfGU9NdiGUe-5w" name="Obtain ready-to-use coffee supplies in variety" outgoingEdges="_vfvaN-0oEfGU9NdiGUe-5w _vfvaOu0oEfGU9NdiGUe-5w _Lzs3sO0sEfGU9NdiGUe-5w _Mg8_QO0sEfGU9NdiGUe-5w _XvoowO0tEfGU9NdiGUe-5w" width="7" height="7" resizeKind="NSEW">
       <target xmi:type="org.polarsys.capella.core.data.ctx:Capability" href="K%20Cup%20Coffee%20Maker.capella#121545e4-7a5f-455f-8967-2bcb6a97db04"/>
       <semanticElements xmi:type="org.polarsys.capella.core.data.ctx:Capability" href="K%20Cup%20Coffee%20Maker.capella#121545e4-7a5f-455f-8967-2bcb6a97db04"/>
       <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_vfuzKe0oEfGU9NdiGUe-5w" showIcon="false" workspacePath="/org.polarsys.capella.core.sirius.analysis/description/images/Capability.svg">
@@ -14640,7 +14608,7 @@
       </ownedStyle>
       <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/context.odesign#//@ownedViewpoints[name='System%20Analysis']/@ownedRepresentations[name='Missions%20Capabilities%20Blank']/@defaultLayer/@nodeMappings[name='CapabilityNode4']"/>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DNode" uid="_vfuzLO0oEfGU9NdiGUe-5w" name="Keep the equipment supplied with water" outgoingEdges="_vfvaQ-0oEfGU9NdiGUe-5w _vfvaRu0oEfGU9NdiGUe-5w _NUkNgO0sEfGU9NdiGUe-5w" width="7" height="7" resizeKind="NSEW">
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_vfuzLO0oEfGU9NdiGUe-5w" name="Keep the equipment supplied with water" outgoingEdges="_vfvaQ-0oEfGU9NdiGUe-5w _vfvaRu0oEfGU9NdiGUe-5w" width="7" height="7" resizeKind="NSEW">
       <target xmi:type="org.polarsys.capella.core.data.ctx:Capability" href="K%20Cup%20Coffee%20Maker.capella#ad6f9854-ceb6-41a2-a201-379cb686381c"/>
       <semanticElements xmi:type="org.polarsys.capella.core.data.ctx:Capability" href="K%20Cup%20Coffee%20Maker.capella#ad6f9854-ceb6-41a2-a201-379cb686381c"/>
       <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_vfuzLe0oEfGU9NdiGUe-5w" showIcon="false" workspacePath="/org.polarsys.capella.core.sirius.analysis/description/images/Capability.svg">
@@ -14664,7 +14632,7 @@
       </ownedStyle>
       <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/context.odesign#//@ownedViewpoints[name='System%20Analysis']/@ownedRepresentations[name='Missions%20Capabilities%20Blank']/@defaultLayer/@nodeMappings[name='CapabilityNode4']"/>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DNode" uid="_vfuzMu0oEfGU9NdiGUe-5w" name="Return to readiness after idle" outgoingEdges="_vfvaUu0oEfGU9NdiGUe-5w _YAwDYO0sEfGU9NdiGUe-5w _YVPssO0sEfGU9NdiGUe-5w" width="7" height="7" resizeKind="NSEW">
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_vfuzMu0oEfGU9NdiGUe-5w" name="Return to readiness after idle" outgoingEdges="_vfvaUu0oEfGU9NdiGUe-5w _YVPssO0sEfGU9NdiGUe-5w" width="7" height="7" resizeKind="NSEW">
       <target xmi:type="org.polarsys.capella.core.data.ctx:Capability" href="K%20Cup%20Coffee%20Maker.capella#d5ce5cb4-eb6b-492c-9309-fe2dc71543d7"/>
       <semanticElements xmi:type="org.polarsys.capella.core.data.ctx:Capability" href="K%20Cup%20Coffee%20Maker.capella#d5ce5cb4-eb6b-492c-9309-fe2dc71543d7"/>
       <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_vfuzM-0oEfGU9NdiGUe-5w" showIcon="false" workspacePath="/org.polarsys.capella.core.sirius.analysis/description/images/Capability.svg">
@@ -14680,7 +14648,7 @@
       </ownedStyle>
       <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/context.odesign#//@ownedViewpoints[name='System%20Analysis']/@ownedRepresentations[name='Missions%20Capabilities%20Blank']/@defaultLayer/@nodeMappings[name='CapabilityNode4']"/>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DNode" uid="_vfuzNu0oEfGU9NdiGUe-5w" name="Keep the equipment clean and performing" outgoingEdges="_vfvaWO0oEfGU9NdiGUe-5w _vfvaW-0oEfGU9NdiGUe-5w _WHeNkO0sEfGU9NdiGUe-5w _dIR94O0sEfGU9NdiGUe-5w _d4-bAO0sEfGU9NdiGUe-5w" incomingEdges="_cnJmwO0sEfGU9NdiGUe-5w" width="7" height="7" resizeKind="NSEW">
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_vfuzNu0oEfGU9NdiGUe-5w" name="Keep the equipment clean and performing" outgoingEdges="_vfvaWO0oEfGU9NdiGUe-5w _vfvaW-0oEfGU9NdiGUe-5w _WHeNkO0sEfGU9NdiGUe-5w _dIR94O0sEfGU9NdiGUe-5w _d4-bAO0sEfGU9NdiGUe-5w _UFrfgO0tEfGU9NdiGUe-5w" width="7" height="7" resizeKind="NSEW">
       <target xmi:type="org.polarsys.capella.core.data.ctx:Capability" href="K%20Cup%20Coffee%20Maker.capella#ef8a1130-24a2-4e09-8ef9-eb2ed1228d15"/>
       <semanticElements xmi:type="org.polarsys.capella.core.data.ctx:Capability" href="K%20Cup%20Coffee%20Maker.capella#ef8a1130-24a2-4e09-8ef9-eb2ed1228d15"/>
       <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_vfuzN-0oEfGU9NdiGUe-5w" showIcon="false" workspacePath="/org.polarsys.capella.core.sirius.analysis/description/images/Capability.svg">
@@ -14971,7 +14939,7 @@
         <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.polarsys.capella.vp.requirements.design/description/CapellaRequirements.odesign#//@ownedViewpoints[name='CapellaRequirements_ID']/@ownedRepresentationExtensions[name='CapellaViewpoints']/@layers[name='ReqVP_Requirements_Layer']/@containerMappings[name='ReqVP_Requirement']/@subNodeMappings[name='SAB_Requirement_Content']"/>
       </ownedElements>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_3YmM1u0oEfGU9NdiGUe-5w" name="UR-G-03" incomingEdges="_J1h60O0sEfGU9NdiGUe-5w _PubA0O0sEfGU9NdiGUe-5w">
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_3YmM1u0oEfGU9NdiGUe-5w" name="UR-G-03" incomingEdges="_PubA0O0sEfGU9NdiGUe-5w">
       <target xmi:type="Requirements:Requirement" href="K%20Cup%20Coffee%20Maker.capella#365add41-25bc-470f-89fd-961eb59278f5"/>
       <semanticElements xmi:type="Requirements:Requirement" href="K%20Cup%20Coffee%20Maker.capella#365add41-25bc-470f-89fd-961eb59278f5"/>
       <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_3YmM1-0oEfGU9NdiGUe-5w" borderSize="1" borderSizeComputationExpression="1" borderColor="114,73,110" backgroundColor="217,196,215" foregroundColor="217,196,215">
@@ -14987,7 +14955,7 @@
         <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.polarsys.capella.vp.requirements.design/description/CapellaRequirements.odesign#//@ownedViewpoints[name='CapellaRequirements_ID']/@ownedRepresentationExtensions[name='CapellaViewpoints']/@layers[name='ReqVP_Requirements_Layer']/@containerMappings[name='ReqVP_Requirement']/@subNodeMappings[name='SAB_Requirement_Content']"/>
       </ownedElements>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_3YmM2e0oEfGU9NdiGUe-5w" name="UR-G-04" incomingEdges="_Mg8_QO0sEfGU9NdiGUe-5w _YAwDYO0sEfGU9NdiGUe-5w">
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_3YmM2e0oEfGU9NdiGUe-5w" name="UR-G-04" incomingEdges="_Mg8_QO0sEfGU9NdiGUe-5w">
       <target xmi:type="Requirements:Requirement" href="K%20Cup%20Coffee%20Maker.capella#f34532ba-3bb1-42ce-8e8d-f972852a1f66"/>
       <semanticElements xmi:type="Requirements:Requirement" href="K%20Cup%20Coffee%20Maker.capella#f34532ba-3bb1-42ce-8e8d-f972852a1f66"/>
       <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_3Ymz4O0oEfGU9NdiGUe-5w" borderSize="1" borderSizeComputationExpression="1" borderColor="114,73,110" backgroundColor="217,196,215" foregroundColor="217,196,215">
@@ -15019,7 +14987,7 @@
         <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.polarsys.capella.vp.requirements.design/description/CapellaRequirements.odesign#//@ownedViewpoints[name='CapellaRequirements_ID']/@ownedRepresentationExtensions[name='CapellaViewpoints']/@layers[name='ReqVP_Requirements_Layer']/@containerMappings[name='ReqVP_Requirement']/@subNodeMappings[name='SAB_Requirement_Content']"/>
       </ownedElements>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_3Ymz5e0oEfGU9NdiGUe-5w" name="UR-G-06" outgoingEdges="_cnJmwO0sEfGU9NdiGUe-5w" incomingEdges="_U8DjUO0sEfGU9NdiGUe-5w _WHeNkO0sEfGU9NdiGUe-5w">
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_3Ymz5e0oEfGU9NdiGUe-5w" name="UR-G-06" incomingEdges="_U8DjUO0sEfGU9NdiGUe-5w _WHeNkO0sEfGU9NdiGUe-5w _UFrfgO0tEfGU9NdiGUe-5w">
       <target xmi:type="Requirements:Requirement" href="K%20Cup%20Coffee%20Maker.capella#88b90f2f-0f33-4841-beae-3f839583471a"/>
       <semanticElements xmi:type="Requirements:Requirement" href="K%20Cup%20Coffee%20Maker.capella#88b90f2f-0f33-4841-beae-3f839583471a"/>
       <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_3Ymz5u0oEfGU9NdiGUe-5w" borderSize="1" borderSizeComputationExpression="1" borderColor="114,73,110" backgroundColor="217,196,215" foregroundColor="217,196,215">
@@ -15051,7 +15019,7 @@
         <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.polarsys.capella.vp.requirements.design/description/CapellaRequirements.odesign#//@ownedViewpoints[name='CapellaRequirements_ID']/@ownedRepresentationExtensions[name='CapellaViewpoints']/@layers[name='ReqVP_Requirements_Layer']/@containerMappings[name='ReqVP_Requirement']/@subNodeMappings[name='SAB_Requirement_Content']"/>
       </ownedElements>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_3Ymz6-0oEfGU9NdiGUe-5w" name="UR-G-08" incomingEdges="_NUkNgO0sEfGU9NdiGUe-5w">
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_3Ymz6-0oEfGU9NdiGUe-5w" name="UR-G-08" incomingEdges="_XvoowO0tEfGU9NdiGUe-5w">
       <target xmi:type="Requirements:Requirement" href="K%20Cup%20Coffee%20Maker.capella#3db696ec-8102-463c-a714-5fdfcace19b2"/>
       <semanticElements xmi:type="Requirements:Requirement" href="K%20Cup%20Coffee%20Maker.capella#3db696ec-8102-463c-a714-5fdfcace19b2"/>
       <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_3Ymz7O0oEfGU9NdiGUe-5w" borderSize="1" borderSizeComputationExpression="1" borderColor="114,73,110" backgroundColor="217,196,215" foregroundColor="217,196,215">
@@ -15174,15 +15142,6 @@
       </ownedStyle>
       <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.polarsys.capella.vp.requirements.design/description/CapellaRequirements.odesign#//@ownedViewpoints[name='CapellaRequirements_ID']/@ownedRepresentationExtensions[name='CapellaViewpoints']/@layers[name='ReqVP_Requirements_Layer']/@edgeMappings[name='ReqVP_OutgoingRelation']"/>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_J1h60O0sEfGU9NdiGUe-5w" sourceNode="_vfuzJu0oEfGU9NdiGUe-5w" targetNode="_3YmM1u0oEfGU9NdiGUe-5w">
-      <target xmi:type="CapellaRequirements:CapellaOutgoingRelation" href="K%20Cup%20Coffee%20Maker.capella#59548231-8247-4419-96d6-1f20c7e56205"/>
-      <semanticElements xmi:type="CapellaRequirements:CapellaOutgoingRelation" href="K%20Cup%20Coffee%20Maker.capella#59548231-8247-4419-96d6-1f20c7e56205"/>
-      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_J1ih4O0sEfGU9NdiGUe-5w" lineStyle="dash" strokeColor="114,73,110">
-        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.polarsys.capella.vp.requirements.design/description/CapellaRequirements.odesign#//@ownedViewpoints[name='CapellaRequirements_ID']/@ownedRepresentationExtensions[name='CapellaViewpoints']/@layers[name='ReqVP_Requirements_Layer']/@edgeMappings[name='ReqVP_OutgoingRelation']/@style"/>
-        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_J1ih4e0sEfGU9NdiGUe-5w" showIcon="false" labelColor="114,73,110"/>
-      </ownedStyle>
-      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.polarsys.capella.vp.requirements.design/description/CapellaRequirements.odesign#//@ownedViewpoints[name='CapellaRequirements_ID']/@ownedRepresentationExtensions[name='CapellaViewpoints']/@layers[name='ReqVP_Requirements_Layer']/@edgeMappings[name='ReqVP_OutgoingRelation']"/>
-    </ownedDiagramElements>
     <ownedDiagramElements xmi:type="diagram:DEdge" uid="_Lzs3sO0sEfGU9NdiGUe-5w" sourceNode="_vfuzKO0oEfGU9NdiGUe-5w" targetNode="_3YmM0-0oEfGU9NdiGUe-5w">
       <target xmi:type="CapellaRequirements:CapellaOutgoingRelation" href="K%20Cup%20Coffee%20Maker.capella#4772cdde-de55-4788-be9b-532acef2ea85"/>
       <semanticElements xmi:type="CapellaRequirements:CapellaOutgoingRelation" href="K%20Cup%20Coffee%20Maker.capella#4772cdde-de55-4788-be9b-532acef2ea85"/>
@@ -15198,15 +15157,6 @@
       <ownedStyle xmi:type="diagram:EdgeStyle" uid="_Mg8_Qe0sEfGU9NdiGUe-5w" lineStyle="dash" strokeColor="114,73,110">
         <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.polarsys.capella.vp.requirements.design/description/CapellaRequirements.odesign#//@ownedViewpoints[name='CapellaRequirements_ID']/@ownedRepresentationExtensions[name='CapellaViewpoints']/@layers[name='ReqVP_Requirements_Layer']/@edgeMappings[name='ReqVP_OutgoingRelation']/@style"/>
         <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_Mg8_Qu0sEfGU9NdiGUe-5w" showIcon="false" labelColor="114,73,110"/>
-      </ownedStyle>
-      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.polarsys.capella.vp.requirements.design/description/CapellaRequirements.odesign#//@ownedViewpoints[name='CapellaRequirements_ID']/@ownedRepresentationExtensions[name='CapellaViewpoints']/@layers[name='ReqVP_Requirements_Layer']/@edgeMappings[name='ReqVP_OutgoingRelation']"/>
-    </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_NUkNgO0sEfGU9NdiGUe-5w" sourceNode="_vfuzLO0oEfGU9NdiGUe-5w" targetNode="_3Ymz6-0oEfGU9NdiGUe-5w">
-      <target xmi:type="CapellaRequirements:CapellaOutgoingRelation" href="K%20Cup%20Coffee%20Maker.capella#82aed11b-6eff-4466-8c27-b53a29245eab"/>
-      <semanticElements xmi:type="CapellaRequirements:CapellaOutgoingRelation" href="K%20Cup%20Coffee%20Maker.capella#82aed11b-6eff-4466-8c27-b53a29245eab"/>
-      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_NUkNge0sEfGU9NdiGUe-5w" lineStyle="dash" strokeColor="114,73,110">
-        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.polarsys.capella.vp.requirements.design/description/CapellaRequirements.odesign#//@ownedViewpoints[name='CapellaRequirements_ID']/@ownedRepresentationExtensions[name='CapellaViewpoints']/@layers[name='ReqVP_Requirements_Layer']/@edgeMappings[name='ReqVP_OutgoingRelation']/@style"/>
-        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_NUkNgu0sEfGU9NdiGUe-5w" showIcon="false" labelColor="114,73,110"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.polarsys.capella.vp.requirements.design/description/CapellaRequirements.odesign#//@ownedViewpoints[name='CapellaRequirements_ID']/@ownedRepresentationExtensions[name='CapellaViewpoints']/@layers[name='ReqVP_Requirements_Layer']/@edgeMappings[name='ReqVP_OutgoingRelation']"/>
     </ownedDiagramElements>
@@ -15273,15 +15223,6 @@
       </ownedStyle>
       <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.polarsys.capella.vp.requirements.design/description/CapellaRequirements.odesign#//@ownedViewpoints[name='CapellaRequirements_ID']/@ownedRepresentationExtensions[name='CapellaViewpoints']/@layers[name='ReqVP_Requirements_Layer']/@edgeMappings[name='ReqVP_OutgoingRelation']"/>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_YAwDYO0sEfGU9NdiGUe-5w" sourceNode="_vfuzMu0oEfGU9NdiGUe-5w" targetNode="_3YmM2e0oEfGU9NdiGUe-5w">
-      <target xmi:type="CapellaRequirements:CapellaOutgoingRelation" href="K%20Cup%20Coffee%20Maker.capella#0e220f0e-8f5f-4bd8-8b0c-457d7c07cdc5"/>
-      <semanticElements xmi:type="CapellaRequirements:CapellaOutgoingRelation" href="K%20Cup%20Coffee%20Maker.capella#0e220f0e-8f5f-4bd8-8b0c-457d7c07cdc5"/>
-      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_YAwDYe0sEfGU9NdiGUe-5w" lineStyle="dash" strokeColor="114,73,110">
-        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.polarsys.capella.vp.requirements.design/description/CapellaRequirements.odesign#//@ownedViewpoints[name='CapellaRequirements_ID']/@ownedRepresentationExtensions[name='CapellaViewpoints']/@layers[name='ReqVP_Requirements_Layer']/@edgeMappings[name='ReqVP_OutgoingRelation']/@style"/>
-        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_YAwDYu0sEfGU9NdiGUe-5w" showIcon="false" labelColor="114,73,110"/>
-      </ownedStyle>
-      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.polarsys.capella.vp.requirements.design/description/CapellaRequirements.odesign#//@ownedViewpoints[name='CapellaRequirements_ID']/@ownedRepresentationExtensions[name='CapellaViewpoints']/@layers[name='ReqVP_Requirements_Layer']/@edgeMappings[name='ReqVP_OutgoingRelation']"/>
-    </ownedDiagramElements>
     <ownedDiagramElements xmi:type="diagram:DEdge" uid="_YVPssO0sEfGU9NdiGUe-5w" sourceNode="_vfuzMu0oEfGU9NdiGUe-5w" targetNode="_3Ymz4u0oEfGU9NdiGUe-5w">
       <target xmi:type="CapellaRequirements:CapellaOutgoingRelation" href="K%20Cup%20Coffee%20Maker.capella#d7f382ab-b1a1-4d25-9b82-57ca6798fe98"/>
       <semanticElements xmi:type="CapellaRequirements:CapellaOutgoingRelation" href="K%20Cup%20Coffee%20Maker.capella#d7f382ab-b1a1-4d25-9b82-57ca6798fe98"/>
@@ -15299,15 +15240,6 @@
         <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_ZuNqwu0sEfGU9NdiGUe-5w" showIcon="false" labelColor="114,73,110"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.polarsys.capella.vp.requirements.design/description/CapellaRequirements.odesign#//@ownedViewpoints[name='CapellaRequirements_ID']/@ownedRepresentationExtensions[name='CapellaViewpoints']/@layers[name='ReqVP_Requirements_Layer']/@edgeMappings[name='ReqVP_OutgoingRelation']"/>
-    </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_cnJmwO0sEfGU9NdiGUe-5w" sourceNode="_3Ymz5e0oEfGU9NdiGUe-5w" targetNode="_vfuzNu0oEfGU9NdiGUe-5w">
-      <target xmi:type="CapellaRequirements:CapellaIncomingRelation" href="K%20Cup%20Coffee%20Maker.capella#40cb0b79-5302-4a69-8638-1dc9316964e3"/>
-      <semanticElements xmi:type="CapellaRequirements:CapellaIncomingRelation" href="K%20Cup%20Coffee%20Maker.capella#40cb0b79-5302-4a69-8638-1dc9316964e3"/>
-      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_cnJmwe0sEfGU9NdiGUe-5w" lineStyle="dash" strokeColor="114,73,110">
-        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.polarsys.capella.vp.requirements.design/description/CapellaRequirements.odesign#//@ownedViewpoints[name='CapellaRequirements_ID']/@ownedRepresentationExtensions[name='CapellaViewpoints']/@layers[name='ReqVP_Requirements_Layer']/@edgeMappings[name='ReqVP_IncomingRelation']/@style"/>
-        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_cnJmwu0sEfGU9NdiGUe-5w" showIcon="false" labelColor="114,73,110"/>
-      </ownedStyle>
-      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.polarsys.capella.vp.requirements.design/description/CapellaRequirements.odesign#//@ownedViewpoints[name='CapellaRequirements_ID']/@ownedRepresentationExtensions[name='CapellaViewpoints']/@layers[name='ReqVP_Requirements_Layer']/@edgeMappings[name='ReqVP_IncomingRelation']"/>
     </ownedDiagramElements>
     <ownedDiagramElements xmi:type="diagram:DEdge" uid="_dIR94O0sEfGU9NdiGUe-5w" sourceNode="_vfuzNu0oEfGU9NdiGUe-5w" targetNode="_3Ymz6O0oEfGU9NdiGUe-5w">
       <target xmi:type="CapellaRequirements:CapellaOutgoingRelation" href="K%20Cup%20Coffee%20Maker.capella#48562d9a-8152-43c3-9abe-6cfa44fe8aab"/>
@@ -15333,6 +15265,24 @@
       <ownedStyle xmi:type="diagram:EdgeStyle" uid="_jioyMe0sEfGU9NdiGUe-5w" lineStyle="dash" strokeColor="114,73,110">
         <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.polarsys.capella.vp.requirements.design/description/CapellaRequirements.odesign#//@ownedViewpoints[name='CapellaRequirements_ID']/@ownedRepresentationExtensions[name='CapellaViewpoints']/@layers[name='ReqVP_Requirements_Layer']/@edgeMappings[name='ReqVP_OutgoingRelation']/@style"/>
         <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_jioyMu0sEfGU9NdiGUe-5w" showIcon="false" labelColor="114,73,110"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.polarsys.capella.vp.requirements.design/description/CapellaRequirements.odesign#//@ownedViewpoints[name='CapellaRequirements_ID']/@ownedRepresentationExtensions[name='CapellaViewpoints']/@layers[name='ReqVP_Requirements_Layer']/@edgeMappings[name='ReqVP_OutgoingRelation']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_UFrfgO0tEfGU9NdiGUe-5w" sourceNode="_vfuzNu0oEfGU9NdiGUe-5w" targetNode="_3Ymz5e0oEfGU9NdiGUe-5w">
+      <target xmi:type="CapellaRequirements:CapellaOutgoingRelation" href="K%20Cup%20Coffee%20Maker.capella#964ffda7-3717-48da-a50c-ea8310e2bb97"/>
+      <semanticElements xmi:type="CapellaRequirements:CapellaOutgoingRelation" href="K%20Cup%20Coffee%20Maker.capella#964ffda7-3717-48da-a50c-ea8310e2bb97"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_UFrfge0tEfGU9NdiGUe-5w" lineStyle="dash" strokeColor="114,73,110">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.polarsys.capella.vp.requirements.design/description/CapellaRequirements.odesign#//@ownedViewpoints[name='CapellaRequirements_ID']/@ownedRepresentationExtensions[name='CapellaViewpoints']/@layers[name='ReqVP_Requirements_Layer']/@edgeMappings[name='ReqVP_OutgoingRelation']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_UFrfgu0tEfGU9NdiGUe-5w" showIcon="false" labelColor="114,73,110"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.polarsys.capella.vp.requirements.design/description/CapellaRequirements.odesign#//@ownedViewpoints[name='CapellaRequirements_ID']/@ownedRepresentationExtensions[name='CapellaViewpoints']/@layers[name='ReqVP_Requirements_Layer']/@edgeMappings[name='ReqVP_OutgoingRelation']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_XvoowO0tEfGU9NdiGUe-5w" sourceNode="_vfuzKO0oEfGU9NdiGUe-5w" targetNode="_3Ymz6-0oEfGU9NdiGUe-5w">
+      <target xmi:type="CapellaRequirements:CapellaOutgoingRelation" href="K%20Cup%20Coffee%20Maker.capella#8275d4bc-c26a-4c8c-a3c0-62208d3a8024"/>
+      <semanticElements xmi:type="CapellaRequirements:CapellaOutgoingRelation" href="K%20Cup%20Coffee%20Maker.capella#8275d4bc-c26a-4c8c-a3c0-62208d3a8024"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_Xvoowe0tEfGU9NdiGUe-5w" lineStyle="dash" strokeColor="114,73,110">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.polarsys.capella.vp.requirements.design/description/CapellaRequirements.odesign#//@ownedViewpoints[name='CapellaRequirements_ID']/@ownedRepresentationExtensions[name='CapellaViewpoints']/@layers[name='ReqVP_Requirements_Layer']/@edgeMappings[name='ReqVP_OutgoingRelation']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_Xvoowu0tEfGU9NdiGUe-5w" showIcon="false" labelColor="114,73,110"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.polarsys.capella.vp.requirements.design/description/CapellaRequirements.odesign#//@ownedViewpoints[name='CapellaRequirements_ID']/@ownedRepresentationExtensions[name='CapellaViewpoints']/@layers[name='ReqVP_Requirements_Layer']/@edgeMappings[name='ReqVP_OutgoingRelation']"/>
     </ownedDiagramElements>
