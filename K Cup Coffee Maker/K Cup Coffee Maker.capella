@@ -1255,7 +1255,7 @@
           <ownedFunctionalChains xsi:type="org.polarsys.capella.core.data.fa:FunctionalChain"
               id="f1eba548-68aa-40c1-a2b5-e0d454bdb04c" name="Prepare a Serving of Coffee"
               description="&lt;ul style=&quot;color: rgb(30, 41, 59); text-transform: none; text-indent: 0px; letter-spacing: normal; font-family: system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14.4px; font-style: normal; font-weight: 400; word-spacing: 0px; white-space: normal; box-sizing: border-box; orphans: 2; widows: 2; font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;>&#xA;&#x9;&lt;li style=&quot;box-sizing: border-box;&quot;>&lt;strong style=&quot;box-sizing: border-box;&quot;>Source:&lt;/strong> the Coffee Drinker. &lt;strong style=&quot;box-sizing: border-box;&quot;>Stimulus:&lt;/strong> a request for a serving. &lt;strong style=&quot;box-sizing: border-box;&quot;>Artifact:&lt;/strong> the System.&lt;/li>&#xA;&#x9;&lt;li style=&quot;box-sizing: border-box;&quot;>&lt;strong style=&quot;box-sizing: border-box;&quot;>Environment:&lt;/strong> the system&amp;#39;s state: &lt;strong style=&quot;box-sizing: border-box;&quot;>Ready&lt;/strong>; &lt;strong style=&quot;box-sizing: border-box;&quot;>Idle or cold&lt;/strong>; or a &lt;strong style=&quot;box-sizing: border-box;&quot;>consecutive&lt;/strong> serving, right after a previous one.&lt;/li>&#xA;&#x9;&lt;li style=&quot;box-sizing: border-box;&quot;>&lt;strong style=&quot;box-sizing: border-box;&quot;>Response:&lt;/strong> the served coffee is delivered at the serving temperature (UR-B-02).&lt;/li>&#xA;&#x9;&lt;li style=&quot;box-sizing: border-box;&quot;>&lt;strong style=&quot;box-sizing: border-box;&quot;>Response measure:&lt;/strong> the time from the serving request to the served coffee, with a threshold per state and a goal for the ready state.&lt;/li>&#xA;&#x9;&lt;li style=&quot;box-sizing: border-box;&quot;>&lt;strong style=&quot;box-sizing: border-box;&quot;>Chain and diagram:&lt;/strong> &lt;em style=&quot;box-sizing: border-box;&quot;>Prepare a Serving of Coffee&lt;/em> (with &lt;em style=&quot;box-sizing: border-box;&quot;>Return to Readiness After Idle&lt;/em> for the idle or cold start); the engineer creates the dedicated sequence diagram.&lt;/li>&#xA;&lt;/ul>&#xA;"
-              appliedPropertyValueGroups="#7a2b170c-07a7-4a16-914d-002856410dec #3c5f0e4f-b2ec-4d22-81c6-90fab8580d17 #9c4d06cb-5737-450b-9644-fc9edd1484f5">
+              appliedPropertyValueGroups="#7a2b170c-07a7-4a16-914d-002856410dec #3c5f0e4f-b2ec-4d22-81c6-90fab8580d17 #9c4d06cb-5737-450b-9644-fc9edd1484f5 #0bfa50a3-5801-41fe-ab1a-17bc5c20e6db">
             <ownedPropertyValueGroups xsi:type="org.polarsys.capella.core.data.capellacore:PropertyValueGroup"
                 id="7a2b170c-07a7-4a16-914d-002856410dec" name="QAS-1 Cycle time">
               <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
@@ -1325,6 +1325,45 @@
               <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
                   id="1688775f-e42c-45d7-893c-9db989706b51" name="Units" value="Percent total dissolved solids"/>
             </ownedPropertyValueGroups>
+            <ownedPropertyValueGroups xsi:type="org.polarsys.capella.core.data.capellacore:PropertyValueGroup"
+                id="0bfa50a3-5801-41fe-ab1a-17bc5c20e6db" name="QAS-8 Operating conditions">
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="09b799af-dd6c-49cc-a100-59678ec665e1" name="measure" value="Whether the serving temperature (CR-02-A, CR-02-B) and the regular strength (CR-03-B) are still met across the operating conditions"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="92572888-de99-4fa4-ba8f-8562740898f9" name="refines" value="UR-B-07"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="a4a38cce-0679-4c76-b565-3b44a1df28d6" name="ambient_temp_min_c"
+                  value="10"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="247ce92b-1ae1-4aaf-a21b-fb12d154c004" name="ambient_temp_max_c"
+                  value="35"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="7c53f8e3-6154-4380-a4fb-c8d477a57dbe" name="altitude_max_m"
+                  value="2000"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="78ded045-ac17-4ba3-9537-47c692a4c4c1" name="water_tds_min_mg_l"
+                  value="75"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="bdc33004-2ce5-44f1-9ee6-7b1974ccf00f" name="water_tds_max_mg_l"
+                  value="500"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="e952e350-d94c-4434-b83f-6279ce7dbbbf" name="water_hardness_max_mg_l_caco3"
+                  value="250"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="64f7249d-3ff3-497c-bc1b-6f1bfd842fe3" name="vessel_height_min_mm"
+                  value="70"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="821d633b-23e5-47a7-a282-587672d5f51f" name="vessel_height_max_mm"
+                  value="200"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="ac34002d-3630-46e1-a00f-e514c46461cb" name="vessel_volume_min_ml"
+                  value="180"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="d9d0a741-a323-4dab-8275-142ff70745ea" name="vessel_volume_max_ml"
+                  value="475"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="32a61830-f660-4398-920a-a60b07a5b810" name="Units" value="Degrees Celsius, metres, mg/L, millimetres and millilitres"/>
+            </ownedPropertyValueGroups>
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
                 id="f4d43f4c-dedd-4c60-882b-146e2fec32ff" involved="#87a9091e-e760-4b6f-a816-f357a6dfbc81"
                 source="#2f767a96-7a24-4a5f-8f6a-f5443208586f" target="#8a544412-218b-4c1e-a1f4-6a28eb085c5a"/>
@@ -1367,7 +1406,28 @@
                 sourceElement="#f1eba548-68aa-40c1-a2b5-e0d454bdb04c"/>
           </ownedFunctionalChains>
           <ownedFunctionalChains xsi:type="org.polarsys.capella.core.data.fa:FunctionalChain"
-              id="bddee336-c469-4b05-b1df-e296a053e77b" name="Obtain and load coffee supplies">
+              id="bddee336-c469-4b05-b1df-e296a053e77b" name="Obtain and load coffee supplies"
+              appliedPropertyValueGroups="#6cb03566-918d-46ff-b061-29e31bb12556">
+            <ownedPropertyValueGroups xsi:type="org.polarsys.capella.core.data.capellacore:PropertyValueGroup"
+                id="6cb03566-918d-46ff-b061-29e31bb12556" name="QAS-4 Variety">
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="9521e8c1-7c3c-4db4-8ba3-60535b5c87e8" name="measure" value="Number of distinct coffee varieties supported, the caffeine content of the reduced-caffeine variety, and the effort to switch between varieties"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="7b3d7d91-f19a-49c5-92b6-8156482b62f3" name="refines" value="UR-B-01; UR-G-12"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="83688b8b-9f0c-4e3f-990c-ef0034bd4545" name="min_varieties" value="3"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="3343d7ce-bdb9-4664-b59d-77a415dd45c5" name="reduced_caffeine_max_pct_of_regular"
+                  value="50"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="9ad34428-f992-4203-86d5-fa95a765552a" name="switching_cleaning_steps"
+                  value="0"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="1d3acf22-7cef-4107-8d0d-4ddab0535fef" name="goal_varieties"
+                  value="10"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="af5867a4-27d2-444e-b7e4-9dfd90ee3f1c" name="Units" value="Varieties, percent of the regular variety's caffeine, and steps"/>
+            </ownedPropertyValueGroups>
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
                 id="91a20ceb-b1f3-40ba-94f3-1928a3849aea" involved="#83e1ad78-6a5c-4b37-b611-5e8956bad134"
                 source="#0b4c3737-93e1-44c3-9678-d48fb1fe0966" target="#b9e111a0-3ba7-4117-bdcb-1d87e4e3c51e"/>
