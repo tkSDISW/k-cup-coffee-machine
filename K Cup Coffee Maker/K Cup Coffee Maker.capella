@@ -605,6 +605,12 @@
         <ownedOperationalCapabilities xsi:type="org.polarsys.capella.core.data.oa:OperationalCapability"
             id="966c2c17-8f77-460c-b588-4954e59b6724" name="Contain and clear spills and drips"
             description="Need served: a clean counter, any vessel. Drivers: lack of mess. Draft: NOTE-0002 revision 2, capability 5.">
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="7baca6bd-ec4d-47c4-a116-7733d5311fa8" ReqIFLongName="Satisfy" source="#966c2c17-8f77-460c-b588-4954e59b6724"
+              target="#a6b27b20-ed5b-442c-9bbf-4e7b4053aeb1"/>
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="51ee28c8-15bd-40da-8422-3fcc386d72c8" ReqIFLongName="Satisfy" source="#966c2c17-8f77-460c-b588-4954e59b6724"
+              target="#0ae068bc-8780-4314-b200-46989e8c88ca"/>
           <ownedFunctionalChainAbstractCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.interaction:FunctionalChainAbstractCapabilityInvolvement"
               id="3edfd1fd-9ec3-4055-a3bc-478fe2b6c9e9" involved="#9090f476-841a-4cd4-b594-5dcd4b222a60"/>
           <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
@@ -669,6 +675,9 @@
         <ownedOperationalCapabilities xsi:type="org.polarsys.capella.core.data.oa:OperationalCapability"
             id="61cc6b71-b307-43f0-9b06-d58b33fbc086" name="Operate across a range of conditions"
             description="Need served: same simple routine at altitude and with different vessels. Drivers: convenience. May move to System Analysis when tuning. Draft: NOTE-0002 revision 2, capability 9.">
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="1876855e-05eb-4e8a-8dba-39a2e3e0c211" ReqIFLongName="Satisfy" source="#61cc6b71-b307-43f0-9b06-d58b33fbc086"
+              target="#51de8dc9-b1d8-42c9-acbb-d9600af0a3ea"/>
           <ownedFunctionalChainAbstractCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.interaction:FunctionalChainAbstractCapabilityInvolvement"
               id="4b142794-6375-4119-934f-e939e2467cb8" involved="#de06b2ea-91b3-4235-99ba-ae41900d2db5"/>
           <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
@@ -700,6 +709,9 @@
         <ownedOperationalCapabilities xsi:type="org.polarsys.capella.core.data.oa:OperationalCapability"
             id="cecc4011-9128-4234-a027-4c8e71121ec7" name="Operate safely around heat, electricity and sharp parts"
             description="Need served: safe everyday use. Drivers: none. May become a cross-cutting constraint when tuning. Draft: NOTE-0002 revision 2, capability 11.">
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="6c13d3d2-e93b-4bbb-99f0-a7040226ea32" ReqIFLongName="Satisfy" source="#cecc4011-9128-4234-a027-4c8e71121ec7"
+              target="#6df41463-15ae-48c0-890b-4f581d8f33af"/>
           <ownedFunctionalChainAbstractCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.interaction:FunctionalChainAbstractCapabilityInvolvement"
               id="3c884211-d8ce-4148-8bb7-351578298b83" involved="#669a4b93-b61a-4f28-8d63-6f53278a2c7c"/>
           <ownedEntityOperationalCapabilityInvolvements xsi:type="org.polarsys.capella.core.data.oa:EntityOperationalCapabilityInvolvement"
@@ -757,8 +769,7 @@
             id="d0140981-4849-4483-a061-3c494c2dcc59" name="Guidance and replacement parts"
             description="The support given in response to a support request. Draft: NOTE-0007."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
-            id="f3dbf739-ea5f-4c1a-88ed-c60bfb7a6197" description="The instruction that makes the water begin heating again after the equipment reduced its energy use while idle. Carried from Return to ready state to Condition the water."
-            name="Heat command"/>
+            id="f3dbf739-ea5f-4c1a-88ed-c60bfb7a6197" name="Heat command" description="The instruction that makes the water begin heating again after the equipment reduced its energy use while idle. Carried from Return to ready state to Condition the water."/>
       </ownedDataPkg>
       <ownedRolePkg xsi:type="org.polarsys.capella.core.data.oa:RolePkg" id="df33aede-3f05-436e-a177-ac315a1325cf"
           name="Roles"/>
