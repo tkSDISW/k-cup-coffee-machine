@@ -1020,6 +1020,38 @@
           <ownedRelations xsi:type="Requirements:InternalRelation" id="1684f464-5d9b-4d6a-beff-3e7a0a1483ee"
               source="#6fbd4a35-22fa-4219-9435-0cc31bedc908" target="#6df41463-15ae-48c0-890b-4f581d8f33af"/>
         </ownedRequirements>
+        <ownedRequirements xsi:type="Requirements:Requirement" id="b49add38-2ccb-4d8a-ac53-55a72e7abd43"
+            ReqIFDescription="Rationale: coffee should be hot enough to enjoy. Refines: UR-B-02. Scenario: QAS-2 Serving temperature, chain Prepare a Serving of Coffee. Property: min_temp_c (58 °C). Verification: Test (proposed category), under the measurement conditions of CR-02-C, for every serving size. Value basis: an optimum drinking temperature near 58 °C and a 58 to 66 °C range that maximized consumer acceptance (NOTE-0013, DEC-0025). Draft: NOTE-0016."
+            ReqIFLongName="Serving temperature, lower limit" ReqIFName="CR-02-A" ReqIFPrefix="CR-02-A"
+            ReqIFText="Upon delivery of a served coffee of any serving size the system offers, the system shall deliver it at no less than 58 °C at the point of delivery."/>
+        <ownedRequirements xsi:type="Requirements:Requirement" id="502c94e7-f775-41cf-9477-b22f5df2e2e1"
+            ReqIFDescription="Rationale: coffee should not be hotter than a stated cautious limit. Refines: UR-B-02. Scenario: QAS-2 Serving temperature, chain Prepare a Serving of Coffee. Property: max_temp_c (65 °C). Verification: Test (proposed category), under the measurement conditions of CR-02-C, for every serving size. Value basis: the more cautious upper limit chosen by the engineer, below the 71 °C top of a recommended service range (NOTE-0013, DEC-0025). Draft: NOTE-0016."
+            ReqIFLongName="Serving temperature, upper limit" ReqIFName="CR-02-B" ReqIFPrefix="CR-02-B"
+            ReqIFText="Upon delivery of a served coffee of any serving size the system offers, the system shall deliver it at no more than 65 °C at the point of delivery."/>
+        <ownedRequirements xsi:type="Requirements:Requirement" id="c66625a4-be49-4487-bf16-f6cbdad028be"
+            ReqIFDescription="Rationale: a temperature limit can be tested only when the vessel, the probe position and the time are defined (UR-B-02). Refines: UR-B-02. Scenario: QAS-2 Serving temperature, chain Prepare a Serving of Coffee. Properties: measurement_vessel, probe_position, measurement_time_s (10 s). Verification: Inspection (proposed category) of the test procedure. Value basis: an assumption; the sources distinguish the temperature at pouring from the temperature at tasting, and these conditions measure at the point of delivery (NOTE-0016). Proposed, to confirm. Draft: NOTE-0016."
+            ReqIFLongName="Serving temperature, measurement conditions" ReqIFName="CR-02-C"
+            ReqIFPrefix="CR-02-C" ReqIFText="The serving temperature shall be measured at the centre of the liquid in a ceramic mug at room temperature, within 10 seconds after delivery ends."/>
+        <ownedRequirements xsi:type="Requirements:Requirement" id="242594d8-66f2-4189-b89d-26e2a8028d07"
+            ReqIFDescription="Rationale: strength can be compared across varieties and designs only if it is measured the same way (UR-B-03). Refines: UR-B-03. Scenario: QAS-3 Strength, chain Prepare a Serving of Coffee. Property: measure_method. Verification: Inspection (proposed category) of the test procedure. Value basis: the coffee refractometer method cools a small sample to between 20 and 30 °C before reading (NOTE-0016). Draft: NOTE-0016."
+            ReqIFLongName="Strength, measure and method" ReqIFName="CR-03-A" ReqIFPrefix="CR-03-A"
+            ReqIFText="The strength of the served coffee shall be measured as total dissolved solids in percent, with a refractometer, on a sample cooled to between 20 and 30 °C."/>
+        <ownedRequirements xsi:type="Requirements:Requirement" id="01c1bc52-5e95-4fe0-a35d-b00105317ff5"
+            ReqIFDescription="Rationale: the regular setting should fall in the published reference range, the first baseline of UR-B-03. Refines: UR-B-03 (published reference). Scenario: QAS-3 Strength, chain Prepare a Serving of Coffee. Properties: published_reference_tds_min (1.15) and published_reference_tds_max (1.35). Verification: Test (proposed category), by the method of CR-03-A. Value basis: the brewing control chart range of 1.15 to 1.35 percent TDS (SCA, NOTE-0003). Draft: NOTE-0016."
+            ReqIFLongName="Strength, regular setting" ReqIFName="CR-03-B" ReqIFPrefix="CR-03-B"
+            ReqIFText="Upon a serving request at the regular strength setting, the system shall deliver coffee with a strength between 1.15 and 1.35 percent total dissolved solids."/>
+        <ownedRequirements xsi:type="Requirements:Requirement" id="9e07c17b-3518-49eb-9119-da10efbd01cf"
+            ReqIFDescription="Rationale: a strong setting should be measurably stronger than the project baseline (the second baseline of UR-B-03). Refines: UR-B-03 (project baseline). Scenario: QAS-3 Strength, chain Prepare a Serving of Coffee. Property: strong_setting_tds_min (1.50). Verification: Test (proposed category), by the method of CR-03-A. Value basis: an assumption of 20 percent above the project baseline of 1.25 percent; no published figure (NOTE-0016). Proposed, to confirm. Draft: NOTE-0016."
+            ReqIFLongName="Strength, strong setting" ReqIFName="CR-03-C" ReqIFPrefix="CR-03-C"
+            ReqIFText="Upon a serving request at the strong setting, the system shall deliver coffee with a strength of at least 1.50 percent total dissolved solids."/>
+        <ownedRequirements xsi:type="Requirements:Requirement" id="98aa4080-80e5-4e80-a27c-95bb73bf2d48"
+            ReqIFDescription="Rationale: the same cup should taste the same each time. Refines: UR-G-10. Scenario: QAS-3 Strength, chain Prepare a Serving of Coffee. Property: max_repeatability_pct_of_baseline (5, which is about 0.06 percent TDS at the baseline). Verification: Test (proposed category), repeated servings measured by the method of CR-03-A. Value basis: an assumption; no published figure (NOTE-0016). Proposed, to confirm. Draft: NOTE-0016."
+            ReqIFLongName="Strength, repeatability" ReqIFName="CR-03-D" ReqIFPrefix="CR-03-D"
+            ReqIFText="Upon repeated serving requests for the same variety and strength setting, the system shall deliver coffee whose strength varies by no more than 5 percent of the project baseline strength of 1.25 percent total dissolved solids."/>
+        <ownedRequirements xsi:type="Requirements:Requirement" id="9ba2419e-9910-4418-b727-eb275557ea3e"
+            ReqIFDescription="Rationale: UR-B-03 asks that every variety and strength setting be specified relative to both baselines. Refines: UR-B-03. Scenario: QAS-3 Strength, chain Prepare a Serving of Coffee. Properties: published_reference_tds_min, published_reference_tds_max, project_baseline_regular_tds (1.25). Verification: Inspection (proposed category) of the documentation. Value basis: the project baseline is proposed at the midpoint of the published reference range (NOTE-0016). Proposed, to confirm. Draft: NOTE-0016."
+            ReqIFLongName="Strength, documented against both baselines" ReqIFName="CR-03-E"
+            ReqIFPrefix="CR-03-E" ReqIFText="The system documentation shall state, for every variety and strength setting, the strength as percent total dissolved solids relative to the published reference range and to the project baseline."/>
       </ownedExtensions>
       <ownedFunctionPkg xsi:type="org.polarsys.capella.core.data.ctx:SystemFunctionPkg"
           id="5b14bee8-7cbe-4bef-9590-72cdf36ca901" name="System Functions">
