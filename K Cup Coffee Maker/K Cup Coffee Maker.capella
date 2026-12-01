@@ -1395,7 +1395,30 @@
                 sourceElement="#c2ed2cf3-cd7d-4234-ab9c-a119ffdbb860"/>
           </ownedFunctionalChains>
           <ownedFunctionalChains xsi:type="org.polarsys.capella.core.data.fa:FunctionalChain"
-              id="a47442ac-9da1-4d37-b213-e362ae9abafc" name="Operate Safely" description="The drinker uses the equipment safely: safety guidance from support and the equipment&amp;#x27;s status inform the decision to request a serving. Supports: Operate safely around heat, electricity and sharp parts. Draft: engineer&amp;#x27;s addition after NOTE-0007; description added in the DEC-0019 tidy-up.">
+              id="a47442ac-9da1-4d37-b213-e362ae9abafc" name="Operate Safely" description="The drinker uses the equipment safely: safety guidance from support and the equipment&amp;#x27;s status inform the decision to request a serving. Supports: Operate safely around heat, electricity and sharp parts. Draft: engineer&amp;#x27;s addition after NOTE-0007; description added in the DEC-0019 tidy-up."
+              appliedPropertyValueGroups="#f250befd-ce8a-47a1-b1a5-27baad581527">
+            <ownedPropertyValueGroups xsi:type="org.polarsys.capella.core.data.capellacore:PropertyValueGroup"
+                id="f250befd-ce8a-47a1-b1a5-27baad581527" name="QAS-7 Safe everyday use">
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="dfe17b96-1fc8-45d3-8b7c-0e16471020e7" name="measure" value="Harm to the drinker during or after a serving: temperature of touchable surfaces, exposure to hot liquid or steam, access to sharp or moving parts, and applicable standards met"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="39b07e80-bce1-490a-9f06-c6d8f2921652" name="refines" value="UR-B-06"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="bfaf3a34-b7fe-4d83-b735-84e8ef4a1218" name="max_touchable_surface_temp_c"
+                  value="55"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="e5dfb688-82eb-4095-9828-0e401f60771c" name="hot_liquid_or_steam_to_drinker"
+                  value="none"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="c22e1b44-e25e-4b78-8a64-6992e7c27ed6" name="reachable_sharp_or_moving_parts"
+                  value="none"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="e3e1d77d-6ecd-48db-87d1-b9364f2b4bdb" name="access_probe" value="standard test finger (probe B of IEC 61032), and the child test finger where IEC 60335-1 requires it"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="02b8a118-931a-4fa1-a5ce-c5b796d80667" name="standards" value="IEC 60335-1; IEC 60335-2-15 (to confirm for the market)"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="7473dc5f-27ea-4651-9a6d-ce3637a9e06d" name="Units" value="Degrees Celsius"/>
+            </ownedPropertyValueGroups>
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
                 id="e75a0663-fc6d-49de-abd3-844844e703a7" involved="#ffd9ad72-74c3-4fe8-8331-058343aee00e"
                 source="#a5d3cf92-3cb2-4452-8100-cb2dada1a690" target="#4e9a966c-58d7-451c-b49f-37e5cf774753"/>
