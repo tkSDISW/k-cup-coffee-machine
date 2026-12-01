@@ -918,7 +918,10 @@
         <ownedRequirements xsi:type="Requirements:Requirement" id="66eacbd5-3c09-40ad-ace4-8f2790ed6796"
             ReqIFDescription="Rationale: a serving should arrive quickly when the system is ready. Refines: UR-B-04 (case a, ready). Scenario: QAS-1 Cycle time, chain Prepare a Serving of Coffee. Property: threshold_ready_s. Verification: Test (proposed category), timed runs from the serving request to the served coffee at serving temperature. Evidence: U for the need; value TBD. Draft: NOTE-0011."
             ReqIFLongName="Cycle time, ready state" ReqIFName="CR-01-A" ReqIFPrefix="CR-01-A"
-            ReqIFText="Upon a serving request when the system is in the Ready state, the system shall deliver the served coffee at the serving temperature of UR-B-02 within TBD seconds."/>
+            ReqIFText="Upon a serving request when the system is in the Ready state, the system shall deliver the served coffee at the serving temperature of UR-B-02 within TBD seconds.">
+          <ownedRelations xsi:type="Requirements:InternalRelation" id="c93a9859-1438-4acc-8f97-e8c38abcf325"
+              target="#d3a7b156-986c-43e0-b9df-019d4ba8a963" source="#66eacbd5-3c09-40ad-ace4-8f2790ed6796"/>
+        </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="02bdf038-f482-45a1-860e-6f9aea3492b6"
             ReqIFDescription="Rationale: a serving should still arrive in a stated time after the system has been idle or is cold. Refines: UR-B-04 (case b, idle or cold). Scenario: QAS-1 Cycle time, chains Prepare a Serving of Coffee and Return to Readiness After Idle. Property: threshold_idle_or_cold_s. Verification: Test (proposed category). Evidence: U for the need; value TBD. Draft: NOTE-0011."
             ReqIFLongName="Cycle time, idle or cold start" ReqIFName="CR-01-B" ReqIFPrefix="CR-01-B"
