@@ -1648,20 +1648,26 @@
             <ownedPropertyValueGroups xsi:type="org.polarsys.capella.core.data.capellacore:PropertyValueGroup"
                 id="a828b88b-fa12-48d1-b6af-f6a5ad100c99" name="QAS-9 Waste">
               <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
-                  id="586f2966-fcba-416a-b966-c406949d2004" name="Max waste beyond used coffee remains (g per serving)"
+                  id="586f2966-fcba-416a-b966-c406949d2004" name="threshold_waste_beyond_coffee_g"
                   value="4"/>
               <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
-                  id="bd43276d-0f0b-4f5f-8d77-176e898dbc52" name="Max packaging mass (g per serving)"
+                  id="bd43276d-0f0b-4f5f-8d77-176e898dbc52" name="threshold_packaging_mass_g"
                   value="4"/>
               <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
-                  id="52bc1731-7bba-46ac-8239-47c5ecb307f1" name="Max packaging-to-coffee mass ratio (g per g)"
+                  id="52bc1731-7bba-46ac-8239-47c5ecb307f1" name="threshold_packaging_to_coffee_ratio"
                   value="0.4"/>
               <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
-                  id="8996dcb3-b511-4c32-aca4-a31c8d4f0193" name="Min recyclable or compostable share of packaging mass (%)"
+                  id="8996dcb3-b511-4c32-aca4-a31c8d4f0193" name="threshold_recyclable_compostable_share_pct"
                   value="90"/>
               <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
-                  id="d369b790-84b4-44fe-b627-f88ad8122f15" name="Max additional drinker steps to divert used coffee remains"
+                  id="d369b790-84b4-44fe-b627-f88ad8122f15" name="threshold_diversion_steps"
                   value="2"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="74e3141d-54da-40b5-abce-f75265f6e12a" name="measure" value="Mass of waste beyond the used coffee remains, packaging mass and its ratio to the coffee, recyclable or compostable share of the packaging, and drinker steps to divert the used coffee remains"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="d0f3e5c7-37a2-4f4e-b80b-f6395e5dbbb1" name="refines" value="UR-G-01; UR-G-02; UR-G-03; UR-G-04"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="beb43bad-2a66-498f-8334-be8f5e5bcd37" name="Units" value="Grams, grams per gram, percent of packaging mass and drinker steps"/>
             </ownedPropertyValueGroups>
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
                 id="afcbe82b-1d27-40f4-9b72-80f98dd042f4" involved="#bca711ba-489c-4aa6-884b-51394a77ab4c"
