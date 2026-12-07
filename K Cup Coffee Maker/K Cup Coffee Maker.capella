@@ -1132,6 +1132,26 @@
           <ownedRelations xsi:type="Requirements:InternalRelation" id="d0199cf1-ba2d-479c-912b-ff0cd23bac32"
               target="#51de8dc9-b1d8-42c9-acbb-d9600af0a3ea" source="#aedfb5cd-ea63-4936-b601-096fea6e66c4"/>
         </ownedRequirements>
+        <ownedRequirements xsi:type="Requirements:Requirement" id="3ebb1943-0f7a-4b11-a36c-cfda2c88bbc1"
+            ReqIFDescription="Refines: UR-G-01. Scenario QAS-9 Waste, chain Dispose of used coffee supplies. Property: Max waste beyond used coffee remains (g per serving) = 4. Verification (proposed): weigh all non-coffee discards from a serving. Value basis: published pod teardowns show about 3 to 4 g of packaging beside 9 to 12 g of coffee. Draft."
+            ReqIFLongName="Waste beyond used coffee remains per serving" ReqIFName="CR-09-A"
+            ReqIFPrefix="CR-09-A" ReqIFText="After each serving, the system shall limit all discards other than the used coffee remains (packaging and any other non-coffee discards) to no more than 4 g per serving."/>
+        <ownedRequirements xsi:type="Requirements:Requirement" id="1404d730-0779-42a5-9a37-d268330cfb34"
+            ReqIFDescription="Refines: UR-G-04. Scenario QAS-9 Waste, chain Dispose of used coffee supplies. Property: Max packaging mass (g per serving) = 4. Verification (proposed): weigh the empty packaging of a sample of servings. Value basis: published pod teardowns, about 3 to 4 g per pod. Draft."
+            ReqIFLongName="Packaging mass per serving" ReqIFName="CR-09-B" ReqIFPrefix="CR-09-B"
+            ReqIFText="The packaging supplied with each serving of coffee shall have a mass of no more than 4 g."/>
+        <ownedRequirements xsi:type="Requirements:Requirement" id="53194aa8-12af-4e75-9aea-f2d763ff6e8b"
+            ReqIFDescription="Refines: UR-G-04. Scenario QAS-9 Waste, chain Dispose of used coffee supplies. Property: Max packaging-to-coffee mass ratio (g per g) = 0.4. Verification (proposed): weigh packaging and coffee for a sample of servings and divide. Value basis: about 4 g of packaging for 10 g of coffee in published pod teardowns. Draft."
+            ReqIFLongName="Packaging-to-coffee mass ratio" ReqIFName="CR-09-C" ReqIFPrefix="CR-09-C"
+            ReqIFText="The packaging supplied with each serving of coffee shall have a mass of no more than 0.4 g per gram of coffee supplied."/>
+        <ownedRequirements xsi:type="Requirements:Requirement" id="5a6020a6-fce0-468f-aee9-ea6fad8ef8c6"
+            ReqIFDescription="Refines: UR-G-02. Scenario QAS-9 Waste, chain Dispose of used coffee supplies. Property: Min recyclable or compostable share of packaging mass (%) = 90. Verification (proposed): material inspection of the packaging against the recovery routes named in the disposal guidance. Value basis: proposed, no direct source; current packs rely on the drinker separating parts before recycling. Draft."
+            ReqIFLongName="Recyclable or compostable share of packaging" ReqIFName="CR-09-D"
+            ReqIFPrefix="CR-09-D" ReqIFText="At least 90 percent of the packaging mass supplied with each serving of coffee shall be recyclable or compostable through widely available routes, with disposal guidance marked for the drinker."/>
+        <ownedRequirements xsi:type="Requirements:Requirement" id="0c5a25b8-1b77-4ad4-a870-be63c7f67781"
+            ReqIFDescription="Refines: UR-G-03. Scenario QAS-9 Waste, chain Dispose of used coffee supplies. Property: Max additional drinker steps to divert used coffee remains = 2. Verification (proposed): count the steps in a timed trial from used pod to separated coffee remains. Value basis: published pack instructions describe two steps (peel the lid, empty the grounds). Draft."
+            ReqIFLongName="Diversion of used coffee remains" ReqIFName="CR-09-E" ReqIFPrefix="CR-09-E"
+            ReqIFText="The system shall allow the used coffee remains to be diverted to a beneficial use with no more than 2 additional drinker steps and no loose mess."/>
       </ownedExtensions>
       <ownedFunctionPkg xsi:type="org.polarsys.capella.core.data.ctx:SystemFunctionPkg"
           id="5b14bee8-7cbe-4bef-9590-72cdf36ca901" name="System Functions">
@@ -1557,7 +1577,26 @@
                 sourceElement="#46790a86-85c8-4f79-a86d-5c2cece3793a"/>
           </ownedFunctionalChains>
           <ownedFunctionalChains xsi:type="org.polarsys.capella.core.data.fa:FunctionalChain"
-              id="34ca503d-fea4-4a5e-81da-1a4305bc3890" name="Dispose of used coffee supplies">
+              id="34ca503d-fea4-4a5e-81da-1a4305bc3890" name="Dispose of used coffee supplies"
+              appliedPropertyValueGroups="#a828b88b-fa12-48d1-b6af-f6a5ad100c99">
+            <ownedPropertyValueGroups xsi:type="org.polarsys.capella.core.data.capellacore:PropertyValueGroup"
+                id="a828b88b-fa12-48d1-b6af-f6a5ad100c99" name="QAS-9 Waste">
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="586f2966-fcba-416a-b966-c406949d2004" name="Max waste beyond used coffee remains (g per serving)"
+                  value="4"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="bd43276d-0f0b-4f5f-8d77-176e898dbc52" name="Max packaging mass (g per serving)"
+                  value="4"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="52bc1731-7bba-46ac-8239-47c5ecb307f1" name="Max packaging-to-coffee mass ratio (g per g)"
+                  value="0.4"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="8996dcb3-b511-4c32-aca4-a31c8d4f0193" name="Min recyclable or compostable share of packaging mass (%)"
+                  value="90"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="d369b790-84b4-44fe-b627-f88ad8122f15" name="Max additional drinker steps to divert used coffee remains"
+                  value="2"/>
+            </ownedPropertyValueGroups>
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
                 id="afcbe82b-1d27-40f4-9b72-80f98dd042f4" involved="#bca711ba-489c-4aa6-884b-51394a77ab4c"
                 source="#82d43eee-194a-4f64-b36e-d0f7a773a556" target="#2fc6fbe1-fc55-4b60-a5e1-b60baf6cc4c6"/>
