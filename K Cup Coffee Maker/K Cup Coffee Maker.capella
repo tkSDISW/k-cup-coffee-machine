@@ -102,7 +102,7 @@
         <ownedRequirements xsi:type="Requirements:Requirement" id="f048070e-743f-4b1b-b983-045c48403679"
             ReqIFDescription="Rationale: descaling agents and similar items add to by-products and drinker effort. Capabilities (NOTE-0002): 10. Verification: Analysis (proposed category). Evidence: I. Draft: NOTE-0004 revision 2."
             ReqIFLongName="Cleaning and maintenance consumables" ReqIFName="UR-G-07"
-            ReqIFPrefix="UR-G-07" ReqIFText="Cleaning and maintenance consumables over a year of typical use shall not exceed TBD items or TBD grams."/>
+            ReqIFPrefix="UR-G-07" ReqIFText="Cleaning and maintenance consumables over a year of typical use shall not exceed 28 items. A limit in grams is to be added once the mass of the consumables is measured."/>
         <ownedRequirements xsi:type="Requirements:Requirement" id="3db696ec-8102-463c-a714-5fdfcace19b2"
             ReqIFDescription="Rationale: one serving is a fair functional unit for comparing formats; the boundary matches DEC-0009. Capabilities (NOTE-0002): all. Verification: Analysis (proposed category); method to select. Evidence: A. Draft: NOTE-0004 revision 2, DEC-0009."
             ReqIFLongName="Use-phase and packaging impact per serving" ReqIFName="UR-G-08"
@@ -1205,7 +1205,10 @@
         <ownedRequirements xsi:type="Requirements:Requirement" id="35aff5c8-2a74-49de-b88d-925707eba10d"
             ReqIFDescription="Refines: UR-G-07. Scenario QAS-12 Consumables, chain Keep the Equipment Clean and performing. Property: threshold_items_per_year = 28, goal_items_per_year = 4. Verification (proposed): count the consumables called for by the published maintenance schedule over 365 days. Value basis: the published maintenance kit for 3 months holds 7 items (1 descaling solution, 2 water filter cartridges, 4 rinse pods), which is 28 items per year; the goal of 4 is one item per 3 months. A mass limit in grams is left to add once the consumables are weighed. Draft."
             ReqIFLongName="Cleaning and maintenance consumables per year" ReqIFName="CR-12-A"
-            ReqIFPrefix="CR-12-A" ReqIFText="Over a year of typical use, the cleaning and maintenance consumables the system needs shall not exceed 28 items."/>
+            ReqIFPrefix="CR-12-A" ReqIFText="Over a year of typical use, the cleaning and maintenance consumables the system needs shall not exceed 28 items.">
+          <ownedRelations xsi:type="Requirements:InternalRelation" id="51e206a1-1f6e-4f4f-9e10-931493d3f7ec"
+              target="#f048070e-743f-4b1b-b983-045c48403679" source="#35aff5c8-2a74-49de-b88d-925707eba10d"/>
+        </ownedRequirements>
       </ownedExtensions>
       <ownedFunctionPkg xsi:type="org.polarsys.capella.core.data.ctx:SystemFunctionPkg"
           id="5b14bee8-7cbe-4bef-9590-72cdf36ca901" name="System Functions">
