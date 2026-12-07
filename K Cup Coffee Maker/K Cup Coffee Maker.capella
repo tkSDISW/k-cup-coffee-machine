@@ -1167,6 +1167,14 @@
           <ownedRelations xsi:type="Requirements:InternalRelation" id="4161dc87-7785-4ac8-9368-133694b06d17"
               source="#0c5a25b8-1b77-4ad4-a870-be63c7f67781" target="#365add41-25bc-470f-89fd-961eb59278f5"/>
         </ownedRequirements>
+        <ownedRequirements xsi:type="Requirements:Requirement" id="0dc9a720-424a-4582-8480-923692f1faf3"
+            ReqIFDescription="Refines: UR-G-05. Scenario QAS-10 Energy, chain Prepare a Serving of Coffee. Property: threshold_wh_per_serving = 30, goal_wh_per_serving = 22. Verification (proposed): metered energy over a series of servings from ready, divided by the number of servings. Value basis: heating 237 mL by 70 K needs about 19 Wh in theory, so 30 Wh allows for about 65 percent overall efficiency. Calculated, not taken from a published figure. Draft."
+            ReqIFLongName="Energy per serving from a ready state" ReqIFName="CR-10-A"
+            ReqIFPrefix="CR-10-A" ReqIFText="Upon a serving request when the system is ready, the system shall use no more than 30 Wh of electrical energy for a serving of 237 mL, measured with inlet water at 20 °C and averaged over consecutive servings."/>
+        <ownedRequirements xsi:type="Requirements:Requirement" id="f9bde475-80d5-4d38-8a36-d758b0ff9ceb"
+            ReqIFDescription="Refines: UR-G-05. Scenario QAS-10 Energy, chain Prepare a Serving of Coffee (with Return to Readiness After Idle for the wake-up). Property: threshold_idle_wh_per_day = 30, goal_idle_wh_per_day = 10. Verification (proposed): metered energy over 24 hours with no servings, after any energy-saving mode has engaged. Value basis: about 1.25 W average; published household figures for idle and standby power vary widely (about 1 to 10 W) and come from non-authoritative sources, so this value is a proposal. Draft."
+            ReqIFLongName="Idle energy per day" ReqIFName="CR-10-B" ReqIFPrefix="CR-10-B"
+            ReqIFText="While idle with no servings requested, the system shall use no more than 30 Wh of electrical energy per day."/>
       </ownedExtensions>
       <ownedFunctionPkg xsi:type="org.polarsys.capella.core.data.ctx:SystemFunctionPkg"
           id="5b14bee8-7cbe-4bef-9590-72cdf36ca901" name="System Functions">
@@ -1346,7 +1354,7 @@
           <ownedFunctionalChains xsi:type="org.polarsys.capella.core.data.fa:FunctionalChain"
               id="f1eba548-68aa-40c1-a2b5-e0d454bdb04c" name="Prepare a Serving of Coffee"
               description="&lt;ul style=&quot;color: rgb(30, 41, 59); text-transform: none; text-indent: 0px; letter-spacing: normal; font-family: system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14.4px; font-style: normal; font-weight: 400; word-spacing: 0px; white-space: normal; box-sizing: border-box; orphans: 2; widows: 2; font-variant-ligatures: normal; font-variant-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;>&#xA;&#x9;&lt;li style=&quot;box-sizing: border-box;&quot;>&lt;strong style=&quot;box-sizing: border-box;&quot;>Source:&lt;/strong> the Coffee Drinker. &lt;strong style=&quot;box-sizing: border-box;&quot;>Stimulus:&lt;/strong> a request for a serving. &lt;strong style=&quot;box-sizing: border-box;&quot;>Artifact:&lt;/strong> the System.&lt;/li>&#xA;&#x9;&lt;li style=&quot;box-sizing: border-box;&quot;>&lt;strong style=&quot;box-sizing: border-box;&quot;>Environment:&lt;/strong> the system&amp;#39;s state: &lt;strong style=&quot;box-sizing: border-box;&quot;>Ready&lt;/strong>; &lt;strong style=&quot;box-sizing: border-box;&quot;>Idle or cold&lt;/strong>; or a &lt;strong style=&quot;box-sizing: border-box;&quot;>consecutive&lt;/strong> serving, right after a previous one.&lt;/li>&#xA;&#x9;&lt;li style=&quot;box-sizing: border-box;&quot;>&lt;strong style=&quot;box-sizing: border-box;&quot;>Response:&lt;/strong> the served coffee is delivered at the serving temperature (UR-B-02).&lt;/li>&#xA;&#x9;&lt;li style=&quot;box-sizing: border-box;&quot;>&lt;strong style=&quot;box-sizing: border-box;&quot;>Response measure:&lt;/strong> the time from the serving request to the served coffee, with a threshold per state and a goal for the ready state.&lt;/li>&#xA;&#x9;&lt;li style=&quot;box-sizing: border-box;&quot;>&lt;strong style=&quot;box-sizing: border-box;&quot;>Chain and diagram:&lt;/strong> &lt;em style=&quot;box-sizing: border-box;&quot;>Prepare a Serving of Coffee&lt;/em> (with &lt;em style=&quot;box-sizing: border-box;&quot;>Return to Readiness After Idle&lt;/em> for the idle or cold start); the engineer creates the dedicated sequence diagram.&lt;/li>&#xA;&lt;/ul>&#xA;"
-              appliedPropertyValueGroups="#7a2b170c-07a7-4a16-914d-002856410dec #3c5f0e4f-b2ec-4d22-81c6-90fab8580d17 #9c4d06cb-5737-450b-9644-fc9edd1484f5 #0bfa50a3-5801-41fe-ab1a-17bc5c20e6db">
+              appliedPropertyValueGroups="#7a2b170c-07a7-4a16-914d-002856410dec #3c5f0e4f-b2ec-4d22-81c6-90fab8580d17 #9c4d06cb-5737-450b-9644-fc9edd1484f5 #0bfa50a3-5801-41fe-ab1a-17bc5c20e6db #2b962624-825e-4238-a74f-8c8e8d592004">
             <ownedPropertyValueGroups xsi:type="org.polarsys.capella.core.data.capellacore:PropertyValueGroup"
                 id="7a2b170c-07a7-4a16-914d-002856410dec" name="QAS-1 Cycle time">
               <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
@@ -1454,6 +1462,39 @@
                   value="475"/>
               <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
                   id="32a61830-f660-4398-920a-a60b07a5b810" name="Units" value="Degrees Celsius, metres, mg/L, millimetres and millilitres"/>
+            </ownedPropertyValueGroups>
+            <ownedPropertyValueGroups xsi:type="org.polarsys.capella.core.data.capellacore:PropertyValueGroup"
+                id="2b962624-825e-4238-a74f-8c8e8d592004" name="QAS-10 Energy">
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="e241ceff-2711-4362-b1aa-5fbac2063fd4" name="measure" value="Electrical energy used per serving from a ready state, and electrical energy used per day while idle with no servings"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="1e6683aa-03fe-4b5d-b83d-754fd9b74dd1" name="refines" value="UR-G-05"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="fd7f58e7-f1e5-4d4c-9d7b-92af6a20b114" name="serving_volume_ml"
+                  value="237"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="1c8a7ae4-8cfe-4da4-921f-e39bb0c9c488" name="inlet_water_temp_c"
+                  value="20"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="219492ac-1c8d-4c58-b3ca-93f896cfc7e6" name="brew_water_temp_c"
+                  value="90"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="01a1e411-65cc-44eb-922b-bd7bbb12f283" name="theoretical_minimum_wh_per_serving"
+                  value="19"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="43fdc596-505a-41c5-8b1c-3a963685b957" name="threshold_wh_per_serving"
+                  value="30"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="0df3d6ac-7f06-4969-b2c3-c2854dc6a406" name="goal_wh_per_serving"
+                  value="22"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="cac7b064-a867-4bb6-8b18-fcefab9a4233" name="threshold_idle_wh_per_day"
+                  value="30"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="67d6a764-59d1-43da-816b-ae686b338ca3" name="goal_idle_wh_per_day"
+                  value="10"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="19708771-bbdc-4ed7-9db5-5300c0a48ca1" name="Units" value="Watt-hours, millilitres and degrees Celsius"/>
             </ownedPropertyValueGroups>
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
                 id="f4d43f4c-dedd-4c60-882b-146e2fec32ff" involved="#87a9091e-e760-4b6f-a816-f357a6dfbc81"
