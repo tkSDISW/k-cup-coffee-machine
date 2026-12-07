@@ -1188,6 +1188,14 @@
               ReqIFLongName="Satisfy" source="#f9bde475-80d5-4d38-8a36-d758b0ff9ceb"
               target="#728ed50f-4b50-4430-8c17-7351c43d74c8"/>
         </ownedRequirements>
+        <ownedRequirements xsi:type="Requirements:Requirement" id="3e52b339-337c-4dd6-af79-a37cd8331342"
+            ReqIFDescription="Refines: UR-G-06. Scenario QAS-11 Water, chain Keep the Equipment Clean and performing. Property: threshold_ml_per_serving = 30, goal_ml_per_serving = 10. Verification (proposed): measure all water used for rinse, priming, cleaning and descaling over a 90-day schedule and divide by the servings made. Value basis: calculated from a published descaling procedure repeated every 3 months, with a stated use rate. Proposed, no published figure. Draft."
+            ReqIFLongName="Water beyond the beverage per serving" ReqIFName="CR-11-A"
+            ReqIFPrefix="CR-11-A" ReqIFText="Averaged over 90 days of use at 2 servings per day, the water the system uses beyond the beverage itself (rinse, priming, cleaning and descaling) shall not exceed 30 mL per serving."/>
+        <ownedRequirements xsi:type="Requirements:Requirement" id="948c4cb6-8ba6-4301-9a5b-0ee97370a05c"
+            ReqIFDescription="Refines: UR-G-06. Scenario QAS-11 Water, chain Keep the Equipment Clean and performing. Property: threshold_ml_per_descaling = 4000, descaling_interval_days = 90. Verification (proposed): meter the water used in one descaling procedure following the published instructions. Value basis: published instructions call for a solution rinse followed by several fresh water rinses of about 0.3 to 0.35 L each, repeated up to 12 times for a heavily scaled brewer, and recommend descaling about every 3 months. 4 L is about 22 mL per serving at 2 servings per day over 90 days, leaving room for rinse and priming within the 30 mL of CR-11-A. Proposed. Draft."
+            ReqIFLongName="Water per descaling procedure" ReqIFName="CR-11-B" ReqIFPrefix="CR-11-B"
+            ReqIFText="A complete descaling procedure, including its rinses, shall use no more than 4 L of water."/>
       </ownedExtensions>
       <ownedFunctionPkg xsi:type="org.polarsys.capella.core.data.ctx:SystemFunctionPkg"
           id="5b14bee8-7cbe-4bef-9590-72cdf36ca901" name="System Functions">
@@ -1719,7 +1727,35 @@
                 sourceElement="#8ca7eeea-76eb-4fb9-b027-625257888b05"/>
           </ownedFunctionalChains>
           <ownedFunctionalChains xsi:type="org.polarsys.capella.core.data.fa:FunctionalChain"
-              id="f7a1b358-63c3-4958-bba8-dda5a272be39" name="Keep the Equipment Clean and performing">
+              id="f7a1b358-63c3-4958-bba8-dda5a272be39" name="Keep the Equipment Clean and performing"
+              appliedPropertyValueGroups="#69c758c3-3357-4b66-a2a0-b2defee56422">
+            <ownedPropertyValueGroups xsi:type="org.polarsys.capella.core.data.capellacore:PropertyValueGroup"
+                id="69c758c3-3357-4b66-a2a0-b2defee56422" name="QAS-11 Water">
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="398aca81-8b74-48bf-96f4-6e9320dcfc9a" name="measure" value="Water used beyond the beverage itself (rinse, priming, cleaning and descaling), per serving averaged over a defined period, and per descaling procedure"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="2ff7f819-b417-4fb0-b76e-0b41a16f55ee" name="refines" value="UR-G-06"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="04d1ec93-cceb-4b15-a828-e3181c0cff95" name="averaging_period_days"
+                  value="90"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="59a8b355-d5c7-41a9-9cc7-ef350c3699af" name="servings_per_day_basis"
+                  value="2"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="07a07561-2814-4f99-9b52-a7431271a948" name="threshold_ml_per_serving"
+                  value="30"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="6fefce04-3f5e-4fb6-aee2-0e39a7ed0213" name="goal_ml_per_serving"
+                  value="10"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="13b4e8e1-412b-4ef1-a962-c2f1e2bd25c9" name="threshold_ml_per_descaling"
+                  value="4000"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="e1ddaaee-2967-4bc8-a7fe-92e9cdd3185c" name="descaling_interval_days"
+                  value="90"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="f6c06fe4-ad81-4cac-806c-1e81a61bffad" name="Units" value="Millilitres, days and servings per day"/>
+            </ownedPropertyValueGroups>
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
                 id="73bc5283-ccb8-4066-a9ea-0ff748564b23" involved="#7abedb5e-8904-4241-8a3e-d345ca132de4"
                 source="#67b05ca2-8114-4256-9dd6-cb61b6aad8a9" target="#e43ff499-31f0-4553-917f-67febb948fd4"/>
