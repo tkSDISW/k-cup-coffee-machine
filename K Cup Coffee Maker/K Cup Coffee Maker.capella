@@ -1202,6 +1202,10 @@
           <ownedRelations xsi:type="Requirements:InternalRelation" id="dea2abdb-84dd-47a9-bbf5-8af84754a3a2"
               target="#88b90f2f-0f33-4841-beae-3f839583471a" source="#948c4cb6-8ba6-4301-9a5b-0ee97370a05c"/>
         </ownedRequirements>
+        <ownedRequirements xsi:type="Requirements:Requirement" id="35aff5c8-2a74-49de-b88d-925707eba10d"
+            ReqIFDescription="Refines: UR-G-07. Scenario QAS-12 Consumables, chain Keep the Equipment Clean and performing. Property: threshold_items_per_year = 28, goal_items_per_year = 4. Verification (proposed): count the consumables called for by the published maintenance schedule over 365 days. Value basis: the published maintenance kit for 3 months holds 7 items (1 descaling solution, 2 water filter cartridges, 4 rinse pods), which is 28 items per year; the goal of 4 is one item per 3 months. A mass limit in grams is left to add once the consumables are weighed. Draft."
+            ReqIFLongName="Cleaning and maintenance consumables per year" ReqIFName="CR-12-A"
+            ReqIFPrefix="CR-12-A" ReqIFText="Over a year of typical use, the cleaning and maintenance consumables the system needs shall not exceed 28 items."/>
       </ownedExtensions>
       <ownedFunctionPkg xsi:type="org.polarsys.capella.core.data.ctx:SystemFunctionPkg"
           id="5b14bee8-7cbe-4bef-9590-72cdf36ca901" name="System Functions">
@@ -1734,7 +1738,7 @@
           </ownedFunctionalChains>
           <ownedFunctionalChains xsi:type="org.polarsys.capella.core.data.fa:FunctionalChain"
               id="f7a1b358-63c3-4958-bba8-dda5a272be39" name="Keep the Equipment Clean and performing"
-              appliedPropertyValueGroups="#69c758c3-3357-4b66-a2a0-b2defee56422">
+              appliedPropertyValueGroups="#69c758c3-3357-4b66-a2a0-b2defee56422 #a07c41ae-2538-4119-be16-e576077f9f29">
             <ownedPropertyValueGroups xsi:type="org.polarsys.capella.core.data.capellacore:PropertyValueGroup"
                 id="69c758c3-3357-4b66-a2a0-b2defee56422" name="QAS-11 Water">
               <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
@@ -1761,6 +1765,26 @@
                   value="90"/>
               <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
                   id="f6c06fe4-ad81-4cac-806c-1e81a61bffad" name="Units" value="Millilitres, days and servings per day"/>
+            </ownedPropertyValueGroups>
+            <ownedPropertyValueGroups xsi:type="org.polarsys.capella.core.data.capellacore:PropertyValueGroup"
+                id="a07c41ae-2538-4119-be16-e576077f9f29" name="QAS-12 Consumables">
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="323b5345-914e-4b7d-bfb2-931b43c97c5f" name="measure" value="Cleaning and maintenance consumables used over a year of typical use, counted in items"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="bf9e8932-3031-4797-96ea-47afcb4eeb72" name="refines" value="UR-G-07"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="636ff3c6-e2a9-452c-9c6e-c2ce4d690921" name="period_days" value="365"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="90ae301e-bd49-470a-bb58-41192453b8ab" name="published_reference_items_per_year"
+                  value="28"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="b2348f01-c0f3-45da-a45d-e82b2c0a3195" name="threshold_items_per_year"
+                  value="28"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="033b08e1-641d-4da8-b476-36de992c1c1a" name="goal_items_per_year"
+                  value="4"/>
+              <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:StringPropertyValue"
+                  id="88e8a33d-259b-4110-9a93-cf62dac4c5f5" name="Units" value="Items per year and days"/>
             </ownedPropertyValueGroups>
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
                 id="73bc5283-ccb8-4066-a9ea-0ff748564b23" involved="#7abedb5e-8904-4241-8a3e-d345ca132de4"
