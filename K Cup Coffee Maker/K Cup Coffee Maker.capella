@@ -1193,21 +1193,24 @@
             ReqIFLongName="Water beyond the beverage per serving" ReqIFName="CR-11-A"
             ReqIFPrefix="CR-11-A" ReqIFText="Averaged over 90 days of use at 2 servings per day, the water the system uses beyond the beverage itself (rinse, priming, cleaning and descaling) shall not exceed 30 mL per serving.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="52b3740a-7cab-4875-bfb0-513621dfcb0c"
-              target="#88b90f2f-0f33-4841-beae-3f839583471a" source="#3e52b339-337c-4dd6-af79-a37cd8331342"/>
+              ReqIFLongName="Satisfy" source="#3e52b339-337c-4dd6-af79-a37cd8331342"
+              target="#88b90f2f-0f33-4841-beae-3f839583471a"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="948c4cb6-8ba6-4301-9a5b-0ee97370a05c"
             ReqIFDescription="Refines: UR-G-06. Scenario QAS-11 Water, chain Keep the Equipment Clean and performing. Property: threshold_ml_per_descaling = 4000, descaling_interval_days = 90. Verification (proposed): meter the water used in one descaling procedure following the published instructions. Value basis: published instructions call for a solution rinse followed by several fresh water rinses of about 0.3 to 0.35 L each, repeated up to 12 times for a heavily scaled brewer, and recommend descaling about every 3 months. 4 L is about 22 mL per serving at 2 servings per day over 90 days, leaving room for rinse and priming within the 30 mL of CR-11-A. Proposed. Draft."
             ReqIFLongName="Water per descaling procedure" ReqIFName="CR-11-B" ReqIFPrefix="CR-11-B"
             ReqIFText="A complete descaling procedure, including its rinses, shall use no more than 4 L of water.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="dea2abdb-84dd-47a9-bbf5-8af84754a3a2"
-              target="#88b90f2f-0f33-4841-beae-3f839583471a" source="#948c4cb6-8ba6-4301-9a5b-0ee97370a05c"/>
+              ReqIFLongName="Satisfy" source="#948c4cb6-8ba6-4301-9a5b-0ee97370a05c"
+              target="#88b90f2f-0f33-4841-beae-3f839583471a"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="35aff5c8-2a74-49de-b88d-925707eba10d"
             ReqIFDescription="Refines: UR-G-07. Scenario QAS-12 Consumables, chain Keep the Equipment Clean and performing. Property: threshold_items_per_year = 28, goal_items_per_year = 4. Verification (proposed): count the consumables called for by the published maintenance schedule over 365 days. Value basis: the published maintenance kit for 3 months holds 7 items (1 descaling solution, 2 water filter cartridges, 4 rinse pods), which is 28 items per year; the goal of 4 is one item per 3 months. A mass limit in grams is left to add once the consumables are weighed. Draft."
             ReqIFLongName="Cleaning and maintenance consumables per year" ReqIFName="CR-12-A"
             ReqIFPrefix="CR-12-A" ReqIFText="Over a year of typical use, the cleaning and maintenance consumables the system needs shall not exceed 28 items.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="51e206a1-1f6e-4f4f-9e10-931493d3f7ec"
-              target="#f048070e-743f-4b1b-b983-045c48403679" source="#35aff5c8-2a74-49de-b88d-925707eba10d"/>
+              ReqIFLongName="Satisfy" source="#35aff5c8-2a74-49de-b88d-925707eba10d"
+              target="#f048070e-743f-4b1b-b983-045c48403679"/>
         </ownedRequirements>
       </ownedExtensions>
       <ownedFunctionPkg xsi:type="org.polarsys.capella.core.data.ctx:SystemFunctionPkg"
