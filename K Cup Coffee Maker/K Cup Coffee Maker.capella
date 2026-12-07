@@ -1137,49 +1137,56 @@
             ReqIFLongName="Waste beyond used coffee remains per serving" ReqIFName="CR-09-A"
             ReqIFPrefix="CR-09-A" ReqIFText="After each serving, the system shall limit all discards other than the used coffee remains (packaging and any other non-coffee discards) to no more than 4 g per serving.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="8a2ff357-68ab-470c-920c-9b0e685012c5"
-              source="#3ebb1943-0f7a-4b11-a36c-cfda2c88bbc1" target="#6a5c7cea-45b7-47f5-bcca-d522da78000d"/>
+              ReqIFLongName="Satisfy" source="#3ebb1943-0f7a-4b11-a36c-cfda2c88bbc1"
+              target="#6a5c7cea-45b7-47f5-bcca-d522da78000d"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="1404d730-0779-42a5-9a37-d268330cfb34"
             ReqIFDescription="Refines: UR-G-04. Scenario QAS-9 Waste, chain Dispose of used coffee supplies. Property: Max packaging mass (g per serving) = 4. Verification (proposed): weigh the empty packaging of a sample of servings. Value basis: published pod teardowns, about 3 to 4 g per pod. Draft."
             ReqIFLongName="Packaging mass per serving" ReqIFName="CR-09-B" ReqIFPrefix="CR-09-B"
             ReqIFText="The packaging supplied with each serving of coffee shall have a mass of no more than 4 g.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="a1710139-0b15-430d-acd6-6da719ac419e"
-              source="#1404d730-0779-42a5-9a37-d268330cfb34" target="#f34532ba-3bb1-42ce-8e8d-f972852a1f66"/>
+              ReqIFLongName="Satisfy" source="#1404d730-0779-42a5-9a37-d268330cfb34"
+              target="#f34532ba-3bb1-42ce-8e8d-f972852a1f66"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="53194aa8-12af-4e75-9aea-f2d763ff6e8b"
             ReqIFDescription="Refines: UR-G-04. Scenario QAS-9 Waste, chain Dispose of used coffee supplies. Property: Max packaging-to-coffee mass ratio (g per g) = 0.4. Verification (proposed): weigh packaging and coffee for a sample of servings and divide. Value basis: about 4 g of packaging for 10 g of coffee in published pod teardowns. Draft."
             ReqIFLongName="Packaging-to-coffee mass ratio" ReqIFName="CR-09-C" ReqIFPrefix="CR-09-C"
             ReqIFText="The packaging supplied with each serving of coffee shall have a mass of no more than 0.4 g per gram of coffee supplied.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="175d8c97-e69c-4828-923a-14afc66c2ed0"
-              source="#53194aa8-12af-4e75-9aea-f2d763ff6e8b" target="#f34532ba-3bb1-42ce-8e8d-f972852a1f66"/>
+              ReqIFLongName="Satisfy" source="#53194aa8-12af-4e75-9aea-f2d763ff6e8b"
+              target="#f34532ba-3bb1-42ce-8e8d-f972852a1f66"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="5a6020a6-fce0-468f-aee9-ea6fad8ef8c6"
             ReqIFDescription="Refines: UR-G-02. Scenario QAS-9 Waste, chain Dispose of used coffee supplies. Property: Min recyclable or compostable share of packaging mass (%) = 90. Verification (proposed): material inspection of the packaging against the recovery routes named in the disposal guidance. Value basis: proposed, no direct source; current packs rely on the drinker separating parts before recycling. Draft."
             ReqIFLongName="Recyclable or compostable share of packaging" ReqIFName="CR-09-D"
             ReqIFPrefix="CR-09-D" ReqIFText="At least 90 percent of the packaging mass supplied with each serving of coffee shall be recyclable or compostable through widely available routes, with disposal guidance marked for the drinker.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="c0594c7f-b967-4715-a19f-0a255f575194"
-              source="#5a6020a6-fce0-468f-aee9-ea6fad8ef8c6" target="#80b14453-5e2f-4483-8e93-ce73c6baaa3b"/>
+              ReqIFLongName="Satisfy" source="#5a6020a6-fce0-468f-aee9-ea6fad8ef8c6"
+              target="#80b14453-5e2f-4483-8e93-ce73c6baaa3b"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="0c5a25b8-1b77-4ad4-a870-be63c7f67781"
             ReqIFDescription="Refines: UR-G-03. Scenario QAS-9 Waste, chain Dispose of used coffee supplies. Property: Max additional drinker steps to divert used coffee remains = 2. Verification (proposed): count the steps in a timed trial from used pod to separated coffee remains. Value basis: published pack instructions describe two steps (peel the lid, empty the grounds). Draft."
             ReqIFLongName="Diversion of used coffee remains" ReqIFName="CR-09-E" ReqIFPrefix="CR-09-E"
             ReqIFText="The system shall allow the used coffee remains to be diverted to a beneficial use with no more than 2 additional drinker steps and no loose mess.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="4161dc87-7785-4ac8-9368-133694b06d17"
-              source="#0c5a25b8-1b77-4ad4-a870-be63c7f67781" target="#365add41-25bc-470f-89fd-961eb59278f5"/>
+              ReqIFLongName="Satisfy" source="#0c5a25b8-1b77-4ad4-a870-be63c7f67781"
+              target="#365add41-25bc-470f-89fd-961eb59278f5"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="0dc9a720-424a-4582-8480-923692f1faf3"
             ReqIFDescription="Refines: UR-G-05. Scenario QAS-10 Energy, chain Prepare a Serving of Coffee. Property: threshold_wh_per_serving = 30, goal_wh_per_serving = 22. Verification (proposed): metered energy over a series of servings from ready, divided by the number of servings. Value basis: heating 237 mL by 70 K needs about 19 Wh in theory, so 30 Wh allows for about 65 percent overall efficiency. Calculated, not taken from a published figure. Draft."
             ReqIFLongName="Energy per serving from a ready state" ReqIFName="CR-10-A"
             ReqIFPrefix="CR-10-A" ReqIFText="Upon a serving request when the system is ready, the system shall use no more than 30 Wh of electrical energy for a serving of 237 mL, measured with inlet water at 20 °C and averaged over consecutive servings.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="7198cbc5-a8a6-4600-8607-0c613f97765e"
-              target="#728ed50f-4b50-4430-8c17-7351c43d74c8" source="#0dc9a720-424a-4582-8480-923692f1faf3"/>
+              ReqIFLongName="Satisfy" source="#0dc9a720-424a-4582-8480-923692f1faf3"
+              target="#728ed50f-4b50-4430-8c17-7351c43d74c8"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="f9bde475-80d5-4d38-8a36-d758b0ff9ceb"
             ReqIFDescription="Refines: UR-G-05. Scenario QAS-10 Energy, chain Prepare a Serving of Coffee (with Return to Readiness After Idle for the wake-up). Property: threshold_idle_wh_per_day = 30, goal_idle_wh_per_day = 10. Verification (proposed): metered energy over 24 hours with no servings, after any energy-saving mode has engaged. Value basis: about 1.25 W average; published household figures for idle and standby power vary widely (about 1 to 10 W) and come from non-authoritative sources, so this value is a proposal. Draft."
             ReqIFLongName="Idle energy per day" ReqIFName="CR-10-B" ReqIFPrefix="CR-10-B"
             ReqIFText="While idle with no servings requested, the system shall use no more than 30 Wh of electrical energy per day.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="1615ba85-1b2d-4700-a32d-ea76583eee3e"
-              target="#728ed50f-4b50-4430-8c17-7351c43d74c8" source="#f9bde475-80d5-4d38-8a36-d758b0ff9ceb"/>
+              ReqIFLongName="Satisfy" source="#f9bde475-80d5-4d38-8a36-d758b0ff9ceb"
+              target="#728ed50f-4b50-4430-8c17-7351c43d74c8"/>
         </ownedRequirements>
       </ownedExtensions>
       <ownedFunctionPkg xsi:type="org.polarsys.capella.core.data.ctx:SystemFunctionPkg"
