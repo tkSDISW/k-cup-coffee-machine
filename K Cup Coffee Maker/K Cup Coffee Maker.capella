@@ -98,7 +98,7 @@
         <ownedRequirements xsi:type="Requirements:Requirement" id="88b90f2f-0f33-4841-beae-3f839583471a"
             ReqIFDescription="Rationale: maintenance and set-up can use water in addition to the beverage. Capabilities (NOTE-0002): 6, 7, 10. Verification: Test (proposed category). Evidence: I. Draft: NOTE-0004 revision 2."
             ReqIFLongName="Water use per serving beyond the beverage" ReqIFName="UR-G-06"
-            ReqIFPrefix="UR-G-06" ReqIFText="Water use per serving beyond the beverage itself (rinse, priming, cleaning and descaling, averaged over a defined period) shall not exceed TBD millilitres."/>
+            ReqIFPrefix="UR-G-06" ReqIFText="Water use per serving beyond the beverage itself (rinse, priming, cleaning and descaling, averaged over a defined period) shall not exceed 30 millilitres."/>
         <ownedRequirements xsi:type="Requirements:Requirement" id="f048070e-743f-4b1b-b983-045c48403679"
             ReqIFDescription="Rationale: descaling agents and similar items add to by-products and drinker effort. Capabilities (NOTE-0002): 10. Verification: Analysis (proposed category). Evidence: I. Draft: NOTE-0004 revision 2."
             ReqIFLongName="Cleaning and maintenance consumables" ReqIFName="UR-G-07"
@@ -1191,11 +1191,17 @@
         <ownedRequirements xsi:type="Requirements:Requirement" id="3e52b339-337c-4dd6-af79-a37cd8331342"
             ReqIFDescription="Refines: UR-G-06. Scenario QAS-11 Water, chain Keep the Equipment Clean and performing. Property: threshold_ml_per_serving = 30, goal_ml_per_serving = 10. Verification (proposed): measure all water used for rinse, priming, cleaning and descaling over a 90-day schedule and divide by the servings made. Value basis: calculated from a published descaling procedure repeated every 3 months, with a stated use rate. Proposed, no published figure. Draft."
             ReqIFLongName="Water beyond the beverage per serving" ReqIFName="CR-11-A"
-            ReqIFPrefix="CR-11-A" ReqIFText="Averaged over 90 days of use at 2 servings per day, the water the system uses beyond the beverage itself (rinse, priming, cleaning and descaling) shall not exceed 30 mL per serving."/>
+            ReqIFPrefix="CR-11-A" ReqIFText="Averaged over 90 days of use at 2 servings per day, the water the system uses beyond the beverage itself (rinse, priming, cleaning and descaling) shall not exceed 30 mL per serving.">
+          <ownedRelations xsi:type="Requirements:InternalRelation" id="52b3740a-7cab-4875-bfb0-513621dfcb0c"
+              target="#88b90f2f-0f33-4841-beae-3f839583471a" source="#3e52b339-337c-4dd6-af79-a37cd8331342"/>
+        </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="948c4cb6-8ba6-4301-9a5b-0ee97370a05c"
             ReqIFDescription="Refines: UR-G-06. Scenario QAS-11 Water, chain Keep the Equipment Clean and performing. Property: threshold_ml_per_descaling = 4000, descaling_interval_days = 90. Verification (proposed): meter the water used in one descaling procedure following the published instructions. Value basis: published instructions call for a solution rinse followed by several fresh water rinses of about 0.3 to 0.35 L each, repeated up to 12 times for a heavily scaled brewer, and recommend descaling about every 3 months. 4 L is about 22 mL per serving at 2 servings per day over 90 days, leaving room for rinse and priming within the 30 mL of CR-11-A. Proposed. Draft."
             ReqIFLongName="Water per descaling procedure" ReqIFName="CR-11-B" ReqIFPrefix="CR-11-B"
-            ReqIFText="A complete descaling procedure, including its rinses, shall use no more than 4 L of water."/>
+            ReqIFText="A complete descaling procedure, including its rinses, shall use no more than 4 L of water.">
+          <ownedRelations xsi:type="Requirements:InternalRelation" id="dea2abdb-84dd-47a9-bbf5-8af84754a3a2"
+              target="#88b90f2f-0f33-4841-beae-3f839583471a" source="#948c4cb6-8ba6-4301-9a5b-0ee97370a05c"/>
+        </ownedRequirements>
       </ownedExtensions>
       <ownedFunctionPkg xsi:type="org.polarsys.capella.core.data.ctx:SystemFunctionPkg"
           id="5b14bee8-7cbe-4bef-9590-72cdf36ca901" name="System Functions">
