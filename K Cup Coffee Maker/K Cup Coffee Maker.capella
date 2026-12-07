@@ -920,217 +920,248 @@
             ReqIFLongName="Cycle time, ready state" ReqIFName="CR-01-A" ReqIFPrefix="CR-01-A"
             ReqIFText="Upon a serving request when the system is in the Ready state, the system shall deliver the served coffee at the serving temperature of UR-B-02 within 90 seconds.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="c93a9859-1438-4acc-8f97-e8c38abcf325"
-              source="#66eacbd5-3c09-40ad-ace4-8f2790ed6796" target="#d3a7b156-986c-43e0-b9df-019d4ba8a963"/>
+              ReqIFLongName="Satisfy" source="#66eacbd5-3c09-40ad-ace4-8f2790ed6796"
+              target="#d3a7b156-986c-43e0-b9df-019d4ba8a963"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="02bdf038-f482-45a1-860e-6f9aea3492b6"
             ReqIFDescription="Rationale: a serving should still arrive in a stated time after the system has been idle or is cold. Refines: UR-B-04 (case b, idle or cold). Scenario: QAS-1 Cycle time, chains Prepare a Serving of Coffee and Return to Readiness After Idle. Property: threshold_idle_or_cold_s (300 s). Verification: Test (proposed category). Value basis: about 4 minutes of initial heating plus about 1 minute to brew, from the K-Duo guide (NOTE-0013). Draft: NOTE-0011."
             ReqIFLongName="Cycle time, idle or cold start" ReqIFName="CR-01-B" ReqIFPrefix="CR-01-B"
             ReqIFText="Upon a serving request when the system is in the Idle state or cold, the system shall deliver the served coffee at the serving temperature of UR-B-02 within 300 seconds.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="a337a4e7-8d52-4019-9753-690a5970aa9f"
-              source="#02bdf038-f482-45a1-860e-6f9aea3492b6" target="#c9d15656-7110-46c0-91bc-c8120aaa9ac0"/>
+              ReqIFLongName="Satisfy" source="#02bdf038-f482-45a1-860e-6f9aea3492b6"
+              target="#c9d15656-7110-46c0-91bc-c8120aaa9ac0"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="fd412fa3-74b7-4ee2-9121-56f3a684d447"
             ReqIFDescription="Rationale: the time between consecutive servings is part of everyday use. Refines: UR-B-04 (case c, consecutive). Scenario: QAS-1 Cycle time, chain Prepare a Serving of Coffee. Property: threshold_consecutive_s (120 s). Verification: Test (proposed category). Value basis: about 1 minute of reheating plus about 1 minute to brew, from the K-Duo guide (NOTE-0013). Draft: NOTE-0011."
             ReqIFLongName="Cycle time, consecutive serving" ReqIFName="CR-01-C" ReqIFPrefix="CR-01-C"
             ReqIFText="Upon a serving request made right after a serving was delivered, the system shall deliver the served coffee at the serving temperature of UR-B-02 within 120 seconds.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="515049a7-0bee-40ef-b019-ebe699cf37e7"
-              source="#fd412fa3-74b7-4ee2-9121-56f3a684d447" target="#c9d15656-7110-46c0-91bc-c8120aaa9ac0"/>
+              ReqIFLongName="Satisfy" source="#fd412fa3-74b7-4ee2-9121-56f3a684d447"
+              target="#c9d15656-7110-46c0-91bc-c8120aaa9ac0"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="762e6c2a-72fb-4dc2-af74-d75b8d61bd4b"
             ReqIFDescription="Rationale: a reach goal for the ready-state cycle time. Refines: UR-G-11. Scenario: QAS-1 Cycle time, chain Prepare a Serving of Coffee. Property: goal_ready_s (45 s). Verification: Test (proposed category). Value basis: a goal near the best published 8 oz times (NOTE-0013). Draft: NOTE-0011."
             ReqIFLongName="Cycle time goal, ready state" ReqIFName="CR-01-G" ReqIFPrefix="CR-01-G"
             ReqIFText="Upon a serving request when the system is in the Ready state, the system shall deliver the served coffee within the goal time of 45 seconds.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="14715730-773b-4cf7-8647-26cbe86f992f"
-              source="#762e6c2a-72fb-4dc2-af74-d75b8d61bd4b" target="#d3a7b156-986c-43e0-b9df-019d4ba8a963"/>
+              ReqIFLongName="Satisfy" source="#762e6c2a-72fb-4dc2-af74-d75b8d61bd4b"
+              target="#d3a7b156-986c-43e0-b9df-019d4ba8a963"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="a521cb8b-0048-40f6-96cb-502cc58b7446"
             ReqIFDescription="Rationale: a serving delivered with no cup in place is the credible worst case for a spill (DEC-0018). Refines: UR-B-05 (no vessel in place). Scenario: QAS-5 Spill containment, chain Contain Spills and Drips. Property: containment_no_vessel_ml (355 mL). Verification: Test (proposed category); conditions to define: serving volume and time over which liquid is collected. Value basis: the largest serving is 12 oz, 354.9 mL (NOTE-0013); the value follows the largest serving size. Draft: NOTE-0011."
             ReqIFLongName="Spill containment, no vessel in place" ReqIFName="CR-05-A"
             ReqIFPrefix="CR-05-A" ReqIFText="Upon a serving request with no vessel in place, the system shall contain the liquid of one large serving (355 mL, the volume of the largest serving the system offers) so that none of it reaches the surrounding surface.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="c1330667-9035-4666-b35f-d35220b3ff59"
-              source="#a521cb8b-0048-40f6-96cb-502cc58b7446" target="#a6b27b20-ed5b-442c-9bbf-4e7b4053aeb1"/>
+              ReqIFLongName="Satisfy" source="#a521cb8b-0048-40f6-96cb-502cc58b7446"
+              target="#a6b27b20-ed5b-442c-9bbf-4e7b4053aeb1"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="c37faad0-ed05-473e-8ddd-9ea99babaf01"
             ReqIFDescription="Rationale: even with a cup in place, the liquid that escapes it should stay below a stated amount. Refines: UR-B-05 (vessel in place). Scenario: QAS-5 Spill containment, chain Contain Spills and Drips. Property: max_escape_with_vessel_ml (2 mL). Verification: Test (proposed category); conditions to define: vessel and serving volume. Value basis: an engineer's assumption of about half a teaspoon, with no published figure (NOTE-0013). Draft: NOTE-0011."
             ReqIFLongName="Spill escape limit, vessel in place" ReqIFName="CR-05-B"
             ReqIFPrefix="CR-05-B" ReqIFText="Upon delivery of a serving into a vessel, the system shall limit the liquid that escapes the vessel to no more than 2 millilitres per serving.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="c0e5310b-e506-4972-96bf-e38df6a1dccd"
-              source="#c37faad0-ed05-473e-8ddd-9ea99babaf01" target="#a6b27b20-ed5b-442c-9bbf-4e7b4053aeb1"/>
+              ReqIFLongName="Satisfy" source="#c37faad0-ed05-473e-8ddd-9ea99babaf01"
+              target="#a6b27b20-ed5b-442c-9bbf-4e7b4053aeb1"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="02d02594-517e-4907-b96e-c5bca712bfba"
             ReqIFDescription="Rationale: drips between servings also count as mess. Refines: UR-B-05 (liquid that escapes). Scenario: QAS-5 Spill containment, chain Contain Spills and Drips. Property: none (qualitative). Verification: Test (proposed category); conditions to define: time over which drips are collected. Evidence: U for the need. Draft: NOTE-0011."
             ReqIFLongName="Drip holding between servings" ReqIFName="CR-05-C" ReqIFPrefix="CR-05-C"
             ReqIFText="Between servings, the system shall hold any liquid that drips so that it does not reach the surrounding surface.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="b3a67978-9165-4ff6-bcb7-2d2c58f5cc2b"
-              source="#02d02594-517e-4907-b96e-c5bca712bfba" target="#a6b27b20-ed5b-442c-9bbf-4e7b4053aeb1"/>
+              ReqIFLongName="Satisfy" source="#02d02594-517e-4907-b96e-c5bca712bfba"
+              target="#a6b27b20-ed5b-442c-9bbf-4e7b4053aeb1"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="a82273bf-24bb-4ebf-b73d-55f9b54d64c3"
             ReqIFDescription="Rationale: effort to clear a spill is the second half of lack of mess (DEC-0005). Refines: UR-G-13. Scenario: QAS-6 Clearing effort, chain Contain Spills and Drips. Property: max_steps (3). Verification: Demonstration (proposed category), counting the drinker's steps from the first action until the system is ready again. Value basis: the K-Duo guide describes about 3 to 4 actions to empty its drip tray (slide out, empty, clean, replace); 3 is a reach goal (NOTE-0014). Proposed value, to confirm. Draft: NOTE-0014."
             ReqIFLongName="Clearing effort, steps" ReqIFName="CR-06-A" ReqIFPrefix="CR-06-A"
             ReqIFText="Upon the drinker clearing the liquid the system has captured, the system shall allow it to be cleared in no more than 3 drinker steps.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="c1007210-213e-427f-adb2-d5380865db98"
-              source="#a82273bf-24bb-4ebf-b73d-55f9b54d64c3" target="#0ae068bc-8780-4314-b200-46989e8c88ca"/>
+              ReqIFLongName="Satisfy" source="#a82273bf-24bb-4ebf-b73d-55f9b54d64c3"
+              target="#0ae068bc-8780-4314-b200-46989e8c88ca"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="645f79a8-89c5-4abc-b863-bb5494741f60"
             ReqIFDescription="Rationale: clearing a spill should be quick. Refines: UR-G-13. Scenario: QAS-6 Clearing effort, chain Contain Spills and Drips. Property: max_time_s (30 s). Verification: Test (proposed category), timed from the first action until the system is ready again, after a full large serving has been captured. Value basis: an assumption, confirmed by the engineer; no published figure found (NOTE-0014). Draft: NOTE-0014."
             ReqIFLongName="Clearing effort, time" ReqIFName="CR-06-B" ReqIFPrefix="CR-06-B"
             ReqIFText="Upon the drinker clearing the liquid the system has captured, the system shall allow it to be cleared in no more than 30 seconds.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="167a1f26-f067-4a5e-a997-9351ff66872a"
-              source="#645f79a8-89c5-4abc-b863-bb5494741f60" target="#0ae068bc-8780-4314-b200-46989e8c88ca"/>
+              ReqIFLongName="Satisfy" source="#645f79a8-89c5-4abc-b863-bb5494741f60"
+              target="#0ae068bc-8780-4314-b200-46989e8c88ca"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="acb9ec3c-a803-45db-a838-4d3aa34079cb"
             ReqIFDescription="Rationale: clearing a spill should need nothing beyond the drinker's hands. Refines: UR-G-13. Scenario: QAS-6 Clearing effort, chain Contain Spills and Drips. Property: tools_required (none). Verification: Demonstration (proposed category). Evidence: U for the need. Draft: NOTE-0014."
             ReqIFLongName="Clearing effort, no tools" ReqIFName="CR-06-C" ReqIFPrefix="CR-06-C"
             ReqIFText="Upon the drinker clearing the liquid the system has captured, the system shall allow it to be cleared without tools.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="fc17c32e-c732-4bbf-9e61-2abd9d103512"
-              source="#acb9ec3c-a803-45db-a838-4d3aa34079cb" target="#0ae068bc-8780-4314-b200-46989e8c88ca"/>
+              ReqIFLongName="Satisfy" source="#acb9ec3c-a803-45db-a838-4d3aa34079cb"
+              target="#0ae068bc-8780-4314-b200-46989e8c88ca"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="5f0cb4c5-a564-4f2e-8cf2-2c805feb8033"
             ReqIFDescription="Rationale: clearing a spill should not leave the drinker handling loose material, in keeping with the mess thesis. Refines: UR-G-13. Scenario: QAS-6 Clearing effort, chain Contain Spills and Drips. Property: loose_waste_handled (none). Verification: Demonstration (proposed category). Evidence: U for the need. Draft: NOTE-0014."
             ReqIFLongName="Clearing effort, no loose waste" ReqIFName="CR-06-D" ReqIFPrefix="CR-06-D"
             ReqIFText="Upon the drinker clearing the liquid the system has captured, the system shall allow it to be cleared without the drinker handling loose waste.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="f8ef4824-ce23-4ed1-a537-0ed50b225cd5"
-              source="#5f0cb4c5-a564-4f2e-8cf2-2c805feb8033" target="#0ae068bc-8780-4314-b200-46989e8c88ca"/>
+              ReqIFLongName="Satisfy" source="#5f0cb4c5-a564-4f2e-8cf2-2c805feb8033"
+              target="#0ae068bc-8780-4314-b200-46989e8c88ca"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="d0acef50-c57a-4ec9-becf-c9addf400c1c"
             ReqIFDescription="Rationale: a surface the drinker can touch, including one held for a long time such as a handle, should not burn. Refines: UR-B-06 (a). Scenario: QAS-7 Safe everyday use, chain Operate Safely. Property: max_touchable_surface_temp_c (48 °C). Verification: Test (proposed category), measuring surface temperatures during and after a serving and after repeated servings. Value basis: the burn threshold for long skin contact is about 43 to 48 °C, and the engineer chose 48 °C as a single conservative limit for every touchable surface (NOTE-0015, DEC-0027); the standards in CR-07-D may set other limits. Draft: NOTE-0015."
             ReqIFLongName="Safe use, touchable surface temperature" ReqIFName="CR-07-A"
             ReqIFPrefix="CR-07-A" ReqIFText="During and after a serving, the system shall keep every surface the drinker can touch during normal use at or below 48 °C.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="b22fc286-a24b-4111-b33d-e439fd6e5bd7"
-              source="#d0acef50-c57a-4ec9-becf-c9addf400c1c" target="#6df41463-15ae-48c0-890b-4f581d8f33af"/>
+              ReqIFLongName="Satisfy" source="#d0acef50-c57a-4ec9-becf-c9addf400c1c"
+              target="#6df41463-15ae-48c0-890b-4f581d8f33af"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="438fdf88-f97e-463a-b1c6-4a0c8378c8a8"
             ReqIFDescription="Rationale: the drinker should meet hot liquid only in the cup. Refines: UR-B-06 (b). Scenario: QAS-7 Safe everyday use, chain Operate Safely. Property: hot_liquid_or_steam_to_drinker (none). Verification: Test (proposed category), observing a serving, including with no vessel in place and at the end of the cycle. Evidence: U for the need. Draft: NOTE-0015."
             ReqIFLongName="Safe use, hot liquid and steam" ReqIFName="CR-07-B" ReqIFPrefix="CR-07-B"
             ReqIFText="During a serving, the system shall not let hot liquid or steam reach the drinker, other than in the served coffee.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="fbec30fc-39ba-49df-b1a7-2d57005b0beb"
-              source="#438fdf88-f97e-463a-b1c6-4a0c8378c8a8" target="#6df41463-15ae-48c0-890b-4f581d8f33af"/>
+              ReqIFLongName="Satisfy" source="#438fdf88-f97e-463a-b1c6-4a0c8378c8a8"
+              target="#6df41463-15ae-48c0-890b-4f581d8f33af"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="93cfc5a3-0164-44c7-b119-f5ddc5aac6b7"
             ReqIFDescription="Rationale: sharp or moving parts should be out of the drinker's reach in normal use; the K-Duo guide cautions about sharp parts (OBS-0006). Refines: UR-B-06 (c). Scenario: QAS-7 Safe everyday use, chain Operate Safely. Property: reachable_sharp_or_moving_parts (none) and access_probe. Verification: Test (proposed category) with the standard test finger (probe B of IEC 61032), and the child test finger where IEC 60335-1 requires it. Evidence: S for the probe (IEC 60335-1 uses probe B for access to hazardous parts); U for the need. Draft: NOTE-0015."
             ReqIFLongName="Safe use, no reachable sharp or moving parts" ReqIFName="CR-07-C"
             ReqIFPrefix="CR-07-C" ReqIFText="During normal use, the system shall not allow the drinker to reach sharp or moving parts with the standard test finger.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="c6ceb599-18ac-431f-bcf5-7bd59b5b93bf"
-              source="#93cfc5a3-0164-44c7-b119-f5ddc5aac6b7" target="#6df41463-15ae-48c0-890b-4f581d8f33af"/>
+              ReqIFLongName="Satisfy" source="#93cfc5a3-0164-44c7-b119-f5ddc5aac6b7"
+              target="#6df41463-15ae-48c0-890b-4f581d8f33af"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="6fbd4a35-22fa-4219-9435-0cc31bedc908"
             ReqIFDescription="Rationale: recognized standards give tested limits and methods for appliances that heat liquids. Refines: UR-B-06 (d). Scenario: QAS-7 Safe everyday use, chain Operate Safely. Property: standards. Verification: Analysis and Inspection (proposed category), by a compliance review against the listed standards. Evidence: S for the scope (IEC 60335-2-15 lists coffee-makers; NOTE-0008); the list was confirmed by the engineer (DEC-0027). Draft: NOTE-0015."
             ReqIFLongName="Safe use, applicable standards met" ReqIFName="CR-07-D"
             ReqIFPrefix="CR-07-D" ReqIFText="The system shall meet the household appliance safety standards that apply to it, which shall be identified and listed (IEC 60335-1 and IEC 60335-2-15).">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="1684f464-5d9b-4d6a-beff-3e7a0a1483ee"
-              source="#6fbd4a35-22fa-4219-9435-0cc31bedc908" target="#6df41463-15ae-48c0-890b-4f581d8f33af"/>
+              ReqIFLongName="Satisfy" source="#6fbd4a35-22fa-4219-9435-0cc31bedc908"
+              target="#6df41463-15ae-48c0-890b-4f581d8f33af"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="b49add38-2ccb-4d8a-ac53-55a72e7abd43"
             ReqIFDescription="Rationale: coffee should be hot enough to enjoy. Refines: UR-B-02. Scenario: QAS-2 Serving temperature, chain Prepare a Serving of Coffee. Property: min_temp_c (58 °C). Verification: Test (proposed category), under the measurement conditions of CR-02-C, for every serving size. Value basis: an optimum drinking temperature near 58 °C and a 58 to 66 °C range that maximized consumer acceptance (NOTE-0013, DEC-0025). Draft: NOTE-0016."
             ReqIFLongName="Serving temperature, lower limit" ReqIFName="CR-02-A" ReqIFPrefix="CR-02-A"
             ReqIFText="Upon delivery of a served coffee of any serving size the system offers, the system shall deliver it at no less than 58 °C at the point of delivery.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="7022e67e-4cfa-49d2-a3f2-495d041a4e7d"
-              source="#b49add38-2ccb-4d8a-ac53-55a72e7abd43" target="#c9d15656-7110-46c0-91bc-c8120aaa9ac0"/>
+              ReqIFLongName="Satisfy" source="#b49add38-2ccb-4d8a-ac53-55a72e7abd43"
+              target="#c9d15656-7110-46c0-91bc-c8120aaa9ac0"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="502c94e7-f775-41cf-9477-b22f5df2e2e1"
             ReqIFDescription="Rationale: coffee should not be hotter than a stated cautious limit. Refines: UR-B-02. Scenario: QAS-2 Serving temperature, chain Prepare a Serving of Coffee. Property: max_temp_c (65 °C). Verification: Test (proposed category), under the measurement conditions of CR-02-C, for every serving size. Value basis: the more cautious upper limit chosen by the engineer, below the 71 °C top of a recommended service range (NOTE-0013, DEC-0025). Draft: NOTE-0016."
             ReqIFLongName="Serving temperature, upper limit" ReqIFName="CR-02-B" ReqIFPrefix="CR-02-B"
             ReqIFText="Upon delivery of a served coffee of any serving size the system offers, the system shall deliver it at no more than 65 °C at the point of delivery.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="45051fd2-92d3-4d3a-b7af-d9b093c22050"
-              source="#502c94e7-f775-41cf-9477-b22f5df2e2e1" target="#c9d15656-7110-46c0-91bc-c8120aaa9ac0"/>
+              ReqIFLongName="Satisfy" source="#502c94e7-f775-41cf-9477-b22f5df2e2e1"
+              target="#c9d15656-7110-46c0-91bc-c8120aaa9ac0"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="c66625a4-be49-4487-bf16-f6cbdad028be"
             ReqIFDescription="Rationale: a temperature limit can be tested only when the vessel, the probe position and the time are defined (UR-B-02). Refines: UR-B-02. Scenario: QAS-2 Serving temperature, chain Prepare a Serving of Coffee. Properties: measurement_vessel, probe_position, measurement_time_s (10 s). Verification: Inspection (proposed category) of the test procedure. Value basis: an assumption; the sources distinguish the temperature at pouring from the temperature at tasting, and these conditions measure at the point of delivery (NOTE-0016). Proposed, to confirm. Draft: NOTE-0016."
             ReqIFLongName="Serving temperature, measurement conditions" ReqIFName="CR-02-C"
             ReqIFPrefix="CR-02-C" ReqIFText="The serving temperature shall be measured at the centre of the liquid in a ceramic mug at room temperature, within 10 seconds after delivery ends.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="da83bac9-618d-4149-8540-a400165a1b41"
-              source="#c66625a4-be49-4487-bf16-f6cbdad028be" target="#c9d15656-7110-46c0-91bc-c8120aaa9ac0"/>
+              ReqIFLongName="Satisfy" source="#c66625a4-be49-4487-bf16-f6cbdad028be"
+              target="#c9d15656-7110-46c0-91bc-c8120aaa9ac0"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="242594d8-66f2-4189-b89d-26e2a8028d07"
             ReqIFDescription="Rationale: strength can be compared across varieties and designs only if it is measured the same way (UR-B-03). Refines: UR-B-03. Scenario: QAS-3 Strength, chain Prepare a Serving of Coffee. Property: measure_method. Verification: Inspection (proposed category) of the test procedure. Value basis: the coffee refractometer method cools a small sample to between 20 and 30 °C before reading (NOTE-0016). Draft: NOTE-0016."
             ReqIFLongName="Strength, measure and method" ReqIFName="CR-03-A" ReqIFPrefix="CR-03-A"
             ReqIFText="The strength of the served coffee shall be measured as total dissolved solids in percent, with a refractometer, on a sample cooled to between 20 and 30 °C.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="379a8cb5-47e5-47ae-b347-f7b8f93129c7"
-              source="#242594d8-66f2-4189-b89d-26e2a8028d07" target="#ae623cc6-3380-4b94-a316-5fb3fd7ced9a"/>
+              ReqIFLongName="Satisfy" source="#242594d8-66f2-4189-b89d-26e2a8028d07"
+              target="#ae623cc6-3380-4b94-a316-5fb3fd7ced9a"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="01c1bc52-5e95-4fe0-a35d-b00105317ff5"
             ReqIFDescription="Rationale: the regular setting should fall in the published reference range, the first baseline of UR-B-03. Refines: UR-B-03 (published reference). Scenario: QAS-3 Strength, chain Prepare a Serving of Coffee. Properties: published_reference_tds_min (1.15) and published_reference_tds_max (1.35). Verification: Test (proposed category), by the method of CR-03-A. Value basis: the brewing control chart range of 1.15 to 1.35 percent TDS (SCA, NOTE-0003). Draft: NOTE-0016."
             ReqIFLongName="Strength, regular setting" ReqIFName="CR-03-B" ReqIFPrefix="CR-03-B"
             ReqIFText="Upon a serving request at the regular strength setting, the system shall deliver coffee with a strength between 1.15 and 1.35 percent total dissolved solids.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="c0bbe890-ca7a-44c0-9377-9bdce75ebb83"
-              source="#01c1bc52-5e95-4fe0-a35d-b00105317ff5" target="#ae623cc6-3380-4b94-a316-5fb3fd7ced9a"/>
+              ReqIFLongName="Satisfy" source="#01c1bc52-5e95-4fe0-a35d-b00105317ff5"
+              target="#ae623cc6-3380-4b94-a316-5fb3fd7ced9a"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="9e07c17b-3518-49eb-9119-da10efbd01cf"
             ReqIFDescription="Rationale: a strong setting should be measurably stronger than the project baseline (the second baseline of UR-B-03). Refines: UR-B-03 (project baseline). Scenario: QAS-3 Strength, chain Prepare a Serving of Coffee. Property: strong_setting_tds_min (1.50). Verification: Test (proposed category), by the method of CR-03-A. Value basis: an assumption of 20 percent above the project baseline of 1.25 percent; no published figure (NOTE-0016). Proposed, to confirm. Draft: NOTE-0016."
             ReqIFLongName="Strength, strong setting" ReqIFName="CR-03-C" ReqIFPrefix="CR-03-C"
             ReqIFText="Upon a serving request at the strong setting, the system shall deliver coffee with a strength of at least 1.50 percent total dissolved solids.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="8babfddb-0060-47f4-89ec-1a94d5e4d36f"
-              source="#9e07c17b-3518-49eb-9119-da10efbd01cf" target="#ae623cc6-3380-4b94-a316-5fb3fd7ced9a"/>
+              ReqIFLongName="Satisfy" source="#9e07c17b-3518-49eb-9119-da10efbd01cf"
+              target="#ae623cc6-3380-4b94-a316-5fb3fd7ced9a"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="98aa4080-80e5-4e80-a27c-95bb73bf2d48"
             ReqIFDescription="Rationale: the same cup should taste the same each time. Refines: UR-G-10. Scenario: QAS-3 Strength, chain Prepare a Serving of Coffee. Property: max_repeatability_pct_of_baseline (5, which is about 0.06 percent TDS at the baseline). Verification: Test (proposed category), repeated servings measured by the method of CR-03-A. Value basis: an assumption; no published figure (NOTE-0016). Proposed, to confirm. Draft: NOTE-0016."
             ReqIFLongName="Strength, repeatability" ReqIFName="CR-03-D" ReqIFPrefix="CR-03-D"
             ReqIFText="Upon repeated serving requests for the same variety and strength setting, the system shall deliver coffee whose strength varies by no more than 5 percent of the project baseline strength of 1.25 percent total dissolved solids.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="6900666e-c7d3-467a-8c24-3fd8f28dd249"
-              source="#98aa4080-80e5-4e80-a27c-95bb73bf2d48" target="#6ab84657-c61b-414c-b652-78ba6a97f022"/>
+              ReqIFLongName="Satisfy" source="#98aa4080-80e5-4e80-a27c-95bb73bf2d48"
+              target="#6ab84657-c61b-414c-b652-78ba6a97f022"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="9ba2419e-9910-4418-b727-eb275557ea3e"
             ReqIFDescription="Rationale: UR-B-03 asks that every variety and strength setting be specified relative to both baselines. Refines: UR-B-03. Scenario: QAS-3 Strength, chain Prepare a Serving of Coffee. Properties: published_reference_tds_min, published_reference_tds_max, project_baseline_regular_tds (1.25). Verification: Inspection (proposed category) of the documentation. Value basis: the project baseline is proposed at the midpoint of the published reference range (NOTE-0016). Proposed, to confirm. Draft: NOTE-0016."
             ReqIFLongName="Strength, documented against both baselines" ReqIFName="CR-03-E"
             ReqIFPrefix="CR-03-E" ReqIFText="The system documentation shall state, for every variety and strength setting, the strength as percent total dissolved solids relative to the published reference range and to the project baseline.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="11be6548-95d7-4134-9311-a6b626040ac7"
-              source="#9ba2419e-9910-4418-b727-eb275557ea3e" target="#ae623cc6-3380-4b94-a316-5fb3fd7ced9a"/>
+              ReqIFLongName="Satisfy" source="#9ba2419e-9910-4418-b727-eb275557ea3e"
+              target="#ae623cc6-3380-4b94-a316-5fb3fd7ced9a"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="d204cee8-fb17-41d6-850c-33d9603a2d8e"
             ReqIFDescription="Rationale: a household with different preferences needs more than one choice (UR-B-01). Refines: UR-B-01. Scenario: QAS-4 Variety, chain Obtain and load coffee supplies. Property: min_varieties (3). Verification: Demonstration (proposed category), serving each of three varieties. Evidence: U (the engineer's three varieties). Draft: NOTE-0017."
             ReqIFLongName="Variety, minimum number" ReqIFName="CR-04-A" ReqIFPrefix="CR-04-A"
             ReqIFText="The system shall deliver servings of at least 3 distinct coffee varieties, each differing from the others in blend or roast.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="9c0044e7-3d97-433c-aefc-29cbd0b6858e"
-              source="#d204cee8-fb17-41d6-850c-33d9603a2d8e" target="#b9ec03d9-dc96-43dd-a29d-9980479f0ab3"/>
+              ReqIFLongName="Satisfy" source="#d204cee8-fb17-41d6-850c-33d9603a2d8e"
+              target="#b9ec03d9-dc96-43dd-a29d-9980479f0ab3"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="ecdfdfc1-ae97-4a20-8565-756a8642d858"
             ReqIFDescription="Rationale: a lighter option for later in the day, the engineer's half-caffeine example (UR-B-01). Refines: UR-B-01. Scenario: QAS-4 Variety, chain Obtain and load coffee supplies. Property: reduced_caffeine_max_pct_of_regular (50). Verification: Analysis (proposed category) of the supplier's caffeine data, or a laboratory test. Value basis: half-caffeine is the engineer's example; 50 percent is the definition used here (NOTE-0017). Draft: NOTE-0017."
             ReqIFLongName="Variety, reduced-caffeine option" ReqIFName="CR-04-B" ReqIFPrefix="CR-04-B"
             ReqIFText="At least one of the supported varieties shall be a reduced-caffeine variety, containing no more than 50 percent of the caffeine of the regular variety.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="e7ec0eee-424f-4d37-acc6-3b166d9cc7a9"
-              source="#ecdfdfc1-ae97-4a20-8565-756a8642d858" target="#b9ec03d9-dc96-43dd-a29d-9980479f0ab3"/>
+              ReqIFLongName="Satisfy" source="#ecdfdfc1-ae97-4a20-8565-756a8642d858"
+              target="#b9ec03d9-dc96-43dd-a29d-9980479f0ab3"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="5caabecb-02eb-4ff3-b364-d865ba59725d"
             ReqIFDescription="Rationale: changing variety between servings should add no effort (UR-B-01, UR-G-12). Refines: UR-B-01. Scenario: QAS-4 Variety, chain Obtain and load coffee supplies. Property: switching_cleaning_steps (0). Verification: Demonstration (proposed category), serving two different varieties in a row. Evidence: I from UR-G-12 and DEC-0005. Draft: NOTE-0017."
             ReqIFLongName="Variety, switching effort" ReqIFName="CR-04-C" ReqIFPrefix="CR-04-C"
             ReqIFText="Upon a serving request for a different variety than the previous serving, the system shall deliver it without any cleaning or reconfiguration step.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="b23e7189-4371-46c7-b2be-123fef0da4cd"
-              source="#5caabecb-02eb-4ff3-b364-d865ba59725d" target="#b9ec03d9-dc96-43dd-a29d-9980479f0ab3"/>
+              ReqIFLongName="Satisfy" source="#5caabecb-02eb-4ff3-b364-d865ba59725d"
+              target="#b9ec03d9-dc96-43dd-a29d-9980479f0ab3"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="afee5f4a-f4c1-4127-842d-4f165b9a4879"
             ReqIFDescription="Rationale: a reach goal for variety. Refines: UR-G-12. Scenario: QAS-4 Variety, chain Obtain and load coffee supplies. Property: goal_varieties (10). Verification: Demonstration (proposed category). Value basis: an assumption; the K-Duo guide says the pod range is far wider (over 70 brands and hundreds of varieties), so the goal is modest against the supply on offer (NOTE-0017). Proposed value, to confirm. Draft: NOTE-0017."
             ReqIFLongName="Variety, reach goal" ReqIFName="CR-04-D" ReqIFPrefix="CR-04-D"
             ReqIFText="The system shall support at least 10 distinct coffee varieties without added effort for the drinker.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="992d8d1f-c351-43ae-9402-569dff40167e"
-              source="#afee5f4a-f4c1-4127-842d-4f165b9a4879" target="#ff85fdf8-2640-4cb6-bae0-feeabda496f5"/>
+              ReqIFLongName="Satisfy" source="#afee5f4a-f4c1-4127-842d-4f165b9a4879"
+              target="#ff85fdf8-2640-4cb6-bae0-feeabda496f5"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="01e9c071-38fc-4042-bce6-f94e5b9362b4"
             ReqIFDescription="Rationale: the same simple routine should work in an ordinary indoor range (UR-B-07). Refines: UR-B-07 (ambient temperature). Scenario: QAS-8 Operating conditions, chain Prepare a Serving of Coffee. Properties: ambient_temp_min_c (10) and ambient_temp_max_c (35). Verification: Test (proposed category), in a climate chamber at the two limits. Value basis: an assumption of a normal indoor range; no published figure (NOTE-0017). Draft: NOTE-0017."
             ReqIFLongName="Operating conditions, ambient temperature" ReqIFName="CR-08-A"
             ReqIFPrefix="CR-08-A" ReqIFText="Upon a serving request at any ambient temperature from 10 °C to 35 °C, the system shall deliver the served coffee within the serving temperature limits of CR-02-A and CR-02-B and the regular strength range of CR-03-B.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="da036d06-6b20-44ad-8ea0-e59dce57e3ac"
-              source="#01e9c071-38fc-4042-bce6-f94e5b9362b4" target="#51de8dc9-b1d8-42c9-acbb-d9600af0a3ea"/>
+              ReqIFLongName="Satisfy" source="#01e9c071-38fc-4042-bce6-f94e5b9362b4"
+              target="#51de8dc9-b1d8-42c9-acbb-d9600af0a3ea"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="f6378906-2d60-4a3b-9094-7a1fc2fec396"
             ReqIFDescription="Rationale: the same routine should work at altitude (UR-B-07). Refines: UR-B-07 (altitude). Scenario: QAS-8 Operating conditions, chain Prepare a Serving of Coffee. Property: altitude_max_m (2000). Verification: Test (proposed category), at altitude or in a chamber that reproduces the pressure. Value basis: 2000 m is the altitude baseline of the household appliance safety standard, whose latest edition adds requirements above it; the K-Duo guide describes a high-altitude setting from about 5,000 ft (1,524 m) (NOTE-0017). Draft: NOTE-0017."
             ReqIFLongName="Operating conditions, altitude" ReqIFName="CR-08-B" ReqIFPrefix="CR-08-B"
             ReqIFText="Upon a serving request at any altitude up to 2000 m, the system shall deliver the served coffee within the serving temperature limits of CR-02-A and CR-02-B and the regular strength range of CR-03-B.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="68827d54-896e-4535-81fb-003df4414eba"
-              source="#f6378906-2d60-4a3b-9094-7a1fc2fec396" target="#51de8dc9-b1d8-42c9-acbb-d9600af0a3ea"/>
+              ReqIFLongName="Satisfy" source="#f6378906-2d60-4a3b-9094-7a1fc2fec396"
+              target="#51de8dc9-b1d8-42c9-acbb-d9600af0a3ea"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="fbda5639-c0b0-411c-9e21-a75ea2b8c87d"
             ReqIFDescription="Rationale: tap, filtered and bottled water differ, and the system should work across the usual range (UR-B-07). Refines: UR-B-07 (water quality). Scenario: QAS-8 Operating conditions, chain Prepare a Serving of Coffee. Properties: water_tds_min_mg_l (75), water_tds_max_mg_l (500), water_hardness_max_mg_l_caco3 (250). Verification: Test (proposed category), with water prepared at the limits. Value basis: the SCA brewing water range of 75 to 250 mg/L dissolved solids, extended to the recommended upper limit for drinking water of 500 mg/L; typical tap water is around 170 mg/L hard, and an SCA article reports little effect of total hardness on extraction from 20 to 250 mg/L; the K-Duo guide advises against distilled water (NOTE-0017). Proposed value, to confirm. Draft: NOTE-0017."
             ReqIFLongName="Operating conditions, water quality" ReqIFName="CR-08-C"
             ReqIFPrefix="CR-08-C" ReqIFText="Upon a serving request using potable water with total dissolved solids from 75 to 500 mg/L and total hardness up to 250 mg/L as calcium carbonate, the system shall deliver the served coffee within the serving temperature limits of CR-02-A and CR-02-B and the regular strength range of CR-03-B.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="47b0c5fa-f2d7-4889-bbbe-460625d92089"
-              source="#fbda5639-c0b0-411c-9e21-a75ea2b8c87d" target="#51de8dc9-b1d8-42c9-acbb-d9600af0a3ea"/>
+              ReqIFLongName="Satisfy" source="#fbda5639-c0b0-411c-9e21-a75ea2b8c87d"
+              target="#51de8dc9-b1d8-42c9-acbb-d9600af0a3ea"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="aedfb5cd-ea63-4936-b601-096fea6e66c4"
             ReqIFDescription="Rationale: people use mugs, cups and travel mugs (UR-B-07). Refines: UR-B-07 (vessels). Scenario: QAS-8 Operating conditions, chain Prepare a Serving of Coffee. Properties: vessel_height_min_mm (70), vessel_height_max_mm (200), vessel_volume_min_ml (180), vessel_volume_max_ml (475). Verification: Test (proposed category), with vessels at the limits. Value basis: published clearances of the K-Duo family are about 6.25 to 7.25 inches (159 to 184 mm) with the drip tray and 8 inches (203 mm) for a travel mug with it removed, and travel mugs of 12 to 16 oz are cited (NOTE-0017). Proposed value, to confirm. Draft: NOTE-0017."
             ReqIFLongName="Operating conditions, drinking vessels" ReqIFName="CR-08-D"
             ReqIFPrefix="CR-08-D" ReqIFText="Upon a serving request into any vessel from 70 mm to 200 mm tall and from 180 mL to 475 mL in capacity, the system shall deliver the served coffee within the serving temperature limits of CR-02-A and CR-02-B and the regular strength range of CR-03-B.">
           <ownedRelations xsi:type="Requirements:InternalRelation" id="d0199cf1-ba2d-479c-912b-ff0cd23bac32"
-              source="#aedfb5cd-ea63-4936-b601-096fea6e66c4" target="#51de8dc9-b1d8-42c9-acbb-d9600af0a3ea"/>
+              ReqIFLongName="Satisfy" source="#aedfb5cd-ea63-4936-b601-096fea6e66c4"
+              target="#51de8dc9-b1d8-42c9-acbb-d9600af0a3ea"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="3ebb1943-0f7a-4b11-a36c-cfda2c88bbc1"
             ReqIFDescription="Refines: UR-G-01. Scenario QAS-9 Waste, chain Dispose of used coffee supplies. Property: Max waste beyond used coffee remains (g per serving) = 4. Verification (proposed): weigh all non-coffee discards from a serving. Value basis: published pod teardowns show about 3 to 4 g of packaging beside 9 to 12 g of coffee. Draft."

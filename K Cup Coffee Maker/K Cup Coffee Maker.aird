@@ -135,7 +135,7 @@
         <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/context.odesign#//@ownedViewpoints[name='System%20Analysis']/@ownedRepresentations[name='System%20Architecture%20Blank']"/>
         <target xmi:type="org.polarsys.capella.core.data.ctx:SystemComponentPkg" href="K%20Cup%20Coffee%20Maker.capella#76ba86dc-ab67-4b1e-a47a-d03f0ef40116"/>
       </ownedRepresentationDescriptors>
-      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_VCLJEPJ0EfG5Ur8rWctmNg" name="[SAB] QAS-12 Consumables" repPath="#_VCJ68PJ0EfG5Ur8rWctmNg" changeId="1796671810400">
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_VCLJEPJ0EfG5Ur8rWctmNg" name="[SAB] QAS-12 Consumables" repPath="#_VCJ68PJ0EfG5Ur8rWctmNg" changeId="1796672348822">
         <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/context.odesign#//@ownedViewpoints[name='System%20Analysis']/@ownedRepresentations[name='System%20Architecture%20Blank']"/>
         <target xmi:type="org.polarsys.capella.core.data.ctx:SystemComponentPkg" href="K%20Cup%20Coffee%20Maker.capella#76ba86dc-ab67-4b1e-a47a-d03f0ef40116"/>
       </ownedRepresentationDescriptors>
@@ -38957,7 +38957,7 @@
             <styles xmi:type="notation:FilteringStyle" xmi:id="_iFHa8vJ0EfG5Ur8rWctmNg"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_iFGz4fJ0EfG5Ur8rWctmNg" fontName="Segoe UI" fontHeight="8"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_iFGz4vJ0EfG5Ur8rWctmNg" x="-370" y="-290"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_iFGz4vJ0EfG5Ur8rWctmNg" x="-320" y="-220"/>
         </children>
         <children xmi:type="notation:Node" xmi:id="_kCsh8PJ0EfG5Ur8rWctmNg" type="2003" element="_kCGsEPJ0EfG5Ur8rWctmNg">
           <children xmi:type="notation:Node" xmi:id="_kCsh8_J0EfG5Ur8rWctmNg" type="5007"/>
@@ -39495,17 +39495,17 @@
         </edges>
         <edges xmi:type="notation:Edge" xmi:id="_iFHa9vJ0EfG5Ur8rWctmNg" type="4001" element="_iE1HEPJ0EfG5Ur8rWctmNg" source="_c-jw0PJ0EfG5Ur8rWctmNg" target="_iFGz4PJ0EfG5Ur8rWctmNg">
           <children xmi:type="notation:Node" xmi:id="_iFICAPJ0EfG5Ur8rWctmNg" type="6001">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_iFICAfJ0EfG5Ur8rWctmNg" x="-6" y="2"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_iFICAfJ0EfG5Ur8rWctmNg" x="-4" y="4"/>
           </children>
           <children xmi:type="notation:Node" xmi:id="_iFICAvJ0EfG5Ur8rWctmNg" type="6002">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_iFICA_J0EfG5Ur8rWctmNg" x="9" y="2"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_iFICA_J0EfG5Ur8rWctmNg" x="7" y="5"/>
           </children>
           <children xmi:type="notation:Node" xmi:id="_iFICBPJ0EfG5Ur8rWctmNg" type="6003">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_iFICBfJ0EfG5Ur8rWctmNg" x="8" y="1"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_iFICBfJ0EfG5Ur8rWctmNg" x="7" y="4"/>
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_iFHa9_J0EfG5Ur8rWctmNg" jumpLinkStatus="Above" jumpLinkType="Tunnel"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_iFHa-PJ0EfG5Ur8rWctmNg" fontColor="7227762" fontName="Segoe UI" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_iFHa-fJ0EfG5Ur8rWctmNg" points="[-80, -12, 261, 38]$[-232, -35, 109, 15]"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_iFHa-fJ0EfG5Ur8rWctmNg" points="[-80, 5, 211, -15]$[-182, 12, 109, -8]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_iFICBvJ0EfG5Ur8rWctmNg" id="(0.5,0.5)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_iFICB_J0EfG5Ur8rWctmNg" id="(0.5,0.5)"/>
         </edges>
