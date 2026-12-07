@@ -94,7 +94,7 @@
         <ownedRequirements xsi:type="Requirements:Requirement" id="728ed50f-4b50-4430-8c17-7351c43d74c8"
             ReqIFDescription="Rationale: energy use scales with how often and how long the equipment is kept ready. Capabilities (NOTE-0002): 6, 8. Verification: Test (proposed category). Evidence: I. Draft: NOTE-0004 revision 2."
             ReqIFLongName="Energy per serving and idle energy per day" ReqIFName="UR-G-05"
-            ReqIFPrefix="UR-G-05" ReqIFText="Electrical energy per serving from a ready state shall not exceed TBD watt-hours, and idle energy per day shall not exceed TBD watt-hours."/>
+            ReqIFPrefix="UR-G-05" ReqIFText="Electrical energy per serving from a ready state shall not exceed 30 watt-hours, and idle energy per day shall not exceed 30 watt-hours."/>
         <ownedRequirements xsi:type="Requirements:Requirement" id="88b90f2f-0f33-4841-beae-3f839583471a"
             ReqIFDescription="Rationale: maintenance and set-up can use water in addition to the beverage. Capabilities (NOTE-0002): 6, 7, 10. Verification: Test (proposed category). Evidence: I. Draft: NOTE-0004 revision 2."
             ReqIFLongName="Water use per serving beyond the beverage" ReqIFName="UR-G-06"
@@ -1170,11 +1170,17 @@
         <ownedRequirements xsi:type="Requirements:Requirement" id="0dc9a720-424a-4582-8480-923692f1faf3"
             ReqIFDescription="Refines: UR-G-05. Scenario QAS-10 Energy, chain Prepare a Serving of Coffee. Property: threshold_wh_per_serving = 30, goal_wh_per_serving = 22. Verification (proposed): metered energy over a series of servings from ready, divided by the number of servings. Value basis: heating 237 mL by 70 K needs about 19 Wh in theory, so 30 Wh allows for about 65 percent overall efficiency. Calculated, not taken from a published figure. Draft."
             ReqIFLongName="Energy per serving from a ready state" ReqIFName="CR-10-A"
-            ReqIFPrefix="CR-10-A" ReqIFText="Upon a serving request when the system is ready, the system shall use no more than 30 Wh of electrical energy for a serving of 237 mL, measured with inlet water at 20 °C and averaged over consecutive servings."/>
+            ReqIFPrefix="CR-10-A" ReqIFText="Upon a serving request when the system is ready, the system shall use no more than 30 Wh of electrical energy for a serving of 237 mL, measured with inlet water at 20 °C and averaged over consecutive servings.">
+          <ownedRelations xsi:type="Requirements:InternalRelation" id="7198cbc5-a8a6-4600-8607-0c613f97765e"
+              target="#728ed50f-4b50-4430-8c17-7351c43d74c8" source="#0dc9a720-424a-4582-8480-923692f1faf3"/>
+        </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="f9bde475-80d5-4d38-8a36-d758b0ff9ceb"
             ReqIFDescription="Refines: UR-G-05. Scenario QAS-10 Energy, chain Prepare a Serving of Coffee (with Return to Readiness After Idle for the wake-up). Property: threshold_idle_wh_per_day = 30, goal_idle_wh_per_day = 10. Verification (proposed): metered energy over 24 hours with no servings, after any energy-saving mode has engaged. Value basis: about 1.25 W average; published household figures for idle and standby power vary widely (about 1 to 10 W) and come from non-authoritative sources, so this value is a proposal. Draft."
             ReqIFLongName="Idle energy per day" ReqIFName="CR-10-B" ReqIFPrefix="CR-10-B"
-            ReqIFText="While idle with no servings requested, the system shall use no more than 30 Wh of electrical energy per day."/>
+            ReqIFText="While idle with no servings requested, the system shall use no more than 30 Wh of electrical energy per day.">
+          <ownedRelations xsi:type="Requirements:InternalRelation" id="1615ba85-1b2d-4700-a32d-ea76583eee3e"
+              target="#728ed50f-4b50-4430-8c17-7351c43d74c8" source="#f9bde475-80d5-4d38-8a36-d758b0ff9ceb"/>
+        </ownedRequirements>
       </ownedExtensions>
       <ownedFunctionPkg xsi:type="org.polarsys.capella.core.data.ctx:SystemFunctionPkg"
           id="5b14bee8-7cbe-4bef-9590-72cdf36ca901" name="System Functions">
