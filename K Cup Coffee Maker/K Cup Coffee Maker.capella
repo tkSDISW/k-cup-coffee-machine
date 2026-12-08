@@ -1859,7 +1859,12 @@
                 id="b8b4de30-8a07-418b-b411-669f0c8089e7" involved="#30928638-17d1-4c54-831d-ea2a425a1a27"/>
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
                 id="a8bd3b0c-19c3-4909-934c-6cc3d5e8019a" involved="#fdbd6b2f-b0c7-4407-8f5f-426154c3cf7c"
-                source="#b8b4de30-8a07-418b-b411-669f0c8089e7" target="#4495d6c4-b9e1-4154-965d-9199870817c6"/>
+                source="#b8b4de30-8a07-418b-b411-669f0c8089e7" target="#5bf8c901-c3bd-4d0b-bdab-f2cfb1f341bd"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="5bf8c901-c3bd-4d0b-bdab-f2cfb1f341bd" involved="#c1888128-0992-4d7b-83c9-c0223de321b7"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="979e6627-a37b-4cf4-ae89-66d69760fe65" involved="#b9627a9c-5d25-4ec4-acdb-351f5d4237af"
+                source="#5bf8c901-c3bd-4d0b-bdab-f2cfb1f341bd" target="#4495d6c4-b9e1-4154-965d-9199870817c6"/>
             <ownedFunctionalChainRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainRealization"
                 id="44f3bfa7-cc80-46a2-bc3c-2512173c4f2f" targetElement="#748d2267-a862-4c05-a46d-58648fb073e5"
                 sourceElement="#f7a1b358-63c3-4958-bba8-dda5a272be39"/>
@@ -2030,8 +2035,6 @@
               description="The drinker looks at what the equipment indicates about its state. Supports: Make the equipment ready for use; Keep the equipment supplied with water. Draft: NOTE-0007.">
             <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
                 id="f55ca773-cc86-4f6f-9ea6-f88db653b592" name="inEquipment status"/>
-            <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
-                id="342f977c-6f39-4a25-b7a6-a7b4c0a96240" name="inEquipment status"/>
             <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
                 id="0bbda196-7f39-4874-8fdd-da2780fe3898" name="outEquipment status"/>
             <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
@@ -2145,6 +2148,8 @@
               description="The equipment shows its state to the drinker. Supports: Make the equipment ready for use; Keep the equipment supplied with water. Draft: NOTE-0007.">
             <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
                 id="4a32e582-9580-4e30-958b-6239f335377d" name="inEquipment status"/>
+            <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
+                id="342f977c-6f39-4a25-b7a6-a7b4c0a96240" name="inEquipment status"/>
             <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
                 id="be9778d6-f520-4361-8d3b-65b3cfee22cb" name="outEquipment status"/>
             <ownedFunctionRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionRealization"
@@ -2569,9 +2574,9 @@
               target="#e2f0ed15-b440-4ed4-9934-4db641fd34e7" source="#a15df200-9fc2-4e80-a2ad-5d496516a6bc"
               exchangedItems="#0c3b13e8-f03d-4176-8c5b-6af1024d52d2"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="9a2fdec3-122b-45fb-83cb-630b57101493" name="Water" target="#49502be5-0549-4bb8-89db-acd8174e4ccc"
-              source="#493ac021-b51a-4d62-9202-3d433b37dc43" exchangedItems="#0f9acb52-203f-4322-a968-e85ec8e9dd95"
-              description="PR7. The fresh water for the rinse comes from the water supply. Draft: DEC-0030."/>
+              id="9a2fdec3-122b-45fb-83cb-630b57101493" name="Water" description="PR7. The fresh water for the rinse comes from the water supply. Draft: DEC-0030."
+              target="#49502be5-0549-4bb8-89db-acd8174e4ccc" source="#493ac021-b51a-4d62-9202-3d433b37dc43"
+              exchangedItems="#0f9acb52-203f-4322-a968-e85ec8e9dd95"/>
         </ownedSystemFunctions>
       </ownedFunctionPkg>
       <ownedAbstractCapabilityPkg xsi:type="org.polarsys.capella.core.data.ctx:CapabilityPkg"
@@ -2979,12 +2984,11 @@
           id="65cce81c-26a3-4083-9f82-32d2e5176a43" name="Interfaces"/>
       <ownedDataPkg xsi:type="org.polarsys.capella.core.data.information:DataPkg"
           id="f59e22eb-7b71-4664-b292-6a10f0ac315a" name="Data">
-        <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
-            id="87bd1024-9940-4331-bb86-9e703838ee95" description="The drinker&amp;#x27;s instruction to start the descaling procedure, with the descaling liquid added to the water supply. Water used by the procedure is measured under Water (UR-G-06, QAS-11). Draft: DEC-0030."
-            name="Descaling request"/>
         <ownedTraces xsi:type="org.polarsys.capella.core.data.capellacommon:TransfoLink"
             id="c9ee2e08-9333-4ab6-959f-a68c0eca1633" targetElement="#8dc8c796-8579-45db-8196-6ae58a39c600"
             sourceElement="#f59e22eb-7b71-4664-b292-6a10f0ac315a"/>
+        <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
+            id="87bd1024-9940-4331-bb86-9e703838ee95" name="Descaling request" description="The drinker&amp;#x27;s instruction to start the descaling procedure, with the descaling liquid added to the water supply. Water used by the procedure is measured under Water (UR-G-06, QAS-11). Draft: DEC-0030."/>
         <ownedDataPkgs xsi:type="org.polarsys.capella.core.data.information:DataPkg"
             id="4e9cb1eb-3338-4360-81a3-1e099e552fc2" name="Predefined Types">
           <ownedDataTypes xsi:type="org.polarsys.capella.core.data.information.datatype:BooleanType"
