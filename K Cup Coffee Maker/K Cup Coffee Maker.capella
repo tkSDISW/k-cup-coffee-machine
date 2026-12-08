@@ -2560,9 +2560,9 @@
               target="#03ce106f-25cc-414b-af1e-e3678967b6ec" source="#b5770418-0933-4390-bd4e-b6b8ddad8ad3"
               exchangedItems="#87bd1024-9940-4331-bb86-9e703838ee95"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="c5e8f83d-f9d4-4d5a-8f11-2748d9a4f0dd" name="Water" description="PR7. Descaling is followed by rinsing with fresh water. Draft: DEC-0030."
+              id="c5e8f83d-f9d4-4d5a-8f11-2748d9a4f0dd" name="Descale Complete" description="PR7. Descaling is followed by rinsing with fresh water. Draft: DEC-0030."
               target="#24a9b814-4420-49e9-a0a8-1ecc91cb11dd" source="#a01ceb4e-73c2-4760-9072-2a9db48864bb"
-              exchangedItems="#0f9acb52-203f-4322-a968-e85ec8e9dd95"/>
+              exchangedItems="#c267da67-d544-454e-8bb6-48e053a9b1ae"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
               id="f43f5851-61be-4c91-a285-828c2d0ee4c3" name="Used cleaning liquid"
               description="PR7. The liquid left after descaling goes to waste handling. Draft: DEC-0030."
@@ -2989,6 +2989,8 @@
             sourceElement="#f59e22eb-7b71-4664-b292-6a10f0ac315a"/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
             id="87bd1024-9940-4331-bb86-9e703838ee95" name="Descaling request" description="The drinker&amp;#x27;s instruction to start the descaling procedure, with the descaling liquid added to the water supply. Water used by the procedure is measured under Water (UR-G-06, QAS-11). Draft: DEC-0030."/>
+        <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
+            id="c267da67-d544-454e-8bb6-48e053a9b1ae" name="Descale Complete"/>
         <ownedDataPkgs xsi:type="org.polarsys.capella.core.data.information:DataPkg"
             id="4e9cb1eb-3338-4360-81a3-1e099e552fc2" name="Predefined Types">
           <ownedDataTypes xsi:type="org.polarsys.capella.core.data.information.datatype:BooleanType"
