@@ -2975,6 +2975,9 @@
           id="65cce81c-26a3-4083-9f82-32d2e5176a43" name="Interfaces"/>
       <ownedDataPkg xsi:type="org.polarsys.capella.core.data.information:DataPkg"
           id="f59e22eb-7b71-4664-b292-6a10f0ac315a" name="Data">
+        <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
+            id="87bd1024-9940-4331-bb86-9e703838ee95" description="The drinker&amp;#x27;s instruction to start the descaling procedure, with the descaling liquid added to the water supply. Water used by the procedure is measured under Water (UR-G-06, QAS-11). Draft: DEC-0030."
+            name="Descaling request"/>
         <ownedTraces xsi:type="org.polarsys.capella.core.data.capellacommon:TransfoLink"
             id="c9ee2e08-9333-4ab6-959f-a68c0eca1633" targetElement="#8dc8c796-8579-45db-8196-6ae58a39c600"
             sourceElement="#f59e22eb-7b71-4664-b292-6a10f0ac315a"/>
