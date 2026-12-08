@@ -2236,6 +2236,15 @@
                 id="1d2dea43-80ab-4260-912d-4adb8f5143b4" targetElement="#b788c035-ac84-4115-9e6d-53c2505d9dea"
                 sourceElement="#f68f9e50-249e-4400-9a5b-55ed611a0c39"/>
           </ownedFunctions>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.ctx:SystemFunction"
+              id="30928638-17d1-4c54-831d-ea2a425a1a27" description="The equipment tells the drinker that descaling is due, based on how much it has been used. Supports: Keep the equipment clean and performing. Draft: DEC-0029."
+              name="Report need for descaling"/>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.ctx:SystemFunction"
+              id="b2dcc85a-ded3-474e-807e-9696baf5ec6c" description="When the drinker starts the procedure, the equipment runs a descaling liquid through its water path to dissolve mineral build-up. Supports: Keep the equipment clean and performing. Draft: DEC-0029."
+              name="Descale the water path"/>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.ctx:SystemFunction"
+              id="c50320ef-3516-4b26-85d9-6654d97b0c1b" description="After descaling, the equipment runs fresh water through its water path to clear the descaling liquid. Water used here counts toward water use beyond the beverage (UR-G-06, QAS-11). Supports: Keep the equipment clean and performing. Draft: DEC-0029."
+              name="Rinse the water path"/>
           <ownedFunctionRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionRealization"
               id="b7737f75-cc89-4837-8d73-b071a6aa04fe" targetElement="#e390c4f0-b08f-4c51-92f6-1a0af895226e"
               sourceElement="#950b8159-07db-4469-a918-9840fdd38384"/>
