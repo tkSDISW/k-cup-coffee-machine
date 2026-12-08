@@ -2552,7 +2552,8 @@
               exchangedItems="#88002060-fd8d-44e5-a32b-1691d5d21fac"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
               id="b951fc9e-8b3a-4718-b1a0-9b0a47a58f1c" name="Descaling request" description="PR7. The drinker starts the descaling procedure. Draft: DEC-0030."
-              target="#03ce106f-25cc-414b-af1e-e3678967b6ec" source="#b5770418-0933-4390-bd4e-b6b8ddad8ad3"/>
+              target="#03ce106f-25cc-414b-af1e-e3678967b6ec" source="#b5770418-0933-4390-bd4e-b6b8ddad8ad3"
+              exchangedItems="#87bd1024-9940-4331-bb86-9e703838ee95"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
               id="c5e8f83d-f9d4-4d5a-8f11-2748d9a4f0dd" name="Water" description="PR7. Descaling is followed by rinsing with fresh water. Draft: DEC-0030."
               target="#24a9b814-4420-49e9-a0a8-1ecc91cb11dd" source="#a01ceb4e-73c2-4760-9072-2a9db48864bb"
