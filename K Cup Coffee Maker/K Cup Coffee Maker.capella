@@ -3105,6 +3105,15 @@
           <ownedComponentRealizations xsi:type="org.polarsys.capella.core.data.cs:ComponentRealization"
               id="e32c2853-6bb3-4e85-bca5-be344150e25e" targetElement="#65342e93-d242-4b83-8a78-cffa08d58b16"
               sourceElement="#f6ba6adf-2d63-4eda-89aa-30b51365a9b3"/>
+          <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
+              id="118b70d6-ed78-404c-a342-4191e0fad6bc" targetElement="#30928638-17d1-4c54-831d-ea2a425a1a27"
+              sourceElement="#f6ba6adf-2d63-4eda-89aa-30b51365a9b3"/>
+          <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
+              id="dbb6641e-32c4-48b0-98c5-4618995edb1b" targetElement="#b2dcc85a-ded3-474e-807e-9696baf5ec6c"
+              sourceElement="#f6ba6adf-2d63-4eda-89aa-30b51365a9b3"/>
+          <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
+              id="e92483d4-5f8f-4ac8-936b-3c906025f8df" targetElement="#c50320ef-3516-4b26-85d9-6654d97b0c1b"
+              sourceElement="#f6ba6adf-2d63-4eda-89aa-30b51365a9b3"/>
         </ownedSystemComponents>
         <ownedSystemComponents xsi:type="org.polarsys.capella.core.data.ctx:SystemComponent"
             id="48cec2d7-a992-4ee4-b460-0d5af5d65ac0" name="Coffee Drinker" description="External actor. The person who wants a cup of coffee and carries out the everyday steps: choosing a serving, loading supplies, adding water, collecting the coffee, handling what is discarded, and routine cleaning."
