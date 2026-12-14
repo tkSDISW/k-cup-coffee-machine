@@ -5677,6 +5677,38 @@
       </ownedDataPkg>
       <ownedLogicalComponentPkg xsi:type="org.polarsys.capella.core.data.la:LogicalComponentPkg"
           id="a4ffd926-9e63-41ed-9a50-3b910c2a536e" name="Structure">
+        <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+            id="c65a1e38-6987-4563-8cca-24be6a1c91d2" description="The drinker&amp;#x27;s request for a serving passes to the operator interface. Carries the functional exchange Prepare a serving of coffee. Draft: DEC-0035."
+            kind="FLOW" name="H Serving request" source="#325902fc-2f96-4675-8952-8c66b45459db"
+            target="#26a492ea-d06f-428c-ac13-747bf8471f7b"/>
+        <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+            id="52bb25a9-d067-43bb-973f-fbb8f39bffdc" description="The equipment&amp;#x27;s status is shown by the operator interface to the drinker. Carries the functional exchange Equipment status. Draft: DEC-0035."
+            kind="FLOW" name="H Equipment status" source="#fb4108f9-b6bc-4f54-a79b-34600662daac"
+            target="#b4eb13dc-f203-4c31-b270-1df685506141"/>
+        <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+            id="e7760f85-9c00-41df-9a98-0cdbdd171427" description="The drinker&amp;#x27;s instruction to start descaling passes to the delivery of water. Carries the functional exchange Descaling request. Draft: DEC-0035."
+            kind="FLOW" name="H Descaling request" source="#3919950d-dcf8-43b3-afba-f809bdcdb45f"
+            target="#58545d63-5a1a-4ee6-81f7-9099dffbd4a0"/>
+        <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+            id="f0f7c2b6-61c1-431e-8be3-f6e5e9cc49f7" description="The drinker loads coffee supplies into the supply holder. Carries the functional exchange Coffee supplies. Draft: DEC-0035."
+            kind="FLOW" name="H Coffee supplies" source="#feba4317-86c9-458b-aa67-a8972598a991"
+            target="#576ff1a3-617b-4526-aa13-1a677616b48b"/>
+        <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+            id="9e87860d-1ccc-4485-ac4f-2c96d9074c8d" description="The used coffee remains and packaging are removed from the supply holder by the drinker. Carries the functional exchange Used coffee remains and packaging. Draft: DEC-0035."
+            kind="FLOW" name="H Used coffee remains and packaging" source="#27155c68-fd4d-412d-a784-cda59d88585a"
+            target="#797dd62c-bf9b-45ff-ba86-eb1eb1c9c4ae"/>
+        <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+            id="eb1474fd-3e76-4cbc-bce0-42264c35e40b" description="The served coffee is delivered from the serving station to the drinker. Carries the functional exchange Served coffee. Draft: DEC-0035."
+            kind="FLOW" name="H Served coffee" source="#5b209f33-1420-46c7-8cad-7361179702af"
+            target="#226891f6-91eb-4ee1-b079-b02c42ffd11a"/>
+        <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+            id="fb351341-fb39-4ab0-824a-f42d8c75dece" description="What the serving station captured is cleared by the drinker. Carries the functional exchange Spills and drips. Draft: DEC-0035."
+            kind="FLOW" name="H Spills and drips" source="#3be276f7-6d1b-4b25-97ce-3d43f10461df"
+            target="#902898ba-4797-4377-861e-53b5dd93a4a4"/>
+        <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+            id="f3811869-a7d4-4357-bf14-df7950674b95" description="The drinker&amp;#x27;s actions reach the enclosure and safety guarding, which protect against hot, sharp and live parts. Carries the three functional exchanges User action. Draft: DEC-0035."
+            kind="FLOW" name="H User action" source="#4d37c9ad-8fa3-4a4b-8029-f4a7f8dfdddd"
+            target="#51a65115-d642-46ab-8e90-4a0be79b0fd5"/>
         <ownedTraces xsi:type="org.polarsys.capella.core.data.capellacommon:TransfoLink"
             id="aa3df0c6-1ec7-4d01-bfe9-12065d3c0200" targetElement="#9f1b6257-c342-4e1c-80e8-0e916d9d4ad2"
             sourceElement="#17e19b07-b813-478a-a0f5-bad37216fc1e"/>
