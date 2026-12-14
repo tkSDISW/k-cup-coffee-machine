@@ -3404,9 +3404,6 @@
               id="91e688b1-8f83-4aac-8a35-5b3ade960ae3" targetElement="#2fc6fbe1-fc55-4b60-a5e1-b60baf6cc4c6"
               sourceElement="#767f774f-e200-4abb-8ff6-ce3c63b41b64"/>
           <ownedTraces xsi:type="org.polarsys.capella.core.data.capellacommon:TransfoLink"
-              id="4a3e2659-a03c-4690-915a-1c63079d1fbb" targetElement="#ef701289-59e1-45b7-8be4-2a5b083a3470"
-              sourceElement="#1ff548a8-bd02-4327-a4ee-2991691ab4eb"/>
-          <ownedTraces xsi:type="org.polarsys.capella.core.data.capellacommon:TransfoLink"
               id="85deb2a1-bd2d-46af-9cae-b6612de08170" targetElement="#2936c1ed-2382-46fb-a9a9-124ef1338f84"
               sourceElement="#9b28c39b-b5eb-4ced-9849-f0f3aa97fea0"/>
           <ownedTraces xsi:type="org.polarsys.capella.core.data.capellacommon:TransfoLink"
@@ -3879,21 +3876,19 @@
                 id="22695333-d78b-4981-8b51-8209161c13a5" involved="#bca21206-51f9-493d-abb0-1957e4e6f9ad"/>
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
                 id="7d24944c-9b7f-4845-8b01-4ecdfd01667a" involved="#9c74b213-719d-4645-9aa3-479552bc34d7"/>
-            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
-                id="1ff548a8-bd02-4327-a4ee-2991691ab4eb" involved="#81986189-8d78-4c2e-8018-252b2ee8686d"/>
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
                 id="9b28c39b-b5eb-4ced-9849-f0f3aa97fea0" involved="#c9697585-8672-43e7-94ff-aa45644323d7"
-                source="#22695333-d78b-4981-8b51-8209161c13a5" target="#1ff548a8-bd02-4327-a4ee-2991691ab4eb"/>
+                source="#22695333-d78b-4981-8b51-8209161c13a5" target="#d1250d41-4b03-49a7-a88d-9f474dcfa308"/>
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
                 id="3b21ab4e-4d70-4c79-aa52-831134d2393f" involved="#adb20aa6-108c-4a9b-9fcb-58ae776b944e"/>
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
                 id="af270f45-6dc0-4dc6-9c79-4d474cf1a8a7" involved="#b89caf15-2612-4f8b-9310-42bfa563d5e8"
-                source="#3b21ab4e-4d70-4c79-aa52-831134d2393f" target="#1ff548a8-bd02-4327-a4ee-2991691ab4eb"/>
+                source="#3b21ab4e-4d70-4c79-aa52-831134d2393f" target="#76435a5a-f340-437d-a9ac-6bb9bb4c92e6"/>
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
                 id="dc33f109-1793-4bb9-aafb-2a86fbf50bf7" involved="#aa87f1a6-f213-4980-a203-b3f1511c1b4f"/>
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
                 id="aeae25e5-7d0d-4fc6-b304-b1b252e793e3" involved="#5da91ce2-6e7f-4298-8b61-9af3b69bc24f"
-                source="#1ff548a8-bd02-4327-a4ee-2991691ab4eb" target="#dc33f109-1793-4bb9-aafb-2a86fbf50bf7"/>
+                source="#76435a5a-f340-437d-a9ac-6bb9bb4c92e6" target="#dc33f109-1793-4bb9-aafb-2a86fbf50bf7"/>
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
                 id="2daf23c8-664e-4bf4-8ce5-a24a34d24a39" involved="#90d06f91-9250-4cf9-ab4c-40138dab3bba"/>
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
@@ -3909,6 +3904,13 @@
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
                 id="49c05802-b4cb-447d-8045-30eb55e22412" involved="#0e0cc586-4a32-498c-9a2b-7891bf02bdb7"
                 source="#beb1cebf-dedf-4507-973a-c11e61f0e42f" target="#e69ccbd7-8d8d-44a2-b6b9-78a6ea64b72f"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="76435a5a-f340-437d-a9ac-6bb9bb4c92e6" involved="#9f989698-a499-4fd6-972f-02fbf6486c9d"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="d1250d41-4b03-49a7-a88d-9f474dcfa308" involved="#86c83680-68b9-4327-86b7-6f66ce39b505"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="68256f1f-bbde-4be7-aba3-da03a5d8b437" involved="#1f2ebf08-30d2-4d92-bc25-ba76c1f4e061"
+                source="#d1250d41-4b03-49a7-a88d-9f474dcfa308" target="#76435a5a-f340-437d-a9ac-6bb9bb4c92e6"/>
             <ownedFunctionalChainRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainRealization"
                 id="065bc62f-810c-434f-b839-f733904349f8" targetElement="#f1eba548-68aa-40c1-a2b5-e0d454bdb04c"
                 sourceElement="#72547783-3617-4356-a8bc-0a32d641db9e"/>
@@ -4722,38 +4724,47 @@
               id="81986189-8d78-4c2e-8018-252b2ee8686d" name="Prepare the serving"
               description="The equipment prepares the serving from the coffee supplies, to the selected amount and strength, as requested. The conditioned water goes on to the delivery step. Supports: Prepare a serving of hot coffee on demand; Tailor the serving to the occasion. Draft: NOTE-0007, updated to match the engineer&amp;#x27;s process changes (DEC-0017).">
             <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
-                id="86c83680-68b9-4327-86b7-6f66ce39b505" description="The equipment meters the conditioned water and moves it to the point where it meets the coffee supply. Part of Prepare the serving. Draft: DEC-0029."
-                name="Move water to the brew"/>
+                id="86c83680-68b9-4327-86b7-6f66ce39b505" name="Move water to the brew"
+                description="The equipment meters the conditioned water and moves it to the point where it meets the coffee supply. Part of Prepare the serving. Draft: DEC-0029.">
+              <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
+                  id="6edfa1d8-06b2-4467-94e2-6983cd1ac376" name="inServing request">
+                <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
+                    id="7b4dc528-6a8c-4778-a29d-42eb7efbb4d7" targetElement="#7649930c-a71b-4100-b1e8-3acf9871b373"
+                    sourceElement="#6edfa1d8-06b2-4467-94e2-6983cd1ac376"/>
+              </inputs>
+              <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
+                  id="740e64fe-0e70-4055-bffe-f110df516d8e" name="FOP 1"/>
+            </ownedFunctions>
             <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
-                id="9f989698-a499-4fd6-972f-02fbf6486c9d" description="The equipment brings the water and the coffee supply together to make the prepared coffee, to the selected amount and strength. Part of Prepare the serving. Draft: DEC-0029."
-                name="Extract coffee from the supply"/>
-            <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
-                id="6edfa1d8-06b2-4467-94e2-6983cd1ac376" name="inServing request">
-              <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
-                  id="7b4dc528-6a8c-4778-a29d-42eb7efbb4d7" targetElement="#7649930c-a71b-4100-b1e8-3acf9871b373"
-                  sourceElement="#6edfa1d8-06b2-4467-94e2-6983cd1ac376"/>
-            </inputs>
-            <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
-                id="4cbd3a53-35b7-4257-b245-609f025375cb" name="inCoffee supplies">
-              <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
-                  id="ac612dca-21ba-4312-b024-9b7df0eb5738" targetElement="#008e7112-449a-4a0d-8591-7d7e21bd96d6"
-                  sourceElement="#4cbd3a53-35b7-4257-b245-609f025375cb"/>
-            </inputs>
-            <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
-                id="6e2d0f6b-926c-43a4-a7c0-5fa3308f99af" name="outPrepared coffee">
-              <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
-                  id="41c83e3b-7d13-4663-bd4a-2b6f3e1fac97" targetElement="#ba784fa4-8fc4-4465-8d60-797109a4132a"
-                  sourceElement="#6e2d0f6b-926c-43a4-a7c0-5fa3308f99af"/>
-            </outputs>
-            <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
-                id="f1e1ac53-7642-47ae-9695-fbdacbab942f" name="outUsed coffee remains and packaging">
-              <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
-                  id="fb441f7a-3286-449f-bdf6-7e459bb15e3c" targetElement="#e9e7547f-d4ad-4e06-92fe-e2b2df591cf5"
-                  sourceElement="#f1e1ac53-7642-47ae-9695-fbdacbab942f"/>
-            </outputs>
+                id="9f989698-a499-4fd6-972f-02fbf6486c9d" name="Extract coffee from the supply"
+                description="The equipment brings the water and the coffee supply together to make the prepared coffee, to the selected amount and strength. Part of Prepare the serving. Draft: DEC-0029.">
+              <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
+                  id="4cbd3a53-35b7-4257-b245-609f025375cb" name="inCoffee supplies">
+                <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
+                    id="ac612dca-21ba-4312-b024-9b7df0eb5738" targetElement="#008e7112-449a-4a0d-8591-7d7e21bd96d6"
+                    sourceElement="#4cbd3a53-35b7-4257-b245-609f025375cb"/>
+              </inputs>
+              <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
+                  id="0f4204f6-ddf3-4d9f-8c25-5e7811e917f4" name="FIP 2"/>
+              <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
+                  id="f1e1ac53-7642-47ae-9695-fbdacbab942f" name="outUsed coffee remains and packaging">
+                <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
+                    id="fb441f7a-3286-449f-bdf6-7e459bb15e3c" targetElement="#e9e7547f-d4ad-4e06-92fe-e2b2df591cf5"
+                    sourceElement="#f1e1ac53-7642-47ae-9695-fbdacbab942f"/>
+              </outputs>
+              <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
+                  id="6e2d0f6b-926c-43a4-a7c0-5fa3308f99af" name="outPrepared coffee">
+                <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
+                    id="41c83e3b-7d13-4663-bd4a-2b6f3e1fac97" targetElement="#ba784fa4-8fc4-4465-8d60-797109a4132a"
+                    sourceElement="#6e2d0f6b-926c-43a4-a7c0-5fa3308f99af"/>
+              </outputs>
+            </ownedFunctions>
             <ownedFunctionRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionRealization"
                 id="3fcdbff4-d810-48f4-8ffb-e66ebc967f95" targetElement="#4d4c236a-a1cd-4c9c-91be-da096f907aef"
                 sourceElement="#81986189-8d78-4c2e-8018-252b2ee8686d"/>
+            <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
+                id="1f2ebf08-30d2-4d92-bc25-ba76c1f4e061" name="Hat Water" target="#0f4204f6-ddf3-4d9f-8c25-5e7811e917f4"
+                source="#740e64fe-0e70-4055-bffe-f110df516d8e" exchangedItems="#0f9acb52-203f-4322-a968-e85ec8e9dd95"/>
           </ownedFunctions>
           <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
               id="aa87f1a6-f213-4980-a203-b3f1511c1b4f" name="Deliver the served coffee"
@@ -5560,76 +5571,6 @@
             name="Utilities Supply" abstractType="#6adb67c2-1492-4bd6-a680-08dfffeadbb8"/>
         <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
             id="f4c1abd6-2498-43aa-bab7-0ab4cac7208d" name="Logical System">
-          <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
-              id="4b927959-bd5a-4792-9f31-cdfa3233353d" description="Takes the drinker&amp;#x27;s selections and shows the equipment&amp;#x27;s status. Draft: DEC-0029."
-              name="Operator Interface">
-            <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
-                id="fa7d1161-27d8-4624-adc5-6f8edd170968" targetElement="#bca21206-51f9-493d-abb0-1957e4e6f9ad"
-                sourceElement="#4b927959-bd5a-4792-9f31-cdfa3233353d"/>
-            <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
-                id="9c7782f8-db96-4d44-bb0c-d471cc95dc5f" targetElement="#929894fa-0639-4fab-bc7c-714c390c9076"
-                sourceElement="#4b927959-bd5a-4792-9f31-cdfa3233353d"/>
-          </ownedLogicalComponents>
-          <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
-              id="22999211-8093-4f8c-8937-45967913fd18" description="Sequences a serving and manages readiness and idle. Draft: DEC-0029."
-              name="Brew Controller">
-            <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
-                id="35d8a37f-4e82-4ad8-964c-3616f31be420" targetElement="#06b8fad0-4be4-43a7-a2bd-1aa5979341a5"
-                sourceElement="#22999211-8093-4f8c-8937-45967913fd18"/>
-            <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
-                id="5d7b43b8-4edb-4718-8e56-810abf9a9c5c" targetElement="#0c67ad3d-7a81-4a48-a5e5-223e8b89e5af"
-                sourceElement="#22999211-8093-4f8c-8937-45967913fd18"/>
-          </ownedLogicalComponents>
-          <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
-              id="f6bbfe7d-ad11-43e8-ac8a-e2eb80c4febc" description="Takes in utility power, distributes it and handles standby. Draft: DEC-0029."
-              name="Power Management">
-            <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
-                id="d0acdda1-e644-4126-967f-0e02e7293ec1" targetElement="#25f1a606-c22f-4299-b67a-12aa601b75c4"
-                sourceElement="#f6bbfe7d-ad11-43e8-ac8a-e2eb80c4febc"/>
-          </ownedLogicalComponents>
-          <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
-              id="a515d1e5-1609-45d9-b135-e8c443dee0fe" description="Holds the water supply and senses its level. Draft: DEC-0029."
-              name="Water Reservoir"/>
-          <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
-              id="3dd80483-99dc-4e13-9f6c-ee18756c24cc" description="Heats the water to brewing temperature and senses its temperature. Draft: DEC-0029."
-              name="Water Heater">
-            <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
-                id="eeb5c75c-c990-43fb-95ee-bfbc198718d9" targetElement="#338628b5-3e8b-4c7c-8fc4-c6a78cdd18a2"
-                sourceElement="#3dd80483-99dc-4e13-9f6c-ee18756c24cc"/>
-          </ownedLogicalComponents>
-          <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
-              id="cb286645-65ea-42f8-87db-106818a19f67" description="Meters and moves water to the brewing point, and through the water path for descaling and rinsing. Draft: DEC-0029."
-              name="Water Delivery">
-            <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
-                id="e4f859fb-bb84-4761-b830-e0adcb472488" targetElement="#86c83680-68b9-4327-86b7-6f66ce39b505"
-                sourceElement="#cb286645-65ea-42f8-87db-106818a19f67"/>
-            <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
-                id="9018dd59-6067-4127-b5fd-4b4fb7db2bd3" targetElement="#a6b0a61d-67ce-40f0-a354-c967344beb9c"
-                sourceElement="#cb286645-65ea-42f8-87db-106818a19f67"/>
-            <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
-                id="e98f39c5-1cc0-42d1-8d38-8434b47bbf79" targetElement="#471be304-7034-4a72-8561-66c7b52b4300"
-                sourceElement="#cb286645-65ea-42f8-87db-106818a19f67"/>
-          </ownedLogicalComponents>
-          <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
-              id="a2b91ac2-5745-4729-a2eb-7f66229d5ecb" description="Holds, opens and contains the coffee supply during brewing, detects closure, and lets the used supply be removed. Draft: DEC-0029."
-              name="Supply Holder">
-            <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
-                id="b7bc5ee1-05d2-49a9-9013-c20ab4191948" targetElement="#9f989698-a499-4fd6-972f-02fbf6486c9d"
-                sourceElement="#a2b91ac2-5745-4729-a2eb-7f66229d5ecb"/>
-          </ownedLogicalComponents>
-          <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
-              id="8b4a013a-74cf-412a-8396-0f22800d0305" description="Outlet to the drinker&amp;#x27;s vessel, and capture of spills and drips. Draft: DEC-0029."
-              name="Serving Station">
-            <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
-                id="04bfc5bc-422e-4824-8b7e-3e2f131dd4a8" targetElement="#aa87f1a6-f213-4980-a203-b3f1511c1b4f"
-                sourceElement="#8b4a013a-74cf-412a-8396-0f22800d0305"/>
-            <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
-                id="56b91dba-69ea-42ad-95c6-f25fc8f5d5be" targetElement="#688f9adb-7946-4ae2-bd3d-49f6e92aca2b"
-                sourceElement="#8b4a013a-74cf-412a-8396-0f22800d0305"/>
-          </ownedLogicalComponents>
-          <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
-              id="7b8e593d-ead1-4796-ab89-d5afe5cda870" description="Contains hot, electrical and sharp parts and gives the user-facing structure. Draft: DEC-0029."
-              name="Enclosure and Safety Guarding"/>
           <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="8fbd45ff-3015-4e6b-977e-b7b53a4fbae7"
               name="Operator Interface" abstractType="#4b927959-bd5a-4792-9f31-cdfa3233353d"/>
           <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="30027563-20f5-441a-af30-7f00261638b6"
@@ -5651,6 +5592,69 @@
           <ownedComponentRealizations xsi:type="org.polarsys.capella.core.data.cs:ComponentRealization"
               id="85965507-1513-4cd9-9833-9cf215d63a5b" targetElement="#f6ba6adf-2d63-4eda-89aa-30b51365a9b3"
               sourceElement="#f4c1abd6-2498-43aa-bab7-0ab4cac7208d"/>
+          <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
+              id="4b927959-bd5a-4792-9f31-cdfa3233353d" name="Operator Interface"
+              description="Takes the drinker&amp;#x27;s selections and shows the equipment&amp;#x27;s status. Draft: DEC-0029.">
+            <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
+                id="fa7d1161-27d8-4624-adc5-6f8edd170968" targetElement="#bca21206-51f9-493d-abb0-1957e4e6f9ad"
+                sourceElement="#4b927959-bd5a-4792-9f31-cdfa3233353d"/>
+            <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
+                id="9c7782f8-db96-4d44-bb0c-d471cc95dc5f" targetElement="#929894fa-0639-4fab-bc7c-714c390c9076"
+                sourceElement="#4b927959-bd5a-4792-9f31-cdfa3233353d"/>
+          </ownedLogicalComponents>
+          <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
+              id="22999211-8093-4f8c-8937-45967913fd18" name="Brew Controller" description="Sequences a serving and manages readiness and idle. Draft: DEC-0029.">
+            <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
+                id="35d8a37f-4e82-4ad8-964c-3616f31be420" targetElement="#06b8fad0-4be4-43a7-a2bd-1aa5979341a5"
+                sourceElement="#22999211-8093-4f8c-8937-45967913fd18"/>
+            <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
+                id="5d7b43b8-4edb-4718-8e56-810abf9a9c5c" targetElement="#0c67ad3d-7a81-4a48-a5e5-223e8b89e5af"
+                sourceElement="#22999211-8093-4f8c-8937-45967913fd18"/>
+          </ownedLogicalComponents>
+          <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
+              id="f6bbfe7d-ad11-43e8-ac8a-e2eb80c4febc" name="Power Management" description="Takes in utility power, distributes it and handles standby. Draft: DEC-0029.">
+            <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
+                id="d0acdda1-e644-4126-967f-0e02e7293ec1" targetElement="#25f1a606-c22f-4299-b67a-12aa601b75c4"
+                sourceElement="#f6bbfe7d-ad11-43e8-ac8a-e2eb80c4febc"/>
+          </ownedLogicalComponents>
+          <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
+              id="a515d1e5-1609-45d9-b135-e8c443dee0fe" name="Water Reservoir" description="Holds the water supply and senses its level. Draft: DEC-0029."/>
+          <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
+              id="3dd80483-99dc-4e13-9f6c-ee18756c24cc" name="Water Heater" description="Heats the water to brewing temperature and senses its temperature. Draft: DEC-0029.">
+            <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
+                id="eeb5c75c-c990-43fb-95ee-bfbc198718d9" targetElement="#338628b5-3e8b-4c7c-8fc4-c6a78cdd18a2"
+                sourceElement="#3dd80483-99dc-4e13-9f6c-ee18756c24cc"/>
+          </ownedLogicalComponents>
+          <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
+              id="cb286645-65ea-42f8-87db-106818a19f67" name="Water Delivery" description="Meters and moves water to the brewing point, and through the water path for descaling and rinsing. Draft: DEC-0029.">
+            <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
+                id="e4f859fb-bb84-4761-b830-e0adcb472488" targetElement="#86c83680-68b9-4327-86b7-6f66ce39b505"
+                sourceElement="#cb286645-65ea-42f8-87db-106818a19f67"/>
+            <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
+                id="9018dd59-6067-4127-b5fd-4b4fb7db2bd3" targetElement="#a6b0a61d-67ce-40f0-a354-c967344beb9c"
+                sourceElement="#cb286645-65ea-42f8-87db-106818a19f67"/>
+            <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
+                id="e98f39c5-1cc0-42d1-8d38-8434b47bbf79" targetElement="#471be304-7034-4a72-8561-66c7b52b4300"
+                sourceElement="#cb286645-65ea-42f8-87db-106818a19f67"/>
+          </ownedLogicalComponents>
+          <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
+              id="a2b91ac2-5745-4729-a2eb-7f66229d5ecb" name="Supply Holder" description="Holds, opens and contains the coffee supply during brewing, detects closure, and lets the used supply be removed. Draft: DEC-0029.">
+            <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
+                id="b7bc5ee1-05d2-49a9-9013-c20ab4191948" targetElement="#9f989698-a499-4fd6-972f-02fbf6486c9d"
+                sourceElement="#a2b91ac2-5745-4729-a2eb-7f66229d5ecb"/>
+          </ownedLogicalComponents>
+          <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
+              id="8b4a013a-74cf-412a-8396-0f22800d0305" name="Serving Station" description="Outlet to the drinker&amp;#x27;s vessel, and capture of spills and drips. Draft: DEC-0029.">
+            <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
+                id="04bfc5bc-422e-4824-8b7e-3e2f131dd4a8" targetElement="#aa87f1a6-f213-4980-a203-b3f1511c1b4f"
+                sourceElement="#8b4a013a-74cf-412a-8396-0f22800d0305"/>
+            <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
+                id="56b91dba-69ea-42ad-95c6-f25fc8f5d5be" targetElement="#688f9adb-7946-4ae2-bd3d-49f6e92aca2b"
+                sourceElement="#8b4a013a-74cf-412a-8396-0f22800d0305"/>
+          </ownedLogicalComponents>
+          <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
+              id="7b8e593d-ead1-4796-ab89-d5afe5cda870" name="Enclosure and Safety Guarding"
+              description="Contains hot, electrical and sharp parts and gives the user-facing structure. Draft: DEC-0029."/>
         </ownedLogicalComponents>
         <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
             id="0583c8ed-0050-47aa-b8ad-81700287375c" name="Coffee Drinker" description="External actor. The person who wants a cup of coffee and carries out the everyday steps: choosing a serving, loading supplies, adding water, collecting the coffee, handling what is discarded, and routine cleaning."
