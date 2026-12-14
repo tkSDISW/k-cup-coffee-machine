@@ -5639,7 +5639,14 @@
                 sourceElement="#f6bbfe7d-ad11-43e8-ac8a-e2eb80c4febc"/>
           </ownedLogicalComponents>
           <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
-              id="a515d1e5-1609-45d9-b135-e8c443dee0fe" name="Water Reservoir" description="Holds the water supply and senses its level. Draft: DEC-0029."/>
+              id="a515d1e5-1609-45d9-b135-e8c443dee0fe" name="Water Reservoir" description="Holds the water supply and senses its level. Draft: DEC-0029.">
+            <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
+                id="e884092e-48e4-42c1-80c4-a6af992cac06" targetElement="#9f34d445-e28c-4a64-85a7-8d467026b0fa"
+                sourceElement="#a515d1e5-1609-45d9-b135-e8c443dee0fe"/>
+            <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
+                id="b7de18f6-fd28-44f5-959b-2cbf90710655" targetElement="#26634a8b-aca7-4823-b79b-f7e5a7c077f4"
+                sourceElement="#a515d1e5-1609-45d9-b135-e8c443dee0fe"/>
+          </ownedLogicalComponents>
           <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
               id="3dd80483-99dc-4e13-9f6c-ee18756c24cc" name="Water Heater" description="Heats the water to brewing temperature and senses its temperature. Draft: DEC-0029.">
             <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
