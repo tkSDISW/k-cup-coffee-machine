@@ -5675,7 +5675,17 @@
           </ownedLogicalComponents>
           <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
               id="7b8e593d-ead1-4796-ab89-d5afe5cda870" name="Enclosure and Safety Guarding"
-              description="Contains hot, electrical and sharp parts and gives the user-facing structure. Draft: DEC-0029."/>
+              description="Contains hot, electrical and sharp parts and gives the user-facing structure. Draft: DEC-0029.">
+            <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
+                id="e97d81dd-a62c-4f10-b1e7-c59e096dc050" targetElement="#0f46de99-0c15-48f0-a269-ddfb07bc2618"
+                sourceElement="#7b8e593d-ead1-4796-ab89-d5afe5cda870"/>
+            <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
+                id="2fb5b664-bd69-4761-971c-a07490878437" targetElement="#183f098b-0181-47c3-bee6-eb3311307385"
+                sourceElement="#7b8e593d-ead1-4796-ab89-d5afe5cda870"/>
+            <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
+                id="35d2dc4d-3852-4e96-b972-d1aa20646c81" targetElement="#51d2166d-12fe-48ff-8ddf-c7a19445be2a"
+                sourceElement="#7b8e593d-ead1-4796-ab89-d5afe5cda870"/>
+          </ownedLogicalComponents>
         </ownedLogicalComponents>
         <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
             id="0583c8ed-0050-47aa-b8ad-81700287375c" name="Coffee Drinker" description="External actor. The person who wants a cup of coffee and carries out the everyday steps: choosing a serving, loading supplies, adding water, collecting the coffee, handling what is discarded, and routine cleaning."
