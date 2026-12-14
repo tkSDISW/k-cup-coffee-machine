@@ -5705,6 +5705,22 @@
             name="Utilities Supply" abstractType="#6adb67c2-1492-4bd6-a680-08dfffeadbb8"/>
         <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
             id="f4c1abd6-2498-43aa-bab7-0ab4cac7208d" name="Logical System">
+          <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+              id="d4ecb568-2dbe-46cb-9366-adc78e011036" description="Filtered water passes from the reservoir to the heater. Carries the functional exchange Filtered water. Draft: DEC-0034."
+              kind="FLOW" name="M Filtered water" source="#62db9fad-e422-4aca-a9cc-d8324489e3af"
+              target="#0222d896-acdf-4107-81d2-c466962c4a8a"/>
+          <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+              id="0e0645a8-fb80-4aad-a9b7-27c07c87097a" description="Heated water passes from the heater to the delivery of water to the brew. Carries the functional exchange Water. Draft: DEC-0034."
+              kind="FLOW" name="M Water" source="#d405954c-9821-4f5a-80c6-871b81be67ff"
+              target="#ef0a3422-74f7-4df6-9b08-6b0ba9e697a2"/>
+          <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+              id="8b328279-bf12-46c4-901a-61aca6f8fec9" description="Hot water passes from the delivery of water to the holder of the coffee supply. Carries the functional exchange Hot water. Draft: DEC-0034."
+              kind="FLOW" name="M Hot water" source="#438042b1-3409-44bc-aa3a-984198340de7"
+              target="#22856dff-2c55-43d8-ba67-2c1a21d4a43e"/>
+          <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+              id="bdaa3e19-e27b-4836-8ed7-cf68e4b9288f" description="Prepared coffee passes from the supply holder to the serving station. Carries the functional exchange Prepared coffee. Draft: DEC-0034."
+              kind="FLOW" name="M Prepared coffee" source="#92084c6f-5116-4d5d-9132-8edfa7a40e26"
+              target="#22325b14-f0b8-4f24-8563-b15ca1ab407c"/>
           <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="8fbd45ff-3015-4e6b-977e-b7b53a4fbae7"
               name="Operator Interface" abstractType="#4b927959-bd5a-4792-9f31-cdfa3233353d"/>
           <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="30027563-20f5-441a-af30-7f00261638b6"
