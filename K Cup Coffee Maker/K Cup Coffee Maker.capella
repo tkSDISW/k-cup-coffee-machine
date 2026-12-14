@@ -5648,11 +5648,7 @@
                 sourceElement="#a515d1e5-1609-45d9-b135-e8c443dee0fe"/>
           </ownedLogicalComponents>
           <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
-              id="3dd80483-99dc-4e13-9f6c-ee18756c24cc" name="Water Heater" description="Heats the water to brewing temperature and senses its temperature. Draft: DEC-0029.">
-            <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
-                id="eeb5c75c-c990-43fb-95ee-bfbc198718d9" targetElement="#338628b5-3e8b-4c7c-8fc4-c6a78cdd18a2"
-                sourceElement="#3dd80483-99dc-4e13-9f6c-ee18756c24cc"/>
-          </ownedLogicalComponents>
+              id="3dd80483-99dc-4e13-9f6c-ee18756c24cc" name="Water Heater" description="Heats the water to brewing temperature and senses its temperature. Draft: DEC-0029."/>
           <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
               id="cb286645-65ea-42f8-87db-106818a19f67" name="Water Delivery" description="Meters and moves water to the brewing point, and through the water path for descaling and rinsing. Draft: DEC-0029.">
             <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
