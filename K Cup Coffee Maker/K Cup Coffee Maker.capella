@@ -4791,7 +4791,7 @@
                     sourceElement="#6edfa1d8-06b2-4467-94e2-6983cd1ac376"/>
               </inputs>
               <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
-                  id="740e64fe-0e70-4055-bffe-f110df516d8e" name="FOP 1"/>
+                  id="740e64fe-0e70-4055-bffe-f110df516d8e" name="outWater"/>
             </ownedFunctions>
             <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
                 id="9f989698-a499-4fd6-972f-02fbf6486c9d" name="Extract coffee from the supply"
@@ -4803,7 +4803,7 @@
                     sourceElement="#4cbd3a53-35b7-4257-b245-609f025375cb"/>
               </inputs>
               <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
-                  id="0f4204f6-ddf3-4d9f-8c25-5e7811e917f4" name="FIP 2"/>
+                  id="0f4204f6-ddf3-4d9f-8c25-5e7811e917f4" name="inWater"/>
               <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
                   id="f1e1ac53-7642-47ae-9695-fbdacbab942f" name="outUsed coffee remains and packaging">
                 <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
@@ -4821,8 +4821,9 @@
                 id="3fcdbff4-d810-48f4-8ffb-e66ebc967f95" targetElement="#4d4c236a-a1cd-4c9c-91be-da096f907aef"
                 sourceElement="#81986189-8d78-4c2e-8018-252b2ee8686d"/>
             <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-                id="1f2ebf08-30d2-4d92-bc25-ba76c1f4e061" name="Hat Water" target="#0f4204f6-ddf3-4d9f-8c25-5e7811e917f4"
-                source="#740e64fe-0e70-4055-bffe-f110df516d8e" exchangedItems="#0f9acb52-203f-4322-a968-e85ec8e9dd95"/>
+                id="1f2ebf08-30d2-4d92-bc25-ba76c1f4e061" name="Hot water" target="#0f4204f6-ddf3-4d9f-8c25-5e7811e917f4"
+                source="#740e64fe-0e70-4055-bffe-f110df516d8e" exchangedItems="#0f9acb52-203f-4322-a968-e85ec8e9dd95"
+                description="PR1. The water moved to the brew is brought together with the coffee supply. Draft: DEC-0033."/>
           </ownedFunctions>
           <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
               id="aa87f1a6-f213-4980-a203-b3f1511c1b4f" name="Deliver the served coffee"
@@ -5099,42 +5100,45 @@
                     sourceElement="#7edf1132-ea0c-42fa-b4f3-bed9f2dca9de"/>
               </outputs>
               <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
-                  id="6fdda0bc-fca7-4f2d-b1ec-016f3e6396dc" name="FOP 2"/>
+                  id="6fdda0bc-fca7-4f2d-b1ec-016f3e6396dc" name="outUser action"/>
               <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
-                  id="9adc4b1f-f06d-48fe-ac80-82d7b151672d" name="FOP 3"/>
+                  id="9adc4b1f-f06d-48fe-ac80-82d7b151672d" name="outUser action"/>
               <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
-                  id="acdcb441-fd62-4590-af76-78ee0d377b87" name="FOP 4"/>
+                  id="acdcb441-fd62-4590-af76-78ee0d377b87" name="outUser action"/>
             </ownedFunctions>
             <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
                 id="0f46de99-0c15-48f0-a269-ddfb07bc2618" name="Protect from hot components"
                 description="The equipment protects the drinker from contact with hot components. Part of Operate Safely. Draft: DEC-0032.">
               <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
-                  id="02727fbd-6e53-4d3f-8f40-10c7da862bf3" name="FIP 1"/>
+                  id="02727fbd-6e53-4d3f-8f40-10c7da862bf3" name="inUser action"/>
             </ownedFunctions>
             <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
                 id="183f098b-0181-47c3-bee6-eb3311307385" name="Protect from sharp components"
                 description="The equipment protects the drinker from contact with sharp components. Part of Operate Safely. Draft: DEC-0032.">
               <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
-                  id="e159dd0e-2d18-4aa7-91c8-85c4b2b274e0" name="FIP 1"/>
+                  id="e159dd0e-2d18-4aa7-91c8-85c4b2b274e0" name="inUser action"/>
             </ownedFunctions>
             <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
                 id="51d2166d-12fe-48ff-8ddf-c7a19445be2a" name="Protect from electrical components"
                 description="The equipment protects the drinker from contact with live electrical components. Part of Operate Safely. Draft: DEC-0032.">
               <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
-                  id="0a9efc29-e8dc-4572-924f-636f684b62f0" name="FIP 1"/>
+                  id="0a9efc29-e8dc-4572-924f-636f684b62f0" name="inUser action"/>
             </ownedFunctions>
             <ownedFunctionRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionRealization"
                 id="1f0c0cbf-291a-4350-bef0-22ed0173373a" targetElement="#f68f9e50-249e-4400-9a5b-55ed611a0c39"
                 sourceElement="#7d50f645-3222-40a5-bf7b-878f8f15dc92"/>
             <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-                id="2279ddf1-9625-4b28-bdb2-3042fc21ce44" name="User Action" target="#e159dd0e-2d18-4aa7-91c8-85c4b2b274e0"
-                source="#6fdda0bc-fca7-4f2d-b1ec-016f3e6396dc" exchangedItems="#2f26b7c3-dd52-402c-af52-2145ad8a82b7"/>
+                id="2279ddf1-9625-4b28-bdb2-3042fc21ce44" name="User action" target="#e159dd0e-2d18-4aa7-91c8-85c4b2b274e0"
+                source="#6fdda0bc-fca7-4f2d-b1ec-016f3e6396dc" exchangedItems="#2f26b7c3-dd52-402c-af52-2145ad8a82b7"
+                description="The drinker&amp;#x27;s action as it reaches sharp components, which the equipment protects against. Draft: DEC-0033 (assumed; to confirm)."/>
             <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-                id="a8437800-c48b-41b2-bda8-137e0f27cd3b" name="User Action" target="#0a9efc29-e8dc-4572-924f-636f684b62f0"
-                source="#9adc4b1f-f06d-48fe-ac80-82d7b151672d" exchangedItems="#2f26b7c3-dd52-402c-af52-2145ad8a82b7"/>
+                id="a8437800-c48b-41b2-bda8-137e0f27cd3b" name="User action" target="#0a9efc29-e8dc-4572-924f-636f684b62f0"
+                source="#9adc4b1f-f06d-48fe-ac80-82d7b151672d" exchangedItems="#2f26b7c3-dd52-402c-af52-2145ad8a82b7"
+                description="The drinker&amp;#x27;s action as it reaches electrical components, which the equipment protects against. Draft: DEC-0033 (assumed; to confirm)."/>
             <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-                id="867ad0ce-074a-47b1-ab8d-13e1fc1cf08b" name="User Action" target="#02727fbd-6e53-4d3f-8f40-10c7da862bf3"
-                source="#acdcb441-fd62-4590-af76-78ee0d377b87" exchangedItems="#2f26b7c3-dd52-402c-af52-2145ad8a82b7"/>
+                id="867ad0ce-074a-47b1-ab8d-13e1fc1cf08b" name="User action" target="#02727fbd-6e53-4d3f-8f40-10c7da862bf3"
+                source="#acdcb441-fd62-4590-af76-78ee0d377b87" exchangedItems="#2f26b7c3-dd52-402c-af52-2145ad8a82b7"
+                description="The drinker&amp;#x27;s action as it reaches hot components, which the equipment protects against. Draft: DEC-0033 (assumed; to confirm)."/>
           </ownedFunctions>
           <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
               id="0c67ad3d-7a81-4a48-a5e5-223e8b89e5af" name="Report need for descaling"
@@ -5640,7 +5644,7 @@
       <ownedDataPkg xsi:type="org.polarsys.capella.core.data.information:DataPkg"
           id="ea28bc0a-b700-4f30-8c1b-f3b83e5d5849" name="Data">
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
-            id="2f26b7c3-dd52-402c-af52-2145ad8a82b7" name="User action"/>
+            id="2f26b7c3-dd52-402c-af52-2145ad8a82b7" name="User action" description="An action by the drinker that the equipment must protect against, such as reaching toward, touching or handling a hot, sharp or live part. Draft: DEC-0033 (assumed; to confirm)."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
             id="dce7daca-1156-48ec-abd4-0ba6350bdc46" name="Water level"/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
