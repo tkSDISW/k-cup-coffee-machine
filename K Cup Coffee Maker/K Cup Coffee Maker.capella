@@ -4692,6 +4692,15 @@
           <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
               id="338628b5-3e8b-4c7c-8fc4-c6a78cdd18a2" name="Condition the water"
               description="The equipment brings the water to the condition needed for the serving. Supports: Prepare a serving of hot coffee on demand. Draft: NOTE-0007.">
+            <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
+                id="cbce4f45-ac32-46db-b59c-11d22d25a425" description="The equipment heats the water to the brewing temperature and keeps it there while ready. Part of Condition the water. Draft: DEC-0032."
+                name="Heat the water"/>
+            <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
+                id="9f34d445-e28c-4a64-85a7-8d467026b0fa" description="The equipment holds the water supply until it is needed. Part of Condition the water. Draft: DEC-0032."
+                name="Store the water"/>
+            <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
+                id="26634a8b-aca7-4823-b79b-f7e5a7c077f4" description="The equipment detects how much water it holds, so that it can show when more is needed. Part of Condition the water. Draft: DEC-0032."
+                name="Sense the water level"/>
             <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
                 id="cb8f44a6-d43c-4a4d-a82c-41e761e19c29" name="inElectrical power">
               <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
@@ -5018,6 +5027,18 @@
           </ownedFunctions>
           <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
               id="7d50f645-3222-40a5-bf7b-878f8f15dc92" name="Operate Safely" description="The drinker uses the equipment safely: safety guidance and the equipment&amp;#x27;s status are taken into account before a serving is requested, and heat, electricity and sharp parts are handled with care. Supports: Operate safely around heat, electricity and sharp parts. Draft: engineer&amp;#x27;s addition after NOTE-0007; description added in the DEC-0019 tidy-up.">
+            <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
+                id="8cd01c86-df5b-4dc4-bdc4-9ee7882b39e6" description="The drinker takes the safety guidance and the equipment&amp;#x27;s status into account, and goes ahead with a serving once the equipment can be used safely. Part of Operate Safely. Draft: DEC-0032."
+                name="Operate Safely"/>
+            <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
+                id="0f46de99-0c15-48f0-a269-ddfb07bc2618" description="The equipment protects the drinker from contact with hot components. Part of Operate Safely. Draft: DEC-0032."
+                name="Protect from hot components"/>
+            <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
+                id="183f098b-0181-47c3-bee6-eb3311307385" description="The equipment protects the drinker from contact with sharp components. Part of Operate Safely. Draft: DEC-0032."
+                name="Protect from sharp components"/>
+            <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
+                id="51d2166d-12fe-48ff-8ddf-c7a19445be2a" description="The equipment protects the drinker from contact with live electrical components. Part of Operate Safely. Draft: DEC-0032."
+                name="Protect from electrical components"/>
             <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
                 id="1b9ab42d-3e8f-4aed-9a91-86d9a8d52b97" name="inSafety guidance">
               <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
