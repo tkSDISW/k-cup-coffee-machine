@@ -5708,19 +5708,35 @@
           <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
               id="d4ecb568-2dbe-46cb-9366-adc78e011036" description="Filtered water passes from the reservoir to the heater. Carries the functional exchange Filtered water. Draft: DEC-0034."
               kind="FLOW" name="M Filtered water" source="#62db9fad-e422-4aca-a9cc-d8324489e3af"
-              target="#0222d896-acdf-4107-81d2-c466962c4a8a"/>
+              target="#0222d896-acdf-4107-81d2-c466962c4a8a">
+            <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
+                id="09667734-7cfa-492e-a03b-54f51e88d260" targetElement="#cb05f881-31c1-4f66-a894-03823b4c2849"
+                sourceElement="#d4ecb568-2dbe-46cb-9366-adc78e011036"/>
+          </ownedComponentExchanges>
           <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
               id="0e0645a8-fb80-4aad-a9b7-27c07c87097a" description="Heated water passes from the heater to the delivery of water to the brew. Carries the functional exchange Water. Draft: DEC-0034."
               kind="FLOW" name="M Water" source="#d405954c-9821-4f5a-80c6-871b81be67ff"
-              target="#ef0a3422-74f7-4df6-9b08-6b0ba9e697a2"/>
+              target="#ef0a3422-74f7-4df6-9b08-6b0ba9e697a2">
+            <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
+                id="e708cf83-9a0e-4d79-b9ee-c1381ba0d9dd" targetElement="#991e77e6-e26e-4cb2-b340-12d317c4c5db"
+                sourceElement="#0e0645a8-fb80-4aad-a9b7-27c07c87097a"/>
+          </ownedComponentExchanges>
           <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
               id="8b328279-bf12-46c4-901a-61aca6f8fec9" description="Hot water passes from the delivery of water to the holder of the coffee supply. Carries the functional exchange Hot water. Draft: DEC-0034."
               kind="FLOW" name="M Hot water" source="#438042b1-3409-44bc-aa3a-984198340de7"
-              target="#22856dff-2c55-43d8-ba67-2c1a21d4a43e"/>
+              target="#22856dff-2c55-43d8-ba67-2c1a21d4a43e">
+            <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
+                id="df6be06a-b904-498c-9a85-c35e290501ff" targetElement="#1f2ebf08-30d2-4d92-bc25-ba76c1f4e061"
+                sourceElement="#8b328279-bf12-46c4-901a-61aca6f8fec9"/>
+          </ownedComponentExchanges>
           <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
               id="bdaa3e19-e27b-4836-8ed7-cf68e4b9288f" description="Prepared coffee passes from the supply holder to the serving station. Carries the functional exchange Prepared coffee. Draft: DEC-0034."
               kind="FLOW" name="M Prepared coffee" source="#92084c6f-5116-4d5d-9132-8edfa7a40e26"
-              target="#22325b14-f0b8-4f24-8563-b15ca1ab407c"/>
+              target="#22325b14-f0b8-4f24-8563-b15ca1ab407c">
+            <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
+                id="f7c2c78e-4372-4565-93ee-9e21676ec9c4" targetElement="#5da91ce2-6e7f-4298-8b61-9af3b69bc24f"
+                sourceElement="#bdaa3e19-e27b-4836-8ed7-cf68e4b9288f"/>
+          </ownedComponentExchanges>
           <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="8fbd45ff-3015-4e6b-977e-b7b53a4fbae7"
               name="Operator Interface" abstractType="#4b927959-bd5a-4792-9f31-cdfa3233353d"/>
           <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="30027563-20f5-441a-af30-7f00261638b6"
