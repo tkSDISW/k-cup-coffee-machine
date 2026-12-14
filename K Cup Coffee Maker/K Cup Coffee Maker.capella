@@ -4786,17 +4786,17 @@
                 id="561b4534-19c8-46fa-ba37-5e3254c3e301" targetElement="#ad0a4068-ae4e-4197-9821-e055001d1d15"
                 sourceElement="#338628b5-3e8b-4c7c-8fc4-c6a78cdd18a2"/>
             <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-                id="0ba6dcc5-a22b-490e-8e18-a2d57fca9284" name="Water level" target="#4e6e78c2-9105-42cf-8096-2d4085cca36a"
-                source="#a394d1c4-fff2-4ca7-aca7-9e95afc3ef79" exchangedItems="#dce7daca-1156-48ec-abd4-0ba6350bdc46"
-                description="PR5. The reservoir&amp;#x27;s water level goes to the sensing of the level. Draft: DEC-0033."/>
+                id="0ba6dcc5-a22b-490e-8e18-a2d57fca9284" name="Water level" description="PR5. The reservoir&amp;#x27;s water level goes to the sensing of the level. Draft: DEC-0033."
+                target="#4e6e78c2-9105-42cf-8096-2d4085cca36a" source="#a394d1c4-fff2-4ca7-aca7-9e95afc3ef79"
+                exchangedItems="#dce7daca-1156-48ec-abd4-0ba6350bdc46"/>
             <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-                id="7f60198c-575e-47ca-aece-56a8882ed87e" name="Water" target="#5008928a-ad14-466a-9891-9b87c3fec99b"
-                source="#eee5540d-23af-49fa-b783-ccf58d1f6cf4" exchangedItems="#0f9acb52-203f-4322-a968-e85ec8e9dd95"
-                description="PR1. Water passes from storage to the filter. Draft: DEC-0033."/>
+                id="7f60198c-575e-47ca-aece-56a8882ed87e" name="Water" description="PR1. Water passes from storage to the filter. Draft: DEC-0033."
+                target="#5008928a-ad14-466a-9891-9b87c3fec99b" source="#eee5540d-23af-49fa-b783-ccf58d1f6cf4"
+                exchangedItems="#0f9acb52-203f-4322-a968-e85ec8e9dd95"/>
             <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-                id="cb05f881-31c1-4f66-a894-03823b4c2849" name="Filtered water" target="#62c9869f-9a57-4832-b527-7a949469bf40"
-                source="#9821c94c-0812-4a43-8580-5dd08d9972ec" exchangedItems="#1e12eaed-c7e1-4b6f-a86c-44d142a8120f"
-                description="PR1. Filtered water goes on to be heated. Draft: DEC-0033."/>
+                id="cb05f881-31c1-4f66-a894-03823b4c2849" name="Filtered water" description="PR1. Filtered water goes on to be heated. Draft: DEC-0033."
+                target="#62c9869f-9a57-4832-b527-7a949469bf40" source="#9821c94c-0812-4a43-8580-5dd08d9972ec"
+                exchangedItems="#1e12eaed-c7e1-4b6f-a86c-44d142a8120f"/>
           </ownedFunctions>
           <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
               id="81986189-8d78-4c2e-8018-252b2ee8686d" name="Prepare the serving"
@@ -5533,8 +5533,9 @@
           </ownedFunctionalExchanges>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
               id="6d530dc7-a5fe-4b6b-b648-e636f08f279f" name="Low water indication"
+              description="PR5. The sensed water level is shown to the drinker when more water is needed. Draft: DEC-0033."
               target="#a009413c-546f-4b8a-b24c-7f4ae9139b1a" source="#44430807-84b5-4090-8ef3-3e56bdcc0b9e"
-              exchangedItems="#c73d6699-a812-4ee0-ba98-0e1f6d543908" description="PR5. The sensed water level is shown to the drinker when more water is needed. Draft: DEC-0033."/>
+              exchangedItems="#c73d6699-a812-4ee0-ba98-0e1f6d543908"/>
         </ownedLogicalFunctions>
       </ownedFunctionPkg>
       <ownedAbstractCapabilityPkg xsi:type="org.polarsys.capella.core.data.la:CapabilityRealizationPkg"
@@ -5706,33 +5707,33 @@
         <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
             id="f4c1abd6-2498-43aa-bab7-0ab4cac7208d" name="Logical System">
           <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
-              id="d4ecb568-2dbe-46cb-9366-adc78e011036" description="Filtered water passes from the reservoir to the heater. Carries the functional exchange Filtered water. Draft: DEC-0034."
-              kind="FLOW" name="M Filtered water" source="#62db9fad-e422-4aca-a9cc-d8324489e3af"
-              target="#0222d896-acdf-4107-81d2-c466962c4a8a">
+              id="d4ecb568-2dbe-46cb-9366-adc78e011036" name="M Filtered water" description="Filtered water passes from the reservoir to the heater. Carries the functional exchange Filtered water. Draft: DEC-0034."
+              source="#62db9fad-e422-4aca-a9cc-d8324489e3af" target="#0222d896-acdf-4107-81d2-c466962c4a8a"
+              kind="FLOW">
             <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
                 id="09667734-7cfa-492e-a03b-54f51e88d260" targetElement="#cb05f881-31c1-4f66-a894-03823b4c2849"
                 sourceElement="#d4ecb568-2dbe-46cb-9366-adc78e011036"/>
           </ownedComponentExchanges>
           <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
-              id="0e0645a8-fb80-4aad-a9b7-27c07c87097a" description="Heated water passes from the heater to the delivery of water to the brew. Carries the functional exchange Water. Draft: DEC-0034."
-              kind="FLOW" name="M Water" source="#d405954c-9821-4f5a-80c6-871b81be67ff"
-              target="#ef0a3422-74f7-4df6-9b08-6b0ba9e697a2">
+              id="0e0645a8-fb80-4aad-a9b7-27c07c87097a" name="M Water" description="Heated water passes from the heater to the delivery of water to the brew. Carries the functional exchange Water. Draft: DEC-0034."
+              source="#d405954c-9821-4f5a-80c6-871b81be67ff" target="#ef0a3422-74f7-4df6-9b08-6b0ba9e697a2"
+              kind="FLOW">
             <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
                 id="e708cf83-9a0e-4d79-b9ee-c1381ba0d9dd" targetElement="#991e77e6-e26e-4cb2-b340-12d317c4c5db"
                 sourceElement="#0e0645a8-fb80-4aad-a9b7-27c07c87097a"/>
           </ownedComponentExchanges>
           <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
-              id="8b328279-bf12-46c4-901a-61aca6f8fec9" description="Hot water passes from the delivery of water to the holder of the coffee supply. Carries the functional exchange Hot water. Draft: DEC-0034."
-              kind="FLOW" name="M Hot water" source="#438042b1-3409-44bc-aa3a-984198340de7"
-              target="#22856dff-2c55-43d8-ba67-2c1a21d4a43e">
+              id="8b328279-bf12-46c4-901a-61aca6f8fec9" name="M Hot water" description="Hot water passes from the delivery of water to the holder of the coffee supply. Carries the functional exchange Hot water. Draft: DEC-0034."
+              source="#438042b1-3409-44bc-aa3a-984198340de7" target="#22856dff-2c55-43d8-ba67-2c1a21d4a43e"
+              kind="FLOW">
             <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
-                id="df6be06a-b904-498c-9a85-c35e290501ff" targetElement="#1f2ebf08-30d2-4d92-bc25-ba76c1f4e061"
+                id="15056044-6a68-4607-bd8e-22accaf3b0df" targetElement="#1f2ebf08-30d2-4d92-bc25-ba76c1f4e061"
                 sourceElement="#8b328279-bf12-46c4-901a-61aca6f8fec9"/>
           </ownedComponentExchanges>
           <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
-              id="bdaa3e19-e27b-4836-8ed7-cf68e4b9288f" description="Prepared coffee passes from the supply holder to the serving station. Carries the functional exchange Prepared coffee. Draft: DEC-0034."
-              kind="FLOW" name="M Prepared coffee" source="#92084c6f-5116-4d5d-9132-8edfa7a40e26"
-              target="#22325b14-f0b8-4f24-8563-b15ca1ab407c">
+              id="bdaa3e19-e27b-4836-8ed7-cf68e4b9288f" name="M Prepared coffee" description="Prepared coffee passes from the supply holder to the serving station. Carries the functional exchange Prepared coffee. Draft: DEC-0034."
+              source="#92084c6f-5116-4d5d-9132-8edfa7a40e26" target="#22325b14-f0b8-4f24-8563-b15ca1ab407c"
+              kind="FLOW">
             <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
                 id="f7c2c78e-4372-4565-93ee-9e21676ec9c4" targetElement="#5da91ce2-6e7f-4298-8b61-9af3b69bc24f"
                 sourceElement="#bdaa3e19-e27b-4836-8ed7-cf68e4b9288f"/>
@@ -5785,9 +5786,6 @@
           </ownedLogicalComponents>
           <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
               id="a515d1e5-1609-45d9-b135-e8c443dee0fe" name="Water Reservoir" description="Holds the water supply and senses its level. Draft: DEC-0029.">
-            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
-                id="62db9fad-e422-4aca-a9cc-d8324489e3af" kind="FLOW" name="outFiltered water"
-                orientation="OUT"/>
             <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
                 id="e884092e-48e4-42c1-80c4-a6af992cac06" targetElement="#9f34d445-e28c-4a64-85a7-8d467026b0fa"
                 sourceElement="#a515d1e5-1609-45d9-b135-e8c443dee0fe"/>
@@ -5797,27 +5795,24 @@
             <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
                 id="7116982b-525d-497a-a8fb-1612dc2c4b1e" targetElement="#e3ac92c9-8d77-4192-88fd-6f58e4eea12c"
                 sourceElement="#a515d1e5-1609-45d9-b135-e8c443dee0fe"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="62db9fad-e422-4aca-a9cc-d8324489e3af" name="outFiltered water"
+                orientation="OUT" kind="FLOW"/>
           </ownedLogicalComponents>
           <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
               id="3dd80483-99dc-4e13-9f6c-ee18756c24cc" name="Water Heater" description="Heats the water to brewing temperature and senses its temperature. Draft: DEC-0029.">
-            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
-                id="0222d896-acdf-4107-81d2-c466962c4a8a" kind="FLOW" name="inFiltered water"
-                orientation="IN"/>
-            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
-                id="d405954c-9821-4f5a-80c6-871b81be67ff" kind="FLOW" name="outWater"
-                orientation="OUT"/>
             <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
                 id="e887d3ad-6ec7-4f2e-b08e-091d414bf31f" targetElement="#cbce4f45-ac32-46db-b59c-11d22d25a425"
                 sourceElement="#3dd80483-99dc-4e13-9f6c-ee18756c24cc"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="0222d896-acdf-4107-81d2-c466962c4a8a" name="inFiltered water"
+                orientation="IN" kind="FLOW"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="d405954c-9821-4f5a-80c6-871b81be67ff" name="outWater" orientation="OUT"
+                kind="FLOW"/>
           </ownedLogicalComponents>
           <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
               id="cb286645-65ea-42f8-87db-106818a19f67" name="Water Delivery" description="Meters and moves water to the brewing point, and through the water path for descaling and rinsing. Draft: DEC-0029.">
-            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
-                id="ef0a3422-74f7-4df6-9b08-6b0ba9e697a2" kind="FLOW" name="inWater"
-                orientation="IN"/>
-            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
-                id="438042b1-3409-44bc-aa3a-984198340de7" kind="FLOW" name="outHot water"
-                orientation="OUT"/>
             <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
                 id="e4f859fb-bb84-4761-b830-e0adcb472488" targetElement="#86c83680-68b9-4327-86b7-6f66ce39b505"
                 sourceElement="#cb286645-65ea-42f8-87db-106818a19f67"/>
@@ -5827,30 +5822,44 @@
             <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
                 id="e98f39c5-1cc0-42d1-8d38-8434b47bbf79" targetElement="#471be304-7034-4a72-8561-66c7b52b4300"
                 sourceElement="#cb286645-65ea-42f8-87db-106818a19f67"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="ef0a3422-74f7-4df6-9b08-6b0ba9e697a2" name="inWater" orientation="IN"
+                kind="FLOW"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="438042b1-3409-44bc-aa3a-984198340de7" name="outHot water" orientation="OUT"
+                kind="FLOW">
+              <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
+                  id="a97d0bb4-13ec-423c-bf72-c7b2026da927" targetElement="#740e64fe-0e70-4055-bffe-f110df516d8e"
+                  sourceElement="#438042b1-3409-44bc-aa3a-984198340de7"/>
+            </ownedFeatures>
           </ownedLogicalComponents>
           <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
               id="a2b91ac2-5745-4729-a2eb-7f66229d5ecb" name="Supply Holder" description="Holds, opens and contains the coffee supply during brewing, detects closure, and lets the used supply be removed. Draft: DEC-0029.">
-            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
-                id="22856dff-2c55-43d8-ba67-2c1a21d4a43e" kind="FLOW" name="inHot water"
-                orientation="IN"/>
-            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
-                id="92084c6f-5116-4d5d-9132-8edfa7a40e26" kind="FLOW" name="outPrepared coffee"
-                orientation="OUT"/>
             <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
                 id="b7bc5ee1-05d2-49a9-9013-c20ab4191948" targetElement="#9f989698-a499-4fd6-972f-02fbf6486c9d"
                 sourceElement="#a2b91ac2-5745-4729-a2eb-7f66229d5ecb"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="22856dff-2c55-43d8-ba67-2c1a21d4a43e" name="inHot water" orientation="IN"
+                kind="FLOW">
+              <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
+                  id="8ffb1a94-ef1e-4af6-ab89-0fb2cc3fff31" targetElement="#0f4204f6-ddf3-4d9f-8c25-5e7811e917f4"
+                  sourceElement="#22856dff-2c55-43d8-ba67-2c1a21d4a43e"/>
+            </ownedFeatures>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="92084c6f-5116-4d5d-9132-8edfa7a40e26" name="outPrepared coffee"
+                orientation="OUT" kind="FLOW"/>
           </ownedLogicalComponents>
           <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
               id="8b4a013a-74cf-412a-8396-0f22800d0305" name="Serving Station" description="Outlet to the drinker&amp;#x27;s vessel, and capture of spills and drips. Draft: DEC-0029.">
-            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
-                id="22325b14-f0b8-4f24-8563-b15ca1ab407c" kind="FLOW" name="inPrepared coffee"
-                orientation="IN"/>
             <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
                 id="04bfc5bc-422e-4824-8b7e-3e2f131dd4a8" targetElement="#aa87f1a6-f213-4980-a203-b3f1511c1b4f"
                 sourceElement="#8b4a013a-74cf-412a-8396-0f22800d0305"/>
             <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
                 id="56b91dba-69ea-42ad-95c6-f25fc8f5d5be" targetElement="#688f9adb-7946-4ae2-bd3d-49f6e92aca2b"
                 sourceElement="#8b4a013a-74cf-412a-8396-0f22800d0305"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="22325b14-f0b8-4f24-8563-b15ca1ab407c" name="inPrepared coffee"
+                orientation="IN" kind="FLOW"/>
           </ownedLogicalComponents>
           <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
               id="7b8e593d-ead1-4796-ab89-d5afe5cda870" name="Enclosure and Safety Guarding"
