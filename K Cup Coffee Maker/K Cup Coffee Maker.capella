@@ -5809,7 +5809,11 @@
                 orientation="IN" kind="FLOW"/>
             <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
                 id="d405954c-9821-4f5a-80c6-871b81be67ff" name="outWater" orientation="OUT"
-                kind="FLOW"/>
+                kind="FLOW">
+              <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
+                  id="d42ce8e7-712c-4012-9286-24996b581add" targetElement="#2a9d6a3b-ffd4-4222-837c-96b62fa067c1"
+                  sourceElement="#d405954c-9821-4f5a-80c6-871b81be67ff"/>
+            </ownedFeatures>
           </ownedLogicalComponents>
           <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
               id="cb286645-65ea-42f8-87db-106818a19f67" name="Water Delivery" description="Meters and moves water to the brewing point, and through the water path for descaling and rinsing. Draft: DEC-0029.">
@@ -5824,7 +5828,11 @@
                 sourceElement="#cb286645-65ea-42f8-87db-106818a19f67"/>
             <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
                 id="ef0a3422-74f7-4df6-9b08-6b0ba9e697a2" name="inWater" orientation="IN"
-                kind="FLOW"/>
+                kind="FLOW">
+              <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
+                  id="470f1614-c9a9-4de5-b2ab-c0a3094d5d45" targetElement="#b7de9021-c8ad-47ba-a54c-e12ff5aa839c"
+                  sourceElement="#ef0a3422-74f7-4df6-9b08-6b0ba9e697a2"/>
+            </ownedFeatures>
             <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
                 id="438042b1-3409-44bc-aa3a-984198340de7" name="outHot water" orientation="OUT"
                 kind="FLOW">
