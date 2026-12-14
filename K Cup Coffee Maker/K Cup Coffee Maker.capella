@@ -4745,7 +4745,7 @@
                     sourceElement="#19e3bf6c-a910-417c-9c9c-a7fb0b59fde1"/>
               </inputs>
               <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
-                  id="62c9869f-9a57-4832-b527-7a949469bf40" name="FIP 3"/>
+                  id="62c9869f-9a57-4832-b527-7a949469bf40" name="inFiltered water"/>
               <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
                   id="2a9d6a3b-ffd4-4222-837c-96b62fa067c1" name="outWater">
                 <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
@@ -4762,39 +4762,41 @@
                     sourceElement="#78d01910-c758-4138-8a2d-3969aee6fd5c"/>
               </inputs>
               <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
-                  id="a394d1c4-fff2-4ca7-aca7-9e95afc3ef79" name="FOP 1"/>
+                  id="a394d1c4-fff2-4ca7-aca7-9e95afc3ef79" name="outWater level"/>
               <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
-                  id="eee5540d-23af-49fa-b783-ccf58d1f6cf4" name="FOP 2"/>
+                  id="eee5540d-23af-49fa-b783-ccf58d1f6cf4" name="outWater"/>
             </ownedFunctions>
             <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
                 id="26634a8b-aca7-4823-b79b-f7e5a7c077f4" name="Sense the water level"
                 description="The equipment detects how much water it holds, so that it can show when more is needed. Part of Condition the water. Draft: DEC-0032.">
               <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
-                  id="4e6e78c2-9105-42cf-8096-2d4085cca36a" name="FIP 1"/>
+                  id="4e6e78c2-9105-42cf-8096-2d4085cca36a" name="inWater level"/>
               <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
-                  id="44430807-84b5-4090-8ef3-3e56bdcc0b9e" name="FOP 1"/>
+                  id="44430807-84b5-4090-8ef3-3e56bdcc0b9e" name="outLow water indication"/>
             </ownedFunctions>
             <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
-                id="e3ac92c9-8d77-4192-88fd-6f58e4eea12c" name="Filter the water">
+                id="e3ac92c9-8d77-4192-88fd-6f58e4eea12c" name="Filter the water"
+                description="The equipment removes impurities from the stored water before it is heated. Part of Condition the water. Draft: DEC-0033.">
               <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
-                  id="5008928a-ad14-466a-9891-9b87c3fec99b" name="FIP 3"/>
+                  id="5008928a-ad14-466a-9891-9b87c3fec99b" name="inWater"/>
               <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
-                  id="9821c94c-0812-4a43-8580-5dd08d9972ec" name="FOP 1"/>
+                  id="9821c94c-0812-4a43-8580-5dd08d9972ec" name="outFiltered water"/>
             </ownedFunctions>
             <ownedFunctionRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionRealization"
                 id="561b4534-19c8-46fa-ba37-5e3254c3e301" targetElement="#ad0a4068-ae4e-4197-9821-e055001d1d15"
                 sourceElement="#338628b5-3e8b-4c7c-8fc4-c6a78cdd18a2"/>
             <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
                 id="0ba6dcc5-a22b-490e-8e18-a2d57fca9284" name="Water level" target="#4e6e78c2-9105-42cf-8096-2d4085cca36a"
-                source="#a394d1c4-fff2-4ca7-aca7-9e95afc3ef79"/>
+                source="#a394d1c4-fff2-4ca7-aca7-9e95afc3ef79" exchangedItems="#dce7daca-1156-48ec-abd4-0ba6350bdc46"
+                description="PR5. The reservoir&amp;#x27;s water level goes to the sensing of the level. Draft: DEC-0033."/>
             <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-                id="7f60198c-575e-47ca-aece-56a8882ed87e" name="Precondietion water"
-                target="#5008928a-ad14-466a-9891-9b87c3fec99b" source="#eee5540d-23af-49fa-b783-ccf58d1f6cf4"
-                exchangedItems="#0f9acb52-203f-4322-a968-e85ec8e9dd95"/>
+                id="7f60198c-575e-47ca-aece-56a8882ed87e" name="Water" target="#5008928a-ad14-466a-9891-9b87c3fec99b"
+                source="#eee5540d-23af-49fa-b783-ccf58d1f6cf4" exchangedItems="#0f9acb52-203f-4322-a968-e85ec8e9dd95"
+                description="PR1. Water passes from storage to the filter. Draft: DEC-0033."/>
             <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-                id="cb05f881-31c1-4f66-a894-03823b4c2849" name="Filter the water"
-                target="#62c9869f-9a57-4832-b527-7a949469bf40" source="#9821c94c-0812-4a43-8580-5dd08d9972ec"
-                exchangedItems="#1e12eaed-c7e1-4b6f-a86c-44d142a8120f"/>
+                id="cb05f881-31c1-4f66-a894-03823b4c2849" name="Filtered water" target="#62c9869f-9a57-4832-b527-7a949469bf40"
+                source="#9821c94c-0812-4a43-8580-5dd08d9972ec" exchangedItems="#1e12eaed-c7e1-4b6f-a86c-44d142a8120f"
+                description="PR1. Filtered water goes on to be heated. Draft: DEC-0033."/>
           </ownedFunctions>
           <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
               id="81986189-8d78-4c2e-8018-252b2ee8686d" name="Prepare the serving"
@@ -4909,7 +4911,7 @@
                   sourceElement="#eebb5420-65f8-4103-80f6-26550a0720f3"/>
             </inputs>
             <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
-                id="a009413c-546f-4b8a-b24c-7f4ae9139b1a" name="FIP 3"/>
+                id="a009413c-546f-4b8a-b24c-7f4ae9139b1a" name="inLow water indication"/>
             <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
                 id="831c7e8b-2b73-4b74-b2a3-b3677600942a" name="outEquipment status">
               <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
@@ -5530,8 +5532,9 @@
                 sourceElement="#15ccbf61-97df-4d3c-88aa-2993291a3038"/>
           </ownedFunctionalExchanges>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="6d530dc7-a5fe-4b6b-b648-e636f08f279f" name="Water Indication" target="#a009413c-546f-4b8a-b24c-7f4ae9139b1a"
-              source="#44430807-84b5-4090-8ef3-3e56bdcc0b9e"/>
+              id="6d530dc7-a5fe-4b6b-b648-e636f08f279f" name="Low water indication"
+              target="#a009413c-546f-4b8a-b24c-7f4ae9139b1a" source="#44430807-84b5-4090-8ef3-3e56bdcc0b9e"
+              exchangedItems="#c73d6699-a812-4ee0-ba98-0e1f6d543908" description="PR5. The sensed water level is shown to the drinker when more water is needed. Draft: DEC-0033."/>
         </ownedLogicalFunctions>
       </ownedFunctionPkg>
       <ownedAbstractCapabilityPkg xsi:type="org.polarsys.capella.core.data.la:CapabilityRealizationPkg"
@@ -5664,11 +5667,12 @@
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
             id="2f26b7c3-dd52-402c-af52-2145ad8a82b7" name="User action" description="An action by the drinker that the equipment must protect against, such as reaching toward, touching or handling a hot, sharp or live part. Draft: DEC-0033 (assumed; to confirm)."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
-            id="dce7daca-1156-48ec-abd4-0ba6350bdc46" name="Water level"/>
+            id="dce7daca-1156-48ec-abd4-0ba6350bdc46" name="Water level" description="How much water the reservoir holds, as sensed for the equipment status. Draft: DEC-0033."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
-            id="c73d6699-a812-4ee0-ba98-0e1f6d543908" name="Low water indication"/>
+            id="c73d6699-a812-4ee0-ba98-0e1f6d543908" name="Low water indication"
+            description="The indication that the water supply is running low and more is needed. Draft: DEC-0033."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
-            id="1e12eaed-c7e1-4b6f-a86c-44d142a8120f" name="Filtered water"/>
+            id="1e12eaed-c7e1-4b6f-a86c-44d142a8120f" name="Filtered water" description="Water after it has passed the filter. Draft: DEC-0033."/>
       </ownedDataPkg>
       <ownedLogicalComponentPkg xsi:type="org.polarsys.capella.core.data.la:LogicalComponentPkg"
           id="a4ffd926-9e63-41ed-9a50-3b910c2a536e" name="Structure">
