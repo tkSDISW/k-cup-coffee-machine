@@ -3887,7 +3887,7 @@
                 source="#dc33f109-1793-4bb9-aafb-2a86fbf50bf7" target="#2daf23c8-664e-4bf4-8ce5-a24a34d24a39"/>
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
                 id="89e7ede0-a132-42c1-9a36-53fce00ae0ce" involved="#991e77e6-e26e-4cb2-b340-12d317c4c5db"
-                source="#018a3f4e-c911-4a42-bc1b-95c41c8dbfed" target="#dc33f109-1793-4bb9-aafb-2a86fbf50bf7"/>
+                source="#018a3f4e-c911-4a42-bc1b-95c41c8dbfed" target="#d1250d41-4b03-49a7-a88d-9f474dcfa308"/>
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
                 id="beb1cebf-dedf-4507-973a-c11e61f0e42f" involved="#84c1fe1e-2d72-4f0c-b719-123da444c632"/>
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
@@ -3906,7 +3906,12 @@
                 id="8fc36e72-2d4e-40c6-a407-979031c0d95e" involved="#9f34d445-e28c-4a64-85a7-8d467026b0fa"/>
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
                 id="ccf16b1e-c7c2-4735-b945-6a5232618b74" involved="#7f60198c-575e-47ca-aece-56a8882ed87e"
-                source="#8fc36e72-2d4e-40c6-a407-979031c0d95e" target="#018a3f4e-c911-4a42-bc1b-95c41c8dbfed"/>
+                source="#8fc36e72-2d4e-40c6-a407-979031c0d95e" target="#4b4ac468-d653-4dae-9a71-c7c28855efda"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="4b4ac468-d653-4dae-9a71-c7c28855efda" involved="#e3ac92c9-8d77-4192-88fd-6f58e4eea12c"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="8868ada2-8c23-4003-9780-e06ecd78b975" involved="#cb05f881-31c1-4f66-a894-03823b4c2849"
+                source="#4b4ac468-d653-4dae-9a71-c7c28855efda" target="#018a3f4e-c911-4a42-bc1b-95c41c8dbfed"/>
             <ownedFunctionalChainRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainRealization"
                 id="065bc62f-810c-434f-b839-f733904349f8" targetElement="#f1eba548-68aa-40c1-a2b5-e0d454bdb04c"
                 sourceElement="#72547783-3617-4356-a8bc-0a32d641db9e"/>
@@ -4190,7 +4195,9 @@
                 id="97215a4c-779b-42eb-aea7-8c8747100e77" involved="#9f34d445-e28c-4a64-85a7-8d467026b0fa"/>
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
                 id="208e5c15-cdb8-44dc-bfc4-c445faa2faa9" involved="#7f60198c-575e-47ca-aece-56a8882ed87e"
-                source="#97215a4c-779b-42eb-aea7-8c8747100e77" target="#dc9f3655-3083-430b-a745-0b5fbb659f30"/>
+                source="#97215a4c-779b-42eb-aea7-8c8747100e77" target="#75d2b9c9-d4e4-4fc0-a131-8e0aa7c45ed8"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="75d2b9c9-d4e4-4fc0-a131-8e0aa7c45ed8" involved="#e3ac92c9-8d77-4192-88fd-6f58e4eea12c"/>
             <ownedFunctionalChainRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainRealization"
                 id="aa7390f3-593c-45bf-8c08-e9dfe1fa4be2" targetElement="#8ca7eeea-76eb-4fb9-b027-625257888b05"
                 sourceElement="#b82800f6-f925-435b-b356-c6aac251ed2c"/>
@@ -4738,7 +4745,7 @@
                     sourceElement="#19e3bf6c-a910-417c-9c9c-a7fb0b59fde1"/>
               </inputs>
               <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
-                  id="5008928a-ad14-466a-9891-9b87c3fec99b" name="FIP 3"/>
+                  id="62c9869f-9a57-4832-b527-7a949469bf40" name="FIP 3"/>
               <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
                   id="2a9d6a3b-ffd4-4222-837c-96b62fa067c1" name="outWater">
                 <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
@@ -4767,6 +4774,13 @@
               <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
                   id="44430807-84b5-4090-8ef3-3e56bdcc0b9e" name="FOP 1"/>
             </ownedFunctions>
+            <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
+                id="e3ac92c9-8d77-4192-88fd-6f58e4eea12c" name="Filter the water">
+              <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
+                  id="5008928a-ad14-466a-9891-9b87c3fec99b" name="FIP 3"/>
+              <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
+                  id="9821c94c-0812-4a43-8580-5dd08d9972ec" name="FOP 1"/>
+            </ownedFunctions>
             <ownedFunctionRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionRealization"
                 id="561b4534-19c8-46fa-ba37-5e3254c3e301" targetElement="#ad0a4068-ae4e-4197-9821-e055001d1d15"
                 sourceElement="#338628b5-3e8b-4c7c-8fc4-c6a78cdd18a2"/>
@@ -4776,6 +4790,10 @@
             <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
                 id="7f60198c-575e-47ca-aece-56a8882ed87e" name="Precondietion water"
                 target="#5008928a-ad14-466a-9891-9b87c3fec99b" source="#eee5540d-23af-49fa-b783-ccf58d1f6cf4"
+                exchangedItems="#0f9acb52-203f-4322-a968-e85ec8e9dd95"/>
+            <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
+                id="cb05f881-31c1-4f66-a894-03823b4c2849" name="Filter the water"
+                target="#62c9869f-9a57-4832-b527-7a949469bf40" source="#9821c94c-0812-4a43-8580-5dd08d9972ec"
                 exchangedItems="#1e12eaed-c7e1-4b6f-a86c-44d142a8120f"/>
           </ownedFunctions>
           <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
@@ -4789,6 +4807,12 @@
                 <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
                     id="7b4dc528-6a8c-4778-a29d-42eb7efbb4d7" targetElement="#7649930c-a71b-4100-b1e8-3acf9871b373"
                     sourceElement="#6edfa1d8-06b2-4467-94e2-6983cd1ac376"/>
+              </inputs>
+              <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
+                  id="b7de9021-c8ad-47ba-a54c-e12ff5aa839c" name="inWater">
+                <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
+                    id="d2696c02-2ed9-4668-945d-d8f31ae38113" targetElement="#21db278b-474d-4acb-9361-16f7c8129b53"
+                    sourceElement="#b7de9021-c8ad-47ba-a54c-e12ff5aa839c"/>
               </inputs>
               <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
                   id="740e64fe-0e70-4055-bffe-f110df516d8e" name="outWater"/>
@@ -4821,19 +4845,13 @@
                 id="3fcdbff4-d810-48f4-8ffb-e66ebc967f95" targetElement="#4d4c236a-a1cd-4c9c-91be-da096f907aef"
                 sourceElement="#81986189-8d78-4c2e-8018-252b2ee8686d"/>
             <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-                id="1f2ebf08-30d2-4d92-bc25-ba76c1f4e061" name="Hot water" target="#0f4204f6-ddf3-4d9f-8c25-5e7811e917f4"
-                source="#740e64fe-0e70-4055-bffe-f110df516d8e" exchangedItems="#0f9acb52-203f-4322-a968-e85ec8e9dd95"
-                description="PR1. The water moved to the brew is brought together with the coffee supply. Draft: DEC-0033."/>
+                id="1f2ebf08-30d2-4d92-bc25-ba76c1f4e061" name="Hot water" description="PR1. The water moved to the brew is brought together with the coffee supply. Draft: DEC-0033."
+                target="#0f4204f6-ddf3-4d9f-8c25-5e7811e917f4" source="#740e64fe-0e70-4055-bffe-f110df516d8e"
+                exchangedItems="#0f9acb52-203f-4322-a968-e85ec8e9dd95"/>
           </ownedFunctions>
           <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
               id="aa87f1a6-f213-4980-a203-b3f1511c1b4f" name="Deliver the served coffee"
               description="The equipment delivers the served coffee into the drinker&amp;#x27;s vessel. Supports: Prepare a serving of hot coffee on demand. Draft: NOTE-0007.">
-            <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
-                id="b7de9021-c8ad-47ba-a54c-e12ff5aa839c" name="inWater">
-              <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
-                  id="d2696c02-2ed9-4668-945d-d8f31ae38113" targetElement="#21db278b-474d-4acb-9361-16f7c8129b53"
-                  sourceElement="#b7de9021-c8ad-47ba-a54c-e12ff5aa839c"/>
-            </inputs>
             <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
                 id="130bcddf-c31a-4c86-ae99-5cfa4ccbad29" name="inPrepared coffee">
               <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
@@ -5128,17 +5146,17 @@
                 id="1f0c0cbf-291a-4350-bef0-22ed0173373a" targetElement="#f68f9e50-249e-4400-9a5b-55ed611a0c39"
                 sourceElement="#7d50f645-3222-40a5-bf7b-878f8f15dc92"/>
             <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-                id="2279ddf1-9625-4b28-bdb2-3042fc21ce44" name="User action" target="#e159dd0e-2d18-4aa7-91c8-85c4b2b274e0"
-                source="#6fdda0bc-fca7-4f2d-b1ec-016f3e6396dc" exchangedItems="#2f26b7c3-dd52-402c-af52-2145ad8a82b7"
-                description="The drinker&amp;#x27;s action as it reaches sharp components, which the equipment protects against. Draft: DEC-0033 (assumed; to confirm)."/>
+                id="2279ddf1-9625-4b28-bdb2-3042fc21ce44" name="User action" description="The drinker&amp;#x27;s action as it reaches sharp components, which the equipment protects against. Draft: DEC-0033 (assumed; to confirm)."
+                target="#e159dd0e-2d18-4aa7-91c8-85c4b2b274e0" source="#6fdda0bc-fca7-4f2d-b1ec-016f3e6396dc"
+                exchangedItems="#2f26b7c3-dd52-402c-af52-2145ad8a82b7"/>
             <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-                id="a8437800-c48b-41b2-bda8-137e0f27cd3b" name="User action" target="#0a9efc29-e8dc-4572-924f-636f684b62f0"
-                source="#9adc4b1f-f06d-48fe-ac80-82d7b151672d" exchangedItems="#2f26b7c3-dd52-402c-af52-2145ad8a82b7"
-                description="The drinker&amp;#x27;s action as it reaches electrical components, which the equipment protects against. Draft: DEC-0033 (assumed; to confirm)."/>
+                id="a8437800-c48b-41b2-bda8-137e0f27cd3b" name="User action" description="The drinker&amp;#x27;s action as it reaches electrical components, which the equipment protects against. Draft: DEC-0033 (assumed; to confirm)."
+                target="#0a9efc29-e8dc-4572-924f-636f684b62f0" source="#9adc4b1f-f06d-48fe-ac80-82d7b151672d"
+                exchangedItems="#2f26b7c3-dd52-402c-af52-2145ad8a82b7"/>
             <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-                id="867ad0ce-074a-47b1-ab8d-13e1fc1cf08b" name="User action" target="#02727fbd-6e53-4d3f-8f40-10c7da862bf3"
-                source="#acdcb441-fd62-4590-af76-78ee0d377b87" exchangedItems="#2f26b7c3-dd52-402c-af52-2145ad8a82b7"
-                description="The drinker&amp;#x27;s action as it reaches hot components, which the equipment protects against. Draft: DEC-0033 (assumed; to confirm)."/>
+                id="867ad0ce-074a-47b1-ab8d-13e1fc1cf08b" name="User action" description="The drinker&amp;#x27;s action as it reaches hot components, which the equipment protects against. Draft: DEC-0033 (assumed; to confirm)."
+                target="#02727fbd-6e53-4d3f-8f40-10c7da862bf3" source="#acdcb441-fd62-4590-af76-78ee0d377b87"
+                exchangedItems="#2f26b7c3-dd52-402c-af52-2145ad8a82b7"/>
           </ownedFunctions>
           <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
               id="0c67ad3d-7a81-4a48-a5e5-223e8b89e5af" name="Report need for descaling"
@@ -5737,6 +5755,9 @@
             <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
                 id="b7de18f6-fd28-44f5-959b-2cbf90710655" targetElement="#26634a8b-aca7-4823-b79b-f7e5a7c077f4"
                 sourceElement="#a515d1e5-1609-45d9-b135-e8c443dee0fe"/>
+            <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
+                id="7116982b-525d-497a-a8fb-1612dc2c4b1e" targetElement="#e3ac92c9-8d77-4192-88fd-6f58e4eea12c"
+                sourceElement="#a515d1e5-1609-45d9-b135-e8c443dee0fe"/>
           </ownedLogicalComponents>
           <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
               id="3dd80483-99dc-4e13-9f6c-ee18756c24cc" name="Water Heater" description="Heats the water to brewing temperature and senses its temperature. Draft: DEC-0029.">
@@ -5827,9 +5848,6 @@
           <ownedTraces xsi:type="org.polarsys.capella.core.data.capellacommon:TransfoLink"
               id="aa186247-de53-4efc-867f-619486105fe3" targetElement="#f0478e2e-b016-4ae8-b101-05375619bafd"
               sourceElement="#81b96a28-aeac-4a06-9732-f8f61be8f184"/>
-          <ownedTraces xsi:type="org.polarsys.capella.core.data.capellacommon:TransfoLink"
-              id="3d99001c-8d86-4a69-8f68-aaad14912b06" targetElement="#28df87b7-4b5b-4237-9688-c340dc37e489"
-              sourceElement="#eb9e6104-2579-4d2d-9ed5-f6323d6feb2f"/>
           <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
               id="e2b902cb-2b17-41a2-bfcd-af4c110a4c0b" targetElement="#9c74b213-719d-4645-9aa3-479552bc34d7"
               sourceElement="#0583c8ed-0050-47aa-b8ad-81700287375c"/>
@@ -5868,9 +5886,6 @@
               sourceElement="#0583c8ed-0050-47aa-b8ad-81700287375c"/>
           <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
               id="81b96a28-aeac-4a06-9732-f8f61be8f184" targetElement="#92925222-abb1-4c1f-a792-31989e0e0dc3"
-              sourceElement="#0583c8ed-0050-47aa-b8ad-81700287375c"/>
-          <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
-              id="eb9e6104-2579-4d2d-9ed5-f6323d6feb2f" targetElement="#7d50f645-3222-40a5-bf7b-878f8f15dc92"
               sourceElement="#0583c8ed-0050-47aa-b8ad-81700287375c"/>
           <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
               id="492fe239-afe2-4996-ba36-647a0ff36a85" targetElement="#8cd01c86-df5b-4dc4-bdc4-9ee7882b39e6"
