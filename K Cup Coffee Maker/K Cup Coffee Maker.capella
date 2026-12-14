@@ -5148,15 +5148,15 @@
                 id="1f0c0cbf-291a-4350-bef0-22ed0173373a" targetElement="#f68f9e50-249e-4400-9a5b-55ed611a0c39"
                 sourceElement="#7d50f645-3222-40a5-bf7b-878f8f15dc92"/>
             <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-                id="2279ddf1-9625-4b28-bdb2-3042fc21ce44" name="User action" description="The drinker&amp;#x27;s action as it reaches sharp components, which the equipment protects against. Draft: DEC-0033 (assumed; to confirm)."
+                id="2279ddf1-9625-4b28-bdb2-3042fc21ce44" name="User action" description="The drinker&amp;#x27;s action as it reaches sharp components, which the equipment protects against. Draft: DEC-0033."
                 target="#e159dd0e-2d18-4aa7-91c8-85c4b2b274e0" source="#6fdda0bc-fca7-4f2d-b1ec-016f3e6396dc"
                 exchangedItems="#2f26b7c3-dd52-402c-af52-2145ad8a82b7"/>
             <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-                id="a8437800-c48b-41b2-bda8-137e0f27cd3b" name="User action" description="The drinker&amp;#x27;s action as it reaches electrical components, which the equipment protects against. Draft: DEC-0033 (assumed; to confirm)."
+                id="a8437800-c48b-41b2-bda8-137e0f27cd3b" name="User action" description="The drinker&amp;#x27;s action as it reaches electrical components, which the equipment protects against. Draft: DEC-0033."
                 target="#0a9efc29-e8dc-4572-924f-636f684b62f0" source="#9adc4b1f-f06d-48fe-ac80-82d7b151672d"
                 exchangedItems="#2f26b7c3-dd52-402c-af52-2145ad8a82b7"/>
             <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-                id="867ad0ce-074a-47b1-ab8d-13e1fc1cf08b" name="User action" description="The drinker&amp;#x27;s action as it reaches hot components, which the equipment protects against. Draft: DEC-0033 (assumed; to confirm)."
+                id="867ad0ce-074a-47b1-ab8d-13e1fc1cf08b" name="User action" description="The drinker&amp;#x27;s action as it reaches hot components, which the equipment protects against. Draft: DEC-0033."
                 target="#02727fbd-6e53-4d3f-8f40-10c7da862bf3" source="#acdcb441-fd62-4590-af76-78ee0d377b87"
                 exchangedItems="#2f26b7c3-dd52-402c-af52-2145ad8a82b7"/>
           </ownedFunctions>
@@ -5665,7 +5665,7 @@
       <ownedDataPkg xsi:type="org.polarsys.capella.core.data.information:DataPkg"
           id="ea28bc0a-b700-4f30-8c1b-f3b83e5d5849" name="Data">
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
-            id="2f26b7c3-dd52-402c-af52-2145ad8a82b7" name="User action" description="An action by the drinker that the equipment must protect against, such as reaching toward, touching or handling a hot, sharp or live part. Draft: DEC-0033 (assumed; to confirm)."/>
+            id="2f26b7c3-dd52-402c-af52-2145ad8a82b7" name="User action" description="An action by the drinker that the equipment must protect against, such as reaching toward, touching or handling a hot, sharp or live part. Draft: DEC-0033."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
             id="dce7daca-1156-48ec-abd4-0ba6350bdc46" name="Water level" description="How much water the reservoir holds, as sensed for the equipment status. Draft: DEC-0033."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
