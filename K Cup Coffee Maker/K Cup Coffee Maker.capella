@@ -796,8 +796,7 @@
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
             id="462467f9-9d1f-48d8-938f-394127299fa9" name="Support request" description="The drinker&amp;#x27;s request for guidance, replacement parts or warranty service. Draft: NOTE-0007."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
-            id="d0140981-4849-4483-a061-3c494c2dcc59" name="Guidance and replacement parts"
-            description="The support given in response to a support request. Draft: NOTE-0007."/>
+            id="d0140981-4849-4483-a061-3c494c2dcc59" name="Guidance" description="The guidance given in response to a support request. Replacement parts are a separate item. Draft: DEC-0040."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
             id="f3dbf739-ea5f-4c1a-88ed-c60bfb7a6197" name="Heat command" description="The instruction to turn the heater on or off. Carried from the management of states to Control heater power. Draft: DEC-0037."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
@@ -4791,11 +4790,13 @@
               id="92925222-abb1-4c1f-a792-31989e0e0dc3" name="Request support or replacement parts"
               description="The drinker asks for guidance, replacement parts or warranty service. Supports: Store, move, and obtain support or replacement parts. Draft: NOTE-0007.">
             <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
-                id="e404c935-32d2-4fe6-850a-74d5bed2fb0a" name="inGuidance and replacement parts">
+                id="e404c935-32d2-4fe6-850a-74d5bed2fb0a" name="inGuidance">
               <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
                   id="a4833a0f-f80a-4fca-bb41-308b9a7619c0" targetElement="#95772222-1171-4b14-b1f0-932aa91a96c4"
                   sourceElement="#e404c935-32d2-4fe6-850a-74d5bed2fb0a"/>
             </inputs>
+            <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
+                id="c553572a-d061-433f-9ddb-d4f265b11db0" name="inReplacement parts"/>
             <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
                 id="5930db54-83e4-4a2c-a644-d5ef99bcada0" name="outSupport request">
               <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
@@ -5154,7 +5155,7 @@
                   sourceElement="#82386e09-debc-41db-b9b9-eaf1ed672c42"/>
             </inputs>
             <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
-                id="c5d07c15-fd66-4617-9cf3-ef09794eabf5" name="outGuidance and replacement parts">
+                id="c5d07c15-fd66-4617-9cf3-ef09794eabf5" name="outGuidance">
               <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
                   id="1aa68666-5776-4237-bb59-1b4147830d7d" targetElement="#c3204b2c-6c20-448e-9e13-29dbc5d201f2"
                   sourceElement="#c5d07c15-fd66-4617-9cf3-ef09794eabf5"/>
@@ -5165,6 +5166,8 @@
                   id="c9c007e1-5b5e-41ba-8d44-2337e085f09b" targetElement="#6849721a-aac4-4111-9d6f-cd20d56cd47f"
                   sourceElement="#298c99fc-d61b-4221-872e-41685033de4e"/>
             </outputs>
+            <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
+                id="8a07fb7e-f551-4345-b340-b42012c07828" name="outReplacement parts"/>
             <ownedFunctionRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionRealization"
                 id="29d93a1b-b653-445e-9b4d-76d9eb64ae22" targetElement="#187827e6-a222-4bab-858d-9d4a19563ba4"
                 sourceElement="#ee4bd00c-2ecb-467c-a3e2-ad9177079b8e"/>
@@ -5586,8 +5589,7 @@
                 sourceElement="#d79e91df-6b8c-4458-8be6-62cfe47d3069"/>
           </ownedFunctionalExchanges>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="f20d3432-d34d-4245-854e-f636076fde5e" name="Guidance and replacement parts"
-              description="PR8. Support responds with guidance, parts or service. Draft: NOTE-0007."
+              id="f20d3432-d34d-4245-854e-f636076fde5e" name="Guidance" description="PR8. Support responds with guidance. Replacement parts are carried by a separate exchange. Draft: DEC-0040."
               target="#e404c935-32d2-4fe6-850a-74d5bed2fb0a" source="#c5d07c15-fd66-4617-9cf3-ef09794eabf5"
               exchangedItems="#d0140981-4849-4483-a061-3c494c2dcc59">
             <ownedFunctionalExchangeRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchangeRealization"
@@ -5876,6 +5878,9 @@
             id="58ff2920-0af5-4203-b843-fca2f86b82bb" name="Heating power" description="Electrical power used to heat the water. Draft: DEC-0037."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
             id="f1a5f120-7d52-4e8e-b381-ff4e84ea9b2b" name="Pump power" description="Electrical power used to move the water to the brew. Draft: DEC-0037."/>
+        <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
+            id="598828a9-760a-4ac9-9e73-707a682ee3c3" description="Parts sent to the drinker to replace worn or faulty parts, or as part of warranty service. Draft: DEC-0040."
+            name="Replacement parts"/>
         <ownedDataValues xsi:type="org.polarsys.capella.core.data.information.datavalue:StringReference"
             id="6e309017-816b-4fe5-8750-381c9ef54383" name="StringReference 1"/>
         <ownedClasses xsi:type="org.polarsys.capella.core.data.information:Class"
@@ -5950,7 +5955,7 @@
               sourceElement="#e7760f85-9c00-41df-9a98-0cdbdd171427"/>
         </ownedComponentExchanges>
         <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
-            id="f0f7c2b6-61c1-431e-8be3-f6e5e9cc49f7" name="H CD-SH" description="The drinker loads coffee supplies into the supply holder. Carries the functional exchange Coffee supplies. Draft: DEC-0035."
+            id="f0f7c2b6-61c1-431e-8be3-f6e5e9cc49f7" name="M CD-SH" description="The drinker loads coffee supplies into the supply holder. Carries the functional exchange Coffee supplies. Draft: DEC-0035."
             source="#feba4317-86c9-458b-aa67-a8972598a991" target="#576ff1a3-617b-4526-aa13-1a677616b48b"
             kind="FLOW">
           <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
@@ -5958,7 +5963,7 @@
               sourceElement="#f0f7c2b6-61c1-431e-8be3-f6e5e9cc49f7"/>
         </ownedComponentExchanges>
         <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
-            id="9e87860d-1ccc-4485-ac4f-2c96d9074c8d" name="H SH-CD" description="The used coffee remains and packaging are removed from the supply holder by the drinker. Carries the functional exchange Used coffee remains and packaging. Draft: DEC-0035."
+            id="9e87860d-1ccc-4485-ac4f-2c96d9074c8d" name="M SH-CD" description="The used coffee remains and packaging are removed from the supply holder by the drinker. Carries the functional exchange Used coffee remains and packaging. Draft: DEC-0035."
             source="#27155c68-fd4d-412d-a784-cda59d88585a" target="#797dd62c-bf9b-45ff-ba86-eb1eb1c9c4ae"
             kind="FLOW">
           <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
@@ -5966,7 +5971,7 @@
               sourceElement="#9e87860d-1ccc-4485-ac4f-2c96d9074c8d"/>
         </ownedComponentExchanges>
         <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
-            id="fb351341-fb39-4ab0-824a-f42d8c75dece" name="H SS-CD" description="What the serving station delivers and captures reaches the drinker: the served coffee, and the spills and drips for the drinker to clear. Carries the functional exchanges Served coffee and Spills and drips. Draft: DEC-0039."
+            id="fb351341-fb39-4ab0-824a-f42d8c75dece" name="M SS-CD" description="What the serving station delivers and captures reaches the drinker: the served coffee, and the spills and drips for the drinker to clear. Carries the functional exchanges Served coffee and Spills and drips. Draft: DEC-0039."
             source="#3be276f7-6d1b-4b25-97ce-3d43f10461df" target="#902898ba-4797-4377-861e-53b5dd93a4a4"
             kind="FLOW">
           <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
