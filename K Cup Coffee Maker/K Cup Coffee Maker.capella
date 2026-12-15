@@ -4086,6 +4086,9 @@
                 source="#93daedb3-a6aa-4712-acc3-f4347e826a51" target="#2e989594-d7e1-4e5f-97ff-bc14612582c7"/>
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
                 id="93daedb3-a6aa-4712-acc3-f4347e826a51" involved="#06b8fad0-4be4-43a7-a2bd-1aa5979341a5"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="ce74060b-de44-4f08-ae5b-a484f0dde2d5" involved="#1545c228-645d-4f48-a6c8-6a89b6fafadc"
+                source="#51909c94-e4c7-4834-aad0-06b455797c7b" target="#93daedb3-a6aa-4712-acc3-f4347e826a51"/>
             <ownedFunctionalChainRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainRealization"
                 id="1052393f-b043-4b33-bce1-8ca01c1d86c4" targetElement="#7e173187-ebd5-44ad-9a0d-13358037d92a"
                 sourceElement="#65ed81f5-c37a-4d7e-9345-c78869869a66"/>
@@ -4278,8 +4281,6 @@
                 id="ec20ba5c-ed52-4f50-ae49-c47547da2de6" involved="#934638b9-bc95-475c-84f1-7343e464118d"
                 source="#ae7d66e5-20c7-410c-9bdd-126795a5c680" target="#844f8eef-3899-4fb6-a5f0-ec57913fd2f8"/>
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
-                id="dc9f3655-3083-430b-a745-0b5fbb659f30" involved="#cbce4f45-ac32-46db-b59c-11d22d25a425"/>
-            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
                 id="97215a4c-779b-42eb-aea7-8c8747100e77" involved="#9f34d445-e28c-4a64-85a7-8d467026b0fa"/>
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
                 id="208e5c15-cdb8-44dc-bfc4-c445faa2faa9" involved="#7f60198c-575e-47ca-aece-56a8882ed87e"
@@ -4288,6 +4289,19 @@
                 id="75d2b9c9-d4e4-4fc0-a131-8e0aa7c45ed8" involved="#e3ac92c9-8d77-4192-88fd-6f58e4eea12c"/>
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
                 id="844f8eef-3899-4fb6-a5f0-ec57913fd2f8" involved="#0f6edc42-428c-4390-b41e-e3ad799f5223"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="5c30348a-823f-4778-ad2f-eb6c413be982" involved="#0c5cd420-040f-4de6-a61d-4d4589f837ec"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="3d239475-a5bb-4a9c-a07b-a0a24615d11b" involved="#0fef1759-b519-4bf2-882d-ee67bc78ebcd"
+                source="#5c30348a-823f-4778-ad2f-eb6c413be982" target="#ae7d66e5-20c7-410c-9bdd-126795a5c680"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="4bded862-b8d1-4d67-94f5-8ddc9e33f5c0" involved="#26634a8b-aca7-4823-b79b-f7e5a7c077f4"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="b7a7da9b-6242-4460-a59b-3b4c34469df2" involved="#0ba6dcc5-a22b-490e-8e18-a2d57fca9284"
+                source="#97215a4c-779b-42eb-aea7-8c8747100e77" target="#4bded862-b8d1-4d67-94f5-8ddc9e33f5c0"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="6b7a5e6f-9f19-4650-9c1a-8b040db3d312" involved="#1545c228-645d-4f48-a6c8-6a89b6fafadc"
+                source="#4bded862-b8d1-4d67-94f5-8ddc9e33f5c0" target="#ae7d66e5-20c7-410c-9bdd-126795a5c680"/>
             <ownedFunctionalChainRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainRealization"
                 id="aa7390f3-593c-45bf-8c08-e9dfe1fa4be2" targetElement="#8ca7eeea-76eb-4fb9-b027-625257888b05"
                 sourceElement="#b82800f6-f925-435b-b356-c6aac251ed2c"/>
