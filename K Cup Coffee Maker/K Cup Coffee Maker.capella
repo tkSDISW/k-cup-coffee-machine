@@ -753,9 +753,28 @@
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
             id="d203b7b6-af1c-4c4e-a7ea-bf7ce4283676" name="Serving request" description="The drinker&amp;#x27;s request for a serving, with the chosen variety, amount and strength. Draft: NOTE-0007."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
-            id="34815d9c-1ce5-4f34-84ee-7e97a0717b40" name="Coffee supplies" description="Ready-to-use coffee supplies with their packaging. Packaging mass per serving and the packaging-to-coffee ratio are measured here (UR-G-04). Draft: NOTE-0007."/>
+            id="34815d9c-1ce5-4f34-84ee-7e97a0717b40" name="Coffee supplies" description="Ready-to-use coffee supplies with their packaging. Packaging mass per serving and the packaging-to-coffee ratio are measured here (UR-G-04). Draft: NOTE-0007.">
+          <ownedElements xsi:type="org.polarsys.capella.core.data.information:ExchangeItemElement"
+              id="4d4d66ea-6596-4bf9-a9d2-278cf2da3616" name="ExchangeItemElement 1"
+              abstractType="#bd6299f7-a9a2-4798-b8cf-5f25f3b92aed" direction="UNSET"
+              composite="true">
+            <ownedMinCard xsi:type="org.polarsys.capella.core.data.information.datavalue:LiteralNumericValue"
+                id="da2062b0-8653-4dc3-a075-2329f053d0fb" value="1"/>
+            <ownedMaxCard xsi:type="org.polarsys.capella.core.data.information.datavalue:LiteralNumericValue"
+                id="47aba2be-8736-45e1-a0e7-610e0afd5283" value="1"/>
+          </ownedElements>
+        </ownedExchangeItems>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
-            id="0f9acb52-203f-4322-a968-e85ec8e9dd95" name="Water" description="Water used for the serving, for set-up and for cleaning. Water use beyond the beverage is measured here (UR-G-06). Draft: NOTE-0007."/>
+            id="0f9acb52-203f-4322-a968-e85ec8e9dd95" name="Water" description="Water used for the serving, for set-up and for cleaning. Water use beyond the beverage is measured here (UR-G-06). Draft: NOTE-0007.">
+          <ownedElements xsi:type="org.polarsys.capella.core.data.information:ExchangeItemElement"
+              id="3f11e3f4-c907-437e-b67b-24ebfe7982f0" name="Water" abstractType="#e4f2d420-eaaa-4523-9a5b-a0efdc399df1"
+              direction="UNSET" composite="true">
+            <ownedMinCard xsi:type="org.polarsys.capella.core.data.information.datavalue:LiteralNumericValue"
+                id="dd558d62-c1fc-4281-b55e-e12cac36b4e4" value="1"/>
+            <ownedMaxCard xsi:type="org.polarsys.capella.core.data.information.datavalue:LiteralNumericValue"
+                id="823357e1-e8cb-4b25-8f83-e61d10032a6f" value="1"/>
+          </ownedElements>
+        </ownedExchangeItems>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
             id="00802451-859e-4891-965b-89a9c2dbf11e" name="Electrical power" description="Electrical power used by the equipment. Energy per serving and idle energy per day are measured here (UR-G-05). Draft: NOTE-0007."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
@@ -786,6 +805,30 @@
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
             id="5d7fc986-974c-4b0b-9ec0-04ef2bb4ae60" name="Safe operating condition"
             description="The drinker&amp;#x27;s go-ahead that the equipment can be used safely for a serving, based on safety guidance and the equipment&amp;#x27;s status. Carried from Operate Safely to Choose and request the serving. Draft: DEC-0019 tidy-up (assumed; to confirm)."/>
+        <ownedAssociations xsi:type="org.polarsys.capella.core.data.information:Association"
+            id="2fd56656-4819-4055-9464-13258b2f0407" name="DataAssociation1" navigableMembers="#a37293bb-9625-455b-95f2-d4ce94a67d86">
+          <ownedMembers xsi:type="org.polarsys.capella.core.data.information:Property"
+              id="5d9f6462-3919-4346-be5a-6e6ce484da04" name="water" abstractType="#e4f2d420-eaaa-4523-9a5b-a0efdc399df1"
+              aggregationKind="ASSOCIATION">
+            <ownedMinCard xsi:type="org.polarsys.capella.core.data.information.datavalue:LiteralNumericValue"
+                id="c0627450-dca8-4556-9c26-d7b405ccd972" value="1"/>
+            <ownedMaxCard xsi:type="org.polarsys.capella.core.data.information.datavalue:LiteralNumericValue"
+                id="e694e647-5dde-4a5a-b667-640920f79e77" value="1"/>
+          </ownedMembers>
+        </ownedAssociations>
+        <ownedClasses xsi:type="org.polarsys.capella.core.data.information:Class"
+            id="e4f2d420-eaaa-4523-9a5b-a0efdc399df1" name="Water">
+          <ownedFeatures xsi:type="org.polarsys.capella.core.data.information:Property"
+              id="a37293bb-9625-455b-95f2-d4ce94a67d86" name="class 2" abstractType="#bd6299f7-a9a2-4798-b8cf-5f25f3b92aed"
+              aggregationKind="ASSOCIATION">
+            <ownedMinCard xsi:type="org.polarsys.capella.core.data.information.datavalue:LiteralNumericValue"
+                id="d324dbd5-0d9f-4ef6-82bf-9ea1dd53a23e" value="1"/>
+            <ownedMaxCard xsi:type="org.polarsys.capella.core.data.information.datavalue:LiteralNumericValue"
+                id="035d4cdc-5050-4e5c-81a2-6453e710819b" value="1"/>
+          </ownedFeatures>
+        </ownedClasses>
+        <ownedClasses xsi:type="org.polarsys.capella.core.data.information:Class"
+            id="bd6299f7-a9a2-4798-b8cf-5f25f3b92aed" name="Class 2"/>
       </ownedDataPkg>
       <ownedRolePkg xsi:type="org.polarsys.capella.core.data.oa:RolePkg" id="df33aede-3f05-436e-a177-ac315a1325cf"
           name="Roles"/>
@@ -3869,7 +3912,7 @@
                 id="7d24944c-9b7f-4845-8b01-4ecdfd01667a" involved="#9c74b213-719d-4645-9aa3-479552bc34d7"/>
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
                 id="9b28c39b-b5eb-4ced-9849-f0f3aa97fea0" involved="#c9697585-8672-43e7-94ff-aa45644323d7"
-                source="#22695333-d78b-4981-8b51-8209161c13a5" target="#d1250d41-4b03-49a7-a88d-9f474dcfa308"/>
+                source="#56105a15-6fc3-4007-863d-3f243b18bf61" target="#d1250d41-4b03-49a7-a88d-9f474dcfa308"/>
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
                 id="3b21ab4e-4d70-4c79-aa52-831134d2393f" involved="#adb20aa6-108c-4a9b-9fcb-58ae776b944e"/>
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
@@ -3912,6 +3955,19 @@
             <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
                 id="8868ada2-8c23-4003-9780-e06ecd78b975" involved="#cb05f881-31c1-4f66-a894-03823b4c2849"
                 source="#4b4ac468-d653-4dae-9a71-c7c28855efda" target="#018a3f4e-c911-4a42-bc1b-95c41c8dbfed"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="a02f187d-92fd-4d49-90f2-3667045969d2" involved="#e8fc41ba-c8d7-489a-af1a-35f5b0a25037"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="c70a5a33-937b-4b02-87cd-bbe139f27958" involved="#6292b66b-6c3c-4239-998b-a1d9bd909583"
+                source="#a02f187d-92fd-4d49-90f2-3667045969d2" target="#8fc36e72-2d4e-40c6-a407-979031c0d95e"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="56105a15-6fc3-4007-863d-3f243b18bf61" involved="#06b8fad0-4be4-43a7-a2bd-1aa5979341a5"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="3361bbe5-bf70-49be-9dc3-e1274a64b34b" involved="#811312ce-c64c-4b9f-a11a-e4f095311928"
+                source="#22695333-d78b-4981-8b51-8209161c13a5" target="#56105a15-6fc3-4007-863d-3f243b18bf61"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="5923af0e-9a25-42dc-999e-fe0ce3ad9f8e" involved="#934638b9-bc95-475c-84f1-7343e464118d"
+                source="#56105a15-6fc3-4007-863d-3f243b18bf61" target="#018a3f4e-c911-4a42-bc1b-95c41c8dbfed"/>
             <ownedFunctionalChainRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainRealization"
                 id="065bc62f-810c-434f-b839-f733904349f8" targetElement="#f1eba548-68aa-40c1-a2b5-e0d454bdb04c"
                 sourceElement="#72547783-3617-4356-a8bc-0a32d641db9e"/>
@@ -4712,12 +4768,6 @@
                   sourceElement="#70afef92-53f0-4944-b9e4-85736b6c2a59"/>
             </inputs>
             <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
-                id="73e5d4c5-7779-4656-a734-5b8796991f6b" name="outServing request">
-              <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
-                  id="515eabb8-2a96-4720-86fa-865485cfac76" targetElement="#17c0cc0b-b48f-42a0-a8d6-5316d94bb723"
-                  sourceElement="#73e5d4c5-7779-4656-a734-5b8796991f6b"/>
-            </outputs>
-            <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
                 id="4d1e93ed-73d3-4238-b139-006d1447d559" name="outServing request">
               <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
                   id="c2faeb81-eac1-4ac0-8a30-6063c33f128c" targetElement="#9785b4f4-9910-4b40-9156-d14ef0a41824"
@@ -4942,8 +4992,7 @@
                 sourceElement="#25f1a606-c22f-4299-b67a-12aa601b75c4"/>
           </ownedFunctions>
           <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
-              id="06b8fad0-4be4-43a7-a2bd-1aa5979341a5" name="Return to ready state"
-              description="The equipment returns to its ready state when needed. Supports: Return to readiness after idle. Draft: NOTE-0007.">
+              id="06b8fad0-4be4-43a7-a2bd-1aa5979341a5" name="Manage States" description="The equipment returns to its ready state when needed. Supports: Return to readiness after idle. Draft: NOTE-0007.">
             <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
                 id="0ab5ec50-daff-4733-98d8-3f9c39e3632a" name="inEquipment status">
               <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
@@ -4967,6 +5016,12 @@
               <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
                   id="80088160-a042-40c4-9074-89e7fa302245" targetElement="#c62a3d56-8edd-4d16-a99f-21b02596bde6"
                   sourceElement="#a0c025af-25af-45f1-afdc-93ddc5bac5c5"/>
+            </outputs>
+            <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
+                id="73e5d4c5-7779-4656-a734-5b8796991f6b" name="outServing request">
+              <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
+                  id="515eabb8-2a96-4720-86fa-865485cfac76" targetElement="#17c0cc0b-b48f-42a0-a8d6-5316d94bb723"
+                  sourceElement="#73e5d4c5-7779-4656-a734-5b8796991f6b"/>
             </outputs>
             <ownedFunctionRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionRealization"
                 id="b0170e11-95de-4025-ae0e-8d1fbe5132c5" targetElement="#3729d36d-3846-4922-957a-210dc00920ea"
@@ -5674,6 +5729,20 @@
             description="The indication that the water supply is running low and more is needed. Draft: DEC-0033."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
             id="1e12eaed-c7e1-4b6f-a86c-44d142a8120f" name="Filtered water" description="Water after it has passed the filter. Draft: DEC-0033."/>
+        <ownedDataValues xsi:type="org.polarsys.capella.core.data.information.datavalue:StringReference"
+            id="6e309017-816b-4fe5-8750-381c9ef54383" name="StringReference 1"/>
+        <ownedClasses xsi:type="org.polarsys.capella.core.data.information:Class"
+            id="a56abefa-17a7-469d-826c-1a0abe8d9769" name="Water">
+          <ownedFeatures xsi:type="org.polarsys.capella.core.data.information:Property"
+              id="de1fc36d-a62d-41ee-a215-ac555bf91e21" name="Property 1" abstractType="#d460d1e8-e99f-448a-8af4-187d1e787886">
+            <ownedMinCard xsi:type="org.polarsys.capella.core.data.information.datavalue:LiteralNumericValue"
+                id="aa1fe1fc-c322-4968-8c91-2fbd676536b2" value="1"/>
+            <ownedMaxCard xsi:type="org.polarsys.capella.core.data.information.datavalue:LiteralNumericValue"
+                id="f6ce2c8b-c97a-4d5c-9da7-8ce0d64c9255" value="1"/>
+          </ownedFeatures>
+        </ownedClasses>
+        <ownedDataTypes xsi:type="org.polarsys.capella.core.data.information.datatype:PhysicalQuantity"
+            id="23a0bcc9-016b-4ac4-a56c-7400e2f16452" name="PhysicalQuantity 1"/>
       </ownedDataPkg>
       <ownedLogicalComponentPkg xsi:type="org.polarsys.capella.core.data.la:LogicalComponentPkg"
           id="a4ffd926-9e63-41ed-9a50-3b910c2a536e" name="Structure">
