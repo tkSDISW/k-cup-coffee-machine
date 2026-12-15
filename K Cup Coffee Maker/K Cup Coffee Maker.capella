@@ -5979,9 +5979,9 @@
         <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
             id="c16612cf-6a90-4901-ab3c-e557b06816b5" name="H Wake request" description="The drinker&amp;#x27;s wake request passes to the operator interface by the wake button. Carries the functional exchange Wake request from Wake the equipment. Draft: DEC-0036."
             source="#ba0ae214-8241-4e98-add1-e00c8cc67d92" target="#339a0d0d-6a53-456d-979e-67a796e46887"
-            kind="DELEGATION">
+            kind="FLOW">
           <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
-              id="0719593f-4a79-4ae4-a443-1beed81df1ab" targetElement="#9ff1ed69-8df7-44a6-92ae-a4c54fc0c058"
+              id="02fa36a3-a8df-40ca-aaf7-bb27b7817101" targetElement="#9ff1ed69-8df7-44a6-92ae-a4c54fc0c058"
               sourceElement="#c16612cf-6a90-4901-ab3c-e557b06816b5"/>
         </ownedComponentExchanges>
         <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
@@ -6143,7 +6143,7 @@
                 id="339a0d0d-6a53-456d-979e-67a796e46887" name="inWake request" orientation="IN"
                 kind="FLOW">
               <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
-                  id="64574197-8d47-4e97-ac8c-df6e6957aa11" targetElement="#bad4cf85-793a-4fbf-ac01-da130aa57baa"
+                  id="403eab6e-771d-4654-8a83-219890502dae" targetElement="#bad4cf85-793a-4fbf-ac01-da130aa57baa"
                   sourceElement="#339a0d0d-6a53-456d-979e-67a796e46887"/>
             </ownedFeatures>
             <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
@@ -6722,7 +6722,7 @@
               id="ba0ae214-8241-4e98-add1-e00c8cc67d92" name="outWake request" orientation="OUT"
               kind="FLOW">
             <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
-                id="e16554ac-069a-4a1f-80dc-03d7ae6b0ea2" targetElement="#37e9cd22-2e96-46ba-b992-984a5052a1d9"
+                id="b2f08013-4970-47f8-b2c9-427d78943b6e" targetElement="#37e9cd22-2e96-46ba-b992-984a5052a1d9"
                 sourceElement="#ba0ae214-8241-4e98-add1-e00c8cc67d92"/>
           </ownedFeatures>
           <ownedComponentRealizations xsi:type="org.polarsys.capella.core.data.cs:ComponentRealization"
