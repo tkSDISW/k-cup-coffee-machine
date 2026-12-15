@@ -2059,11 +2059,11 @@
             <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
                 id="f65fd734-dc8a-47c2-a5b8-78a3916c45d0" name="inWater"/>
             <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
-                id="f7e28b65-2971-4c48-95cc-43de21d57938" name="outWater"/>
+                id="f7e28b65-2971-4c48-95cc-43de21d57938" name="outWater (condition)"/>
             <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
-                id="750729a5-60be-4b34-ba44-76a10b012866" name="outWater"/>
+                id="750729a5-60be-4b34-ba44-76a10b012866" name="outWater (maintain)"/>
             <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
-                id="493ac021-b51a-4d62-9202-3d433b37dc43" name="outWater"/>
+                id="493ac021-b51a-4d62-9202-3d433b37dc43" name="outWater (rinse)"/>
             <ownedFunctionRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionRealization"
                 id="2e2f33e8-d9d9-466b-917b-30115f65f99b" targetElement="#1a16e831-c317-4713-8c89-fd17c259ba4f"
                 sourceElement="#37ef07e1-f858-47e6-aa6d-2cca7405de25"/>
@@ -2081,9 +2081,9 @@
             <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
                 id="f55ca773-cc86-4f6f-9ea6-f88db653b592" name="inEquipment status"/>
             <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
-                id="0bbda196-7f39-4874-8fdd-da2780fe3898" name="outEquipment status"/>
+                id="0bbda196-7f39-4874-8fdd-da2780fe3898" name="outEquipment status (maintain)"/>
             <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
-                id="8546ed38-6ed4-4b1a-91c2-ce694090f621" name="outEquipment status"/>
+                id="8546ed38-6ed4-4b1a-91c2-ce694090f621" name="outEquipment status (safety)"/>
             <ownedFunctionRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionRealization"
                 id="3265c087-25a4-4230-89c3-accf15b707f3" targetElement="#ea71ea52-cb34-46f2-bace-1f74757004e7"
                 sourceElement="#edd51d40-1e52-4a5f-af33-e4b8c35d1f9d"/>
@@ -2125,9 +2125,9 @@
             <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
                 id="e472610a-6fd6-4a29-bdca-9b8d459d6e64" name="inPrepare a serving of coffee"/>
             <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
-                id="17c0cc0b-b48f-42a0-a8d6-5316d94bb723" name="outServing request"/>
+                id="17c0cc0b-b48f-42a0-a8d6-5316d94bb723" name="outServing request (prepare)"/>
             <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
-                id="9785b4f4-9910-4b40-9156-d14ef0a41824" name="outServing request"/>
+                id="9785b4f4-9910-4b40-9156-d14ef0a41824" name="outServing request (ready state)"/>
             <ownedFunctionRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionRealization"
                 id="b56a71fe-4d5c-4e7f-966f-90b66cefac85" targetElement="#50291089-5a75-4ef2-ad24-d800694b4a32"
                 sourceElement="#6f4ebab9-e934-4e0c-b39d-01b74e631a8f"/>
@@ -2192,9 +2192,9 @@
               id="c1888128-0992-4d7b-83c9-c0223de321b7" name="Indicate equipment status"
               description="The equipment shows its state to the drinker. Supports: Make the equipment ready for use; Keep the equipment supplied with water. Draft: NOTE-0007.">
             <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
-                id="4a32e582-9580-4e30-958b-6239f335377d" name="inEquipment status"/>
+                id="4a32e582-9580-4e30-958b-6239f335377d" name="inEquipment status (ready)"/>
             <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
-                id="342f977c-6f39-4a25-b7a6-a7b4c0a96240" name="inEquipment status"/>
+                id="342f977c-6f39-4a25-b7a6-a7b4c0a96240" name="inEquipment status (descaling)"/>
             <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
                 id="be9778d6-f520-4361-8d3b-65b3cfee22cb" name="outEquipment status"/>
             <ownedFunctionRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionRealization"
@@ -2263,9 +2263,9 @@
             <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
                 id="f88b034b-d5c9-470d-b3e2-9521281ef114" name="inUsed coffee remains and packaging"/>
             <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
-                id="075cd3f9-3ef2-4334-b002-d0cdb0762378" name="inUsed cleaning liquid"/>
+                id="075cd3f9-3ef2-4334-b002-d0cdb0762378" name="inUsed cleaning liquid (descale)"/>
             <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
-                id="e2f0ed15-b440-4ed4-9934-4db641fd34e7" name="inUsed cleaning liquid"/>
+                id="e2f0ed15-b440-4ed4-9934-4db641fd34e7" name="inUsed cleaning liquid (rinse)"/>
             <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
                 id="d07765ec-fb4d-44ac-8bb9-e9fb547485fa" name="outUsed coffee remains and packaging"/>
             <ownedFunctionRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionRealization"
@@ -2293,9 +2293,9 @@
               id="ddc2be74-9f1c-4634-9cc8-df99685800b9" name="Provide electrical power"
               description="The utilities supply provides electrical power. Supports: Make the equipment ready for use; Return to readiness after idle. Draft: NOTE-0007.">
             <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
-                id="292d74a3-f06f-481b-bf56-0d71624f3df7" name="outElectrical power"/>
+                id="292d74a3-f06f-481b-bf56-0d71624f3df7" name="outElectrical power (conditioning)"/>
             <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
-                id="e40e6d9a-e32e-4d14-ba5c-1a36362e6d64" name="outElectrical power"/>
+                id="e40e6d9a-e32e-4d14-ba5c-1a36362e6d64" name="outElectrical power (idle)"/>
             <ownedFunctionRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionRealization"
                 id="1e204177-301f-478c-b102-c740389d32ed" targetElement="#681f2ab8-c54c-499f-8e8b-118e4b8d0ddc"
                 sourceElement="#ddc2be74-9f1c-4634-9cc8-df99685800b9"/>
@@ -4688,19 +4688,19 @@
                   sourceElement="#2e37af4a-8b92-45d9-ac90-14e24124cbcb"/>
             </inputs>
             <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
-                id="47de9173-a62f-4a0b-b8a6-33dff8b9c60f" name="outWater">
+                id="47de9173-a62f-4a0b-b8a6-33dff8b9c60f" name="outWater (store)">
               <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
                   id="eca6d041-ab44-469b-a1ac-e289b8bd0537" targetElement="#f7e28b65-2971-4c48-95cc-43de21d57938"
                   sourceElement="#47de9173-a62f-4a0b-b8a6-33dff8b9c60f"/>
             </outputs>
             <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
-                id="85c192a9-6314-44a0-8c37-373a2586917f" name="outWater">
+                id="85c192a9-6314-44a0-8c37-373a2586917f" name="outWater (maintain)">
               <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
                   id="3c847b07-5df7-4e21-93ba-7ea245537f89" targetElement="#750729a5-60be-4b34-ba44-76a10b012866"
                   sourceElement="#85c192a9-6314-44a0-8c37-373a2586917f"/>
             </outputs>
             <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
-                id="2bd46ed4-3603-4ff9-8ee9-7ef6c84f564d" name="outWater">
+                id="2bd46ed4-3603-4ff9-8ee9-7ef6c84f564d" name="outWater (rinse)">
               <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
                   id="e21344d9-cd92-412f-ae6f-29eccd73c47b" targetElement="#493ac021-b51a-4d62-9202-3d433b37dc43"
                   sourceElement="#2bd46ed4-3603-4ff9-8ee9-7ef6c84f564d"/>
@@ -4726,13 +4726,13 @@
                   sourceElement="#b1782b80-643f-4475-b029-e1066e3d2c98"/>
             </inputs>
             <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
-                id="0bccd8cb-7f10-4cef-9e11-f926fc6ca7fe" name="outEquipment status">
+                id="0bccd8cb-7f10-4cef-9e11-f926fc6ca7fe" name="outEquipment status (maintain)">
               <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
                   id="90613c2a-ce54-48b8-a3a4-872cecbf1afe" targetElement="#0bbda196-7f39-4874-8fdd-da2780fe3898"
                   sourceElement="#0bccd8cb-7f10-4cef-9e11-f926fc6ca7fe"/>
             </outputs>
             <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
-                id="7499f364-c780-4f11-a2e9-343cbe4f1e27" name="outEquipment status">
+                id="7499f364-c780-4f11-a2e9-343cbe4f1e27" name="outEquipment status (safety)">
               <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
                   id="24e3c4d8-4fda-4dfd-be76-00df56281f4a" targetElement="#8546ed38-6ed4-4b1a-91c2-ce694090f621"
                   sourceElement="#7499f364-c780-4f11-a2e9-343cbe4f1e27"/>
@@ -4977,13 +4977,13 @@
               id="929894fa-0639-4fab-bc7c-714c390c9076" name="Indicate equipment status"
               description="The equipment shows its state to the drinker. Supports: Make the equipment ready for use; Keep the equipment supplied with water. Draft: NOTE-0007.">
             <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
-                id="7dd1cec8-f30b-4a61-9565-7ca1167ddab2" name="inEquipment status">
+                id="7dd1cec8-f30b-4a61-9565-7ca1167ddab2" name="inEquipment status (ready)">
               <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
                   id="97d94b8f-3524-4071-96d7-99e43be32d01" targetElement="#4a32e582-9580-4e30-958b-6239f335377d"
                   sourceElement="#7dd1cec8-f30b-4a61-9565-7ca1167ddab2"/>
             </inputs>
             <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
-                id="eebb5420-65f8-4103-80f6-26550a0720f3" name="inEquipment status">
+                id="eebb5420-65f8-4103-80f6-26550a0720f3" name="inEquipment status (descaling)">
               <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
                   id="70ab9fee-68b5-449e-b339-be4ebd0782da" targetElement="#342f977c-6f39-4a25-b7a6-a7b4c0a96240"
                   sourceElement="#eebb5420-65f8-4103-80f6-26550a0720f3"/>
@@ -5164,13 +5164,13 @@
                   sourceElement="#05f6e9fc-e93e-430a-9747-de304a4c04f6"/>
             </inputs>
             <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
-                id="c87d6231-08a7-4dca-9211-dc9c02e7b775" name="inUsed cleaning liquid">
+                id="c87d6231-08a7-4dca-9211-dc9c02e7b775" name="inUsed cleaning liquid (descale)">
               <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
                   id="d170c17e-bae6-4e42-b6b9-77edb50ffcc6" targetElement="#075cd3f9-3ef2-4334-b002-d0cdb0762378"
                   sourceElement="#c87d6231-08a7-4dca-9211-dc9c02e7b775"/>
             </inputs>
             <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
-                id="c72e12d1-a0d1-4d96-bfe4-098b6d65691f" name="inUsed cleaning liquid">
+                id="c72e12d1-a0d1-4d96-bfe4-098b6d65691f" name="inUsed cleaning liquid (rinse)">
               <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
                   id="1d96fc36-0ac1-4bdf-9369-c5305b858a59" targetElement="#e2f0ed15-b440-4ed4-9934-4db641fd34e7"
                   sourceElement="#c72e12d1-a0d1-4d96-bfe4-098b6d65691f"/>
@@ -5246,11 +5246,11 @@
                     sourceElement="#7edf1132-ea0c-42fa-b4f3-bed9f2dca9de"/>
               </outputs>
               <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
-                  id="6fdda0bc-fca7-4f2d-b1ec-016f3e6396dc" name="outUser action"/>
+                  id="6fdda0bc-fca7-4f2d-b1ec-016f3e6396dc" name="outUser action (sharp)"/>
               <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
-                  id="9adc4b1f-f06d-48fe-ac80-82d7b151672d" name="outUser action"/>
+                  id="9adc4b1f-f06d-48fe-ac80-82d7b151672d" name="outUser action (electrical)"/>
               <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
-                  id="acdcb441-fd62-4590-af76-78ee0d377b87" name="outUser action"/>
+                  id="acdcb441-fd62-4590-af76-78ee0d377b87" name="outUser action (hot)"/>
             </ownedFunctions>
             <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
                 id="0f46de99-0c15-48f0-a269-ddfb07bc2618" name="Protect from hot components"
