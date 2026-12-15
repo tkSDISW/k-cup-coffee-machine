@@ -5607,6 +5607,12 @@
               description="PR5. The sensed water level is shown to the drinker when more water is needed. Draft: DEC-0033."
               target="#a009413c-546f-4b8a-b24c-7f4ae9139b1a" source="#44430807-84b5-4090-8ef3-3e56bdcc0b9e"
               exchangedItems="#c73d6699-a812-4ee0-ba98-0e1f6d543908"/>
+          <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
+              id="9ff1ed69-8df7-44a6-92ae-a4c54fc0c058" description="PR6. The drinker presses the wake button, and the equipment receives the request. Draft: DEC-0036."
+              name="Wake request" source="#37e9cd22-2e96-46ba-b992-984a5052a1d9" target="#bad4cf85-793a-4fbf-ac01-da130aa57baa"/>
+          <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
+              id="0fef1759-b519-4bf2-882d-ee67bc78ebcd" description="PR6. The received wake request goes on to manage the equipment&amp;#x27;s states, which start the heating. Draft: DEC-0036."
+              name="Wake request" source="#5222cf27-b2d8-4129-b8ba-d58c3ac9e676" target="#e551aadc-4008-4ca7-b0d1-0a4509bc88b8"/>
         </ownedLogicalFunctions>
       </ownedFunctionPkg>
       <ownedAbstractCapabilityPkg xsi:type="org.polarsys.capella.core.data.la:CapabilityRealizationPkg"
