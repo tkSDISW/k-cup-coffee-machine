@@ -5952,7 +5952,7 @@
               sourceElement="#9e87860d-1ccc-4485-ac4f-2c96d9074c8d"/>
         </ownedComponentExchanges>
         <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
-            id="fb351341-fb39-4ab0-824a-f42d8c75dece" name="H SS-CD" description="What the serving station captured is cleared by the drinker. Carries the functional exchange Spills and drips. Draft: DEC-0035."
+            id="fb351341-fb39-4ab0-824a-f42d8c75dece" name="H SS-CD" description="What the serving station delivers and captures reaches the drinker: the served coffee, and the spills and drips for the drinker to clear. Carries the functional exchanges Served coffee and Spills and drips. Draft: DEC-0039."
             source="#3be276f7-6d1b-4b25-97ce-3d43f10461df" target="#902898ba-4797-4377-861e-53b5dd93a4a4"
             kind="FLOW">
           <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
@@ -6019,7 +6019,7 @@
                 sourceElement="#1a29c237-b9b5-4926-b8b0-52d608b86e0f"/>
           </ownedComponentExchanges>
           <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
-              id="3a6c8524-a3ae-42ec-8f82-19baa5f1988d" name="I OI-BC" description="The drinker&amp;#x27;s serving request passes from the operator interface to the brew controller. Carries the functional exchange Serving request. Draft: DEC-0038."
+              id="3a6c8524-a3ae-42ec-8f82-19baa5f1988d" name="I OI-BC" description="Information between the operator interface and the brew controller. Carries the serving request and the wake request to the brew controller, and the equipment status (ready, or descaling due) and the low water indication back to the operator interface to be shown. Carries the functional exchanges Serving request, Wake request, Equipment status (two) and Low water indication. Draft: DEC-0039."
               source="#6849c09e-c19a-4837-9407-46c5204760ef" target="#bf9d648f-b93c-4765-9101-8242ee22e6d1"
               kind="FLOW">
             <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
@@ -6039,7 +6039,7 @@
                 sourceElement="#3a6c8524-a3ae-42ec-8f82-19baa5f1988d"/>
           </ownedComponentExchanges>
           <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
-              id="c117cc7c-da77-4679-ab04-d23760efdfcf" name="I WH-BC" description="The command to turn the heater on or off passes from the brew controller to the water heater. Carries the functional exchange Heat command. Draft: DEC-0038."
+              id="c117cc7c-da77-4679-ab04-d23760efdfcf" name="I WH-BC" description="Information between the brew controller and the water heater. Carries the heat command (with its On and Off values) to the water heater, and the water temperature and the idle status of the heater&amp;#x27;s power control back to the brew controller. Carries the functional exchanges Heat command, Water temperature and Equipment status. Draft: DEC-0039."
               source="#8b3ab684-ece0-4598-98b7-ded65698a75e" target="#0215bf52-07f6-4c8a-b8c3-93adb4f19bf8"
               kind="FLOW">
             <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
