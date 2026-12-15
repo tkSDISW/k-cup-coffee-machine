@@ -5952,7 +5952,7 @@
               sourceElement="#9e87860d-1ccc-4485-ac4f-2c96d9074c8d"/>
         </ownedComponentExchanges>
         <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
-            id="fb351341-fb39-4ab0-824a-f42d8c75dece" name="H CD-SH" description="What the serving station captured is cleared by the drinker. Carries the functional exchange Spills and drips. Draft: DEC-0035."
+            id="fb351341-fb39-4ab0-824a-f42d8c75dece" name="H SS-CD" description="What the serving station captured is cleared by the drinker. Carries the functional exchange Spills and drips. Draft: DEC-0035."
             source="#3be276f7-6d1b-4b25-97ce-3d43f10461df" target="#902898ba-4797-4377-861e-53b5dd93a4a4"
             kind="FLOW">
           <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"

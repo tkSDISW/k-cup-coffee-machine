@@ -219,7 +219,7 @@
         <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/logical.odesign#//@ownedViewpoints[name='Logical%20Architecture']/@ownedRepresentations[name='Logical%20Architecture%20Blank']"/>
         <target xmi:type="org.polarsys.capella.core.data.la:LogicalComponentPkg" href="K%20Cup%20Coffee%20Maker.capella#a4ffd926-9e63-41ed-9a50-3b910c2a536e"/>
       </ownedRepresentationDescriptors>
-      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_sEfXoPgmEfGxtcyeK2XvgA" name="[LAB] Prepare Serving of Coffee" repPath="#_sEcUUvgmEfGxtcyeK2XvgA" changeId="1797349016476">
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_sEfXoPgmEfGxtcyeK2XvgA" name="[LAB] Prepare Serving of Coffee" repPath="#_sEcUUvgmEfGxtcyeK2XvgA" changeId="1797349418223">
         <eAnnotations xmi:type="description:DAnnotation" uid="_sEcUUPgmEfGxtcyeK2XvgA" source="https://www.polarsys.org/capella/dannotation/DesactivatedFilters">
           <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_sEpIoPgmEfGxtcyeK2XvgA" key="hide.computed.component.exchanges.filter" value="true"/>
           <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_sEpIofgmEfGxtcyeK2XvgA" key="hide.computed.physical.links.filter" value="true"/>
@@ -74329,7 +74329,7 @@
       </ownedStyle>
       <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/logical.odesign#//@ownedViewpoints[name='Logical%20Architecture']/@ownedRepresentations[name='Logical%20Architecture%20Blank']/@defaultLayer/@edgeMappings[name='LAB%20DataFlow%20between%20Logical%20Components']"/>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_sEexKPgmEfGxtcyeK2XvgA" name="H CD-SH" sourceNode="_sEeK2fgmEfGxtcyeK2XvgA" targetNode="_sEeJlfgmEfGxtcyeK2XvgA">
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_sEexKPgmEfGxtcyeK2XvgA" name="H SS-CD" sourceNode="_sEeK2fgmEfGxtcyeK2XvgA" targetNode="_sEeJlfgmEfGxtcyeK2XvgA">
       <target xmi:type="org.polarsys.capella.core.data.fa:ComponentExchange" href="K%20Cup%20Coffee%20Maker.capella#fb351341-fb39-4ab0-824a-f42d8c75dece"/>
       <semanticElements xmi:type="org.polarsys.capella.core.data.fa:ComponentExchange" href="K%20Cup%20Coffee%20Maker.capella#fb351341-fb39-4ab0-824a-f42d8c75dece"/>
       <ownedStyle xmi:type="diagram:EdgeStyle" uid="_sEexKfgmEfGxtcyeK2XvgA" targetArrow="NoDecoration" centered="Both" strokeColor="74,74,151">
