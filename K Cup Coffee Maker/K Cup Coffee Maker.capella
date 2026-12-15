@@ -6032,6 +6032,50 @@
                 id="f5d069ba-4187-4db7-8556-4c6f92ac517b" targetElement="#0fef1759-b519-4bf2-882d-ee67bc78ebcd"
                 sourceElement="#15fafb10-d1ea-48eb-8e14-028fee5fbf41"/>
           </ownedComponentExchanges>
+          <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+              id="3a6c8524-a3ae-42ec-8f82-19baa5f1988d" description="The drinker&amp;#x27;s serving request passes from the operator interface to the brew controller. Carries the functional exchange Serving request. Draft: DEC-0038."
+              kind="FLOW" name="I Serving request" source="#6849c09e-c19a-4837-9407-46c5204760ef"
+              target="#bf9d648f-b93c-4765-9101-8242ee22e6d1"/>
+          <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+              id="29160f78-2ed6-4612-9992-8bb26ac0e17e" description="The equipment&amp;#x27;s status, ready or needing descaling, passes from the brew controller to the operator interface to be shown. Carries the functional exchange Equipment status from Manage States and from Report need for descaling. Draft: DEC-0038."
+              kind="FLOW" name="I Equipment status" source="#65f72ff5-b250-49d9-a723-c6775b7b033d"
+              target="#23f000f3-75e6-47ea-9ef4-302b3edf22e1"/>
+          <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+              id="dcbd4c37-139a-4abf-a082-f6f79a5bb3d3" description="The indication that more water is needed passes from the brew controller to the operator interface to be shown. Carries the functional exchange Low water indication. Draft: DEC-0038."
+              kind="FLOW" name="I Low water indication" source="#ef9c0cf2-2e7a-4ae4-9c43-4908a336e4e8"
+              target="#8aaca9d0-231c-494c-83a9-db70001501a7"/>
+          <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+              id="c117cc7c-da77-4679-ab04-d23760efdfcf" description="The command to turn the heater on or off passes from the brew controller to the water heater. Carries the functional exchange Heat command. Draft: DEC-0038."
+              kind="FLOW" name="I Heat command" source="#8b3ab684-ece0-4598-98b7-ded65698a75e"
+              target="#0215bf52-07f6-4c8a-b8c3-93adb4f19bf8"/>
+          <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+              id="0e6db624-bd28-4b61-a891-71f61f22f28f" description="The idle state reported by the water heater&amp;#x27;s power control passes to the brew controller. Carries the functional exchange Equipment status from Control heater power. Draft: DEC-0038."
+              kind="FLOW" name="I Equipment status" source="#362460e9-4b64-4c84-8383-bc346f11b150"
+              target="#a5c15bed-c77c-4e2f-a599-f0494c3a81f0"/>
+          <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+              id="5696f250-ec72-472e-91cf-0b2e387f40e8" description="The temperature of the heated water passes from the water heater to the brew controller. Carries the functional exchange Water temperature. Draft: DEC-0038."
+              kind="FLOW" name="I Water temperature" source="#88da04d8-94d4-497b-bd67-67355b01bb99"
+              target="#ac13e949-a443-42c9-84d1-e558d0524817"/>
+          <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+              id="e0c200ab-5620-4a2e-b1ba-3feeae134cb6" description="The sensed water level passes from the water reservoir to the brew controller. Carries the functional exchange Water level. Draft: DEC-0038."
+              kind="FLOW" name="I Water level" source="#cebec667-82fe-4d5c-8b72-b130b43c9505"
+              target="#b49df3c8-cee2-48c7-b3b8-e85ed28bc359"/>
+          <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+              id="27ed7b1d-6fca-42c1-ab4c-5e0afb7b10c6" description="The command to start or stop the pump passes from the brew controller to the water delivery. Carries the functional exchange Pump command. Draft: DEC-0038."
+              kind="FLOW" name="I Pump command" source="#9558951c-e014-4457-83cd-67fcf04dcdd2"
+              target="#88210080-a273-437f-aa36-7346ca84c20d"/>
+          <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+              id="219b21c9-ba22-4110-b8a4-92f76921cbfa" description="Electrical power reaches the brew controller from power management, which starts the equipment in idle on plug-in. Carries the functional exchange Electrical power. Draft: DEC-0038."
+              kind="FLOW" name="E Electrical power" source="#dbd45b9e-e0df-485b-aa84-52a20da57a9f"
+              target="#520622a7-e903-4578-9516-fa24f09e9fec"/>
+          <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+              id="33b88114-34a8-4a04-892e-fd5b940b4289" description="Power for heating the water passes from power management to the water heater. Carries the functional exchange Heating power. Draft: DEC-0038."
+              kind="FLOW" name="E Heating power" source="#debf3909-d514-4194-a3bf-a140b96bbc22"
+              target="#c021d880-f066-43a9-afe1-10d71d04a57d"/>
+          <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+              id="da24bb4e-8a3f-4f10-b987-42ee8f3bda94" description="Power for moving the water passes from power management to the water delivery. Carries the functional exchange Pump power. Draft: DEC-0038."
+              kind="FLOW" name="E Pump power" source="#1d5f3e41-776f-4cca-9dd3-4b3e3ace9306"
+              target="#2eeae0bb-662e-4557-a5b5-2b0cee4b7708"/>
           <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="8fbd45ff-3015-4e6b-977e-b7b53a4fbae7"
               name="Operator Interface" abstractType="#4b927959-bd5a-4792-9f31-cdfa3233353d"/>
           <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="30027563-20f5-441a-af30-7f00261638b6"
