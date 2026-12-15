@@ -5853,6 +5853,12 @@
         </ownedExchangeItems>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
             id="c84f6d9b-9860-470b-bfe5-0c18cb6b6b5b" name="Pump Command = Off"/>
+        <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
+            id="58ff2920-0af5-4203-b843-fca2f86b82bb" description="Electrical power used to heat the water. Draft: DEC-0037."
+            name="Heating power"/>
+        <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
+            id="f1a5f120-7d52-4e8e-b381-ff4e84ea9b2b" description="Electrical power used to move the water to the brew. Draft: DEC-0037."
+            name="Pump power"/>
         <ownedDataValues xsi:type="org.polarsys.capella.core.data.information.datavalue:StringReference"
             id="6e309017-816b-4fe5-8750-381c9ef54383" name="StringReference 1"/>
         <ownedClasses xsi:type="org.polarsys.capella.core.data.information:Class"
