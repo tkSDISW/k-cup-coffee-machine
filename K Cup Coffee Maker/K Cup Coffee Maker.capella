@@ -6388,6 +6388,9 @@
                   id="79be9e6c-c0ac-4728-ad52-f97464db8748" targetElement="#fbbdbf6d-c3d1-4366-ab09-86c2c715fa43"
                   sourceElement="#1d5f3e41-776f-4cca-9dd3-4b3e3ace9306"/>
             </ownedFeatures>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="39c53a39-5575-4963-b56f-7f7a09b21aee" kind="FLOW" name="E US-PM"
+                orientation="INOUT"/>
           </ownedLogicalComponents>
           <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
               id="a515d1e5-1609-45d9-b135-e8c443dee0fe" name="Water Reservoir" description="Holds the water supply and senses its level. Draft: DEC-0029.">
@@ -6414,6 +6417,9 @@
                   id="426524da-69ff-491f-abfa-cb294abe35f9" targetElement="#44430807-84b5-4090-8ef3-3e56bdcc0b9e"
                   sourceElement="#cebec667-82fe-4d5c-8b72-b130b43c9505"/>
             </ownedFeatures>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="f771da8d-2ef3-4b29-a47b-183b23e2b773" kind="FLOW" name="M CD-WR"
+                orientation="INOUT"/>
           </ownedLogicalComponents>
           <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
               id="3dd80483-99dc-4e13-9f6c-ee18756c24cc" name="Water Heater" description="Heats the water to brewing temperature and senses its temperature. Draft: DEC-0029.">
@@ -6504,6 +6510,12 @@
                   id="ef2518f9-8236-43c0-8283-c250467929ec" targetElement="#6ef15690-fa48-43bf-be4a-7c23a3f27c81"
                   sourceElement="#2eeae0bb-662e-4557-a5b5-2b0cee4b7708"/>
             </ownedFeatures>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="0fae7e7f-2809-45d9-95b4-5d94a5aaaa68" kind="FLOW" name="M CD-WD"
+                orientation="INOUT"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="a0f8a4f3-ed61-4643-bf81-0e23d0c55e32" kind="FLOW" name="M WD-WA"
+                orientation="INOUT"/>
           </ownedLogicalComponents>
           <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
               id="a2b91ac2-5745-4729-a2eb-7f66229d5ecb" name="Supply Holder" description="Holds, opens and contains the coffee supply during brewing, detects closure, and lets the used supply be removed. Draft: DEC-0029.">
@@ -6744,6 +6756,30 @@
                 id="b2f08013-4970-47f8-b2c9-427d78943b6e" targetElement="#37e9cd22-2e96-46ba-b992-984a5052a1d9"
                 sourceElement="#ba0ae214-8241-4e98-add1-e00c8cc67d92"/>
           </ownedFeatures>
+          <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+              id="24d6eee8-7b2e-40c8-99c0-6f833de754a6" kind="FLOW" name="M SC-CD"
+              orientation="INOUT"/>
+          <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+              id="a850e1e3-4303-43d5-a193-4e20b908e47f" kind="FLOW" name="H SC-CD"
+              orientation="INOUT"/>
+          <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+              id="3d422e9c-7620-4ac2-914f-e435db848a4d" kind="FLOW" name="M CD-WA"
+              orientation="INOUT"/>
+          <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+              id="a500e7b1-e0be-4922-9a20-6e6259a10c83" kind="FLOW" name="M US-CD"
+              orientation="INOUT"/>
+          <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+              id="b19ebc36-1b68-4e94-9212-15804fba926a" kind="FLOW" name="M CD-WR"
+              orientation="INOUT"/>
+          <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+              id="8fc0a9c6-ab0c-4532-81dc-ec552d2944d9" kind="FLOW" name="M CD-WD"
+              orientation="INOUT"/>
+          <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+              id="9f86c66f-f4e2-4959-b102-f24a641f671d" kind="FLOW" name="H CD-ES"
+              orientation="INOUT"/>
+          <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+              id="a52fedbe-c9c7-4d47-983a-223f9832f749" kind="FLOW" name="M ES-CD"
+              orientation="INOUT"/>
           <ownedComponentRealizations xsi:type="org.polarsys.capella.core.data.cs:ComponentRealization"
               id="7cae97be-8f48-452d-8abc-d1cd9bf87dc5" targetElement="#48cec2d7-a992-4ee4-b460-0d5af5d65ac0"
               sourceElement="#0583c8ed-0050-47aa-b8ad-81700287375c"/>
@@ -6751,6 +6787,12 @@
         <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
             id="e44b5374-5cec-4435-a2ac-2b6ea4f4143d" name="Coffee Supply Chain" description="Producers, packagers, retailers and delivery services that provide ready-to-use coffee supplies to the drinker. For this model the relevant outputs are the supplies and their packaging; growing, roasting and shipping the coffee itself are outside the boundary (DEC-0009)."
             actor="true">
+          <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+              id="4061c681-4c46-4b23-b461-286ae7188d95" kind="FLOW" name="M SC-CD"
+              orientation="INOUT"/>
+          <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+              id="fdcbf0a9-98dd-47f8-8e47-450d8189b4cb" kind="FLOW" name="H SC-CD"
+              orientation="INOUT"/>
           <ownedTraces xsi:type="org.polarsys.capella.core.data.capellacommon:TransfoLink"
               id="43145a5f-85e7-4bb5-a924-c19a33e32708" targetElement="#ec114f4a-c944-48f2-bff3-a1413aae7d29"
               sourceElement="#18f94ab4-6130-4e81-a9f2-dd2b16d12254"/>
@@ -6770,6 +6812,12 @@
         <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
             id="6adb67c2-1492-4bd6-a680-08dfffeadbb8" name="Utilities Supply" description="Provides the water and the electrical power that the equipment uses. One combined entity for now; water and power can be split later if the exchanges need it."
             actor="true">
+          <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+              id="2c49a2fd-3b5e-4e9f-a3a4-569931a34a65" kind="FLOW" name="M US-CD"
+              orientation="INOUT"/>
+          <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+              id="e53a9a71-9dd7-4ce5-b0c0-fac52c2f2232" kind="FLOW" name="E US-PM"
+              orientation="INOUT"/>
           <ownedTraces xsi:type="org.polarsys.capella.core.data.capellacommon:TransfoLink"
               id="30a4c182-eaea-4ee9-af06-7d4ae1104583" targetElement="#c6111126-f731-41c2-adfc-ba921cabd608"
               sourceElement="#19155d9c-1d16-465c-a2fa-2ab69b254071"/>
@@ -6789,6 +6837,12 @@
         <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
             id="d0a0f461-5334-4a8d-8cf6-f05a9c1dcbec" name="Waste Handling" description="The household and municipal routes that receive what the drinker discards: used coffee remains and packaging. This is where recycling, composting or disposal happens, and where the waste goals (coffee in, coffee out) are measured."
             actor="true">
+          <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+              id="3c6f5236-54a7-4b56-9d2f-fade0a207708" kind="FLOW" name="M CD-WA"
+              orientation="INOUT"/>
+          <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+              id="7c375fa3-517f-4c43-8ebb-e60b4ac3281c" kind="FLOW" name="M WD-WA"
+              orientation="INOUT"/>
           <ownedTraces xsi:type="org.polarsys.capella.core.data.capellacommon:TransfoLink"
               id="51937dd8-5206-482e-ad40-5c89d19d6d63" targetElement="#286b69ac-dfbe-49c4-abf3-694da27a4a1a"
               sourceElement="#41835623-cfc4-40c2-a824-0cd48c6996f3"/>
@@ -6808,6 +6862,12 @@
         <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
             id="28d7cab6-ccea-470b-bc1b-9fd31a9cad9d" name="Equipment Support" description="The manufacturer&amp;#x27;s support services that help the drinker with the equipment: guidance, replacement parts and warranty service."
             actor="true">
+          <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+              id="31f87b25-fcd1-458d-9f36-8d02560cf8bc" kind="FLOW" name="H CD-ES"
+              orientation="INOUT"/>
+          <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+              id="116b57d2-e6fe-4703-9c12-d5de93f2f92e" kind="FLOW" name="M ES-CD"
+              orientation="INOUT"/>
           <ownedTraces xsi:type="org.polarsys.capella.core.data.capellacommon:TransfoLink"
               id="3dc62b66-ee71-4893-ade9-9c754d0b7d60" targetElement="#59c0e178-ca18-40dd-969f-d8f9a5053f1d"
               sourceElement="#bc2e7ccf-eee0-47b1-94b4-3e6b5c8903a8"/>
