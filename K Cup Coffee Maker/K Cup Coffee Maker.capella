@@ -5871,6 +5871,10 @@
               id="95f06faa-e592-402d-a203-3cef5814b07a" targetElement="#2279ddf1-9625-4b28-bdb2-3042fc21ce44"
               sourceElement="#f3811869-a7d4-4357-bf14-df7950674b95"/>
         </ownedComponentExchanges>
+        <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+            id="c16612cf-6a90-4901-ab3c-e557b06816b5" description="The drinker&amp;#x27;s wake request passes to the operator interface by the wake button. Carries the functional exchange Wake request from Wake the equipment. Draft: DEC-0036."
+            kind="FLOW" name="H Wake request" source="#ba0ae214-8241-4e98-add1-e00c8cc67d92"
+            target="#339a0d0d-6a53-456d-979e-67a796e46887"/>
         <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
             id="f4c1abd6-2498-43aa-bab7-0ab4cac7208d" name="Logical System">
           <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
@@ -5904,6 +5908,10 @@
                 id="8bb1d0de-56ae-4a32-a5bc-f6e7dec032d5" targetElement="#991e77e6-e26e-4cb2-b340-12d317c4c5db"
                 sourceElement="#1a29c237-b9b5-4926-b8b0-52d608b86e0f"/>
           </ownedComponentExchanges>
+          <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+              id="15fafb10-d1ea-48eb-8e14-028fee5fbf41" description="The received wake request passes from the operator interface to the brew controller. Carries the functional exchange Wake request from Receive the wake request. Draft: DEC-0036."
+              kind="FLOW" name="I Wake request" source="#4574084e-b4b9-4a00-8635-a6b6d758a0a4"
+              target="#76896e54-2b33-468e-a32e-33d37cc54f58"/>
           <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="8fbd45ff-3015-4e6b-977e-b7b53a4fbae7"
               name="Operator Interface" abstractType="#4b927959-bd5a-4792-9f31-cdfa3233353d"/>
           <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="30027563-20f5-441a-af30-7f00261638b6"
