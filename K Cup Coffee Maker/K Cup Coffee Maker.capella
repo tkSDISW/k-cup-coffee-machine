@@ -5712,6 +5712,10 @@
               id="1545c228-645d-4f48-a6c8-6a89b6fafadc" name="Water level" description="PR6. The sensed water level goes to the management of states, which goes idle when the level is too low and shows the need for water. Draft: DEC-0037."
               target="#f793db27-6242-4d8f-8e52-951548490e8d" source="#44430807-84b5-4090-8ef3-3e56bdcc0b9e"
               exchangedItems="#dce7daca-1156-48ec-abd4-0ba6350bdc46"/>
+          <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
+              id="998654e1-89ff-41b0-ae58-db0714171b61" description="PR8. Support sends replacement parts to the drinker. Draft: DEC-0040."
+              name="Replacement parts" source="#8a07fb7e-f551-4345-b340-b42012c07828"
+              target="#c553572a-d061-433f-9ddb-d4f265b11db0"/>
         </ownedLogicalFunctions>
       </ownedFunctionPkg>
       <ownedAbstractCapabilityPkg xsi:type="org.polarsys.capella.core.data.la:CapabilityRealizationPkg"
@@ -6003,6 +6007,46 @@
               id="02fa36a3-a8df-40ca-aaf7-bb27b7817101" targetElement="#9ff1ed69-8df7-44a6-92ae-a4c54fc0c058"
               sourceElement="#c16612cf-6a90-4901-ab3c-e557b06816b5"/>
         </ownedComponentExchanges>
+        <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+            id="7bde8b58-3f69-4b1a-b61f-e9a6fd11f3f1" description="Ready-to-use coffee supplies pass from the coffee supply chain to the drinker. Carries the functional exchange Coffee supplies. Draft: DEC-0040."
+            kind="FLOW" name="M SC-CD" source="#4061c681-4c46-4b23-b461-286ae7188d95"
+            target="#24d6eee8-7b2e-40c8-99c0-6f833de754a6"/>
+        <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+            id="d1678e1f-7373-477e-b631-f2bc037dea9a" description="The disposal guidance marked on the packaging reaches the drinker from the coffee supply chain. Carries the functional exchange Disposal guidance. Draft: DEC-0040."
+            kind="FLOW" name="H SC-CD" source="#fdcbf0a9-98dd-47f8-8e47-450d8189b4cb"
+            target="#a850e1e3-4303-43d5-a193-4e20b908e47f"/>
+        <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+            id="b656281b-9ac4-4bdf-b127-47b9f584cff1" description="The drinker hands the used coffee remains and packaging to waste handling. Carries the functional exchange Used coffee remains and packaging. Draft: DEC-0040."
+            kind="FLOW" name="M CD-WA" source="#3d422e9c-7620-4ac2-914f-e435db848a4d"
+            target="#3c6f5236-54a7-4b56-9d2f-fade0a207708"/>
+        <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+            id="96955ef3-fae8-4653-a3c2-ae07a9986187" description="Water passes from the utilities supply to the drinker. Carries the functional exchange Water. Draft: DEC-0040."
+            kind="FLOW" name="M US-CD" source="#2c49a2fd-3b5e-4e9f-a3a4-569931a34a65"
+            target="#a500e7b1-e0be-4922-9a20-6e6259a10c83"/>
+        <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+            id="b51da21b-4489-47fe-b0d4-7380b9f2ce92" description="The drinker fills the water reservoir with water. Carries the functional exchange Water (store). Draft: DEC-0040."
+            kind="FLOW" name="M CD-WR" source="#b19ebc36-1b68-4e94-9212-15804fba926a"
+            target="#f771da8d-2ef3-4b29-a47b-183b23e2b773"/>
+        <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+            id="a149ffa3-49ff-44b6-944a-fbc8276f7ed5" description="The drinker supplies fresh water for the rinse to the water delivery. Carries the functional exchange Water (rinse). Draft: DEC-0040."
+            kind="FLOW" name="M CD-WD" source="#8fc0a9c6-ab0c-4532-81dc-ec552d2944d9"
+            target="#0fae7e7f-2809-45d9-95b4-5d94a5aaaa68"/>
+        <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+            id="7cbabafa-e211-4ae0-80d5-4277cc6ed8db" description="The liquid left after descaling and after rinsing passes from the water delivery to waste handling. Carries the functional exchanges Used cleaning liquid (descale) and Used cleaning liquid (rinse). Draft: DEC-0040."
+            kind="FLOW" name="M WD-WA" source="#a0f8a4f3-ed61-4643-bf81-0e23d0c55e32"
+            target="#7c375fa3-517f-4c43-8ebb-e60b4ac3281c"/>
+        <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+            id="ca29edad-25a7-4703-861b-1970fae0b91e" description="Electrical power passes from the utilities supply to power management while the equipment is idle. Carries the functional exchange Electrical power. Draft: DEC-0040."
+            kind="FLOW" name="E US-PM" source="#e53a9a71-9dd7-4ce5-b0c0-fac52c2f2232"
+            target="#39c53a39-5575-4963-b56f-7f7a09b21aee"/>
+        <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+            id="3abecb87-c322-4b51-a53c-960dad9593d6" description="Communication between the drinker and equipment support, in both directions: the support request, the guidance in response and the safety guidance. Carries the functional exchanges Support request, Guidance and Safety guidance. Draft: DEC-0040."
+            kind="FLOW" name="H CD-ES" source="#9f86c66f-f4e2-4959-b102-f24a641f671d"
+            target="#31f87b25-fcd1-458d-9f36-8d02560cf8bc"/>
+        <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+            id="c071dcfb-6551-4a73-bd76-99be668b7bc8" description="Replacement parts are sent from equipment support to the drinker. Carries the functional exchange Replacement parts. Draft: DEC-0040."
+            kind="FLOW" name="M ES-CD" source="#116b57d2-e6fe-4703-9c12-d5de93f2f92e"
+            target="#a52fedbe-c9c7-4d47-983a-223f9832f749"/>
         <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
             id="f4c1abd6-2498-43aa-bab7-0ab4cac7208d" name="K Cup Coffee Maker">
           <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
