@@ -799,14 +799,14 @@
             id="d0140981-4849-4483-a061-3c494c2dcc59" name="Guidance and replacement parts"
             description="The support given in response to a support request. Draft: NOTE-0007."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
-            id="f3dbf739-ea5f-4c1a-88ed-c60bfb7a6197" name="Heat command" description="The instruction that makes the water begin heating again after the equipment reduced its energy use while idle. Carried from Manage States to Heat the water. Draft: DEC-0036."/>
+            id="f3dbf739-ea5f-4c1a-88ed-c60bfb7a6197" name="Heat command" description="The instruction to turn the heater on or off. Carried from the management of states to Control heater power. Draft: DEC-0037."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
             id="e8a8a241-f753-4fea-854e-c4b27cbc61c4" name="Safety guidance" description="Guidance from support on using the equipment safely, including around heat, electricity and sharp parts. Carried from Provide guidance, parts and warranty service to Operate Safely. Draft: DEC-0019 tidy-up."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
             id="5d7fc986-974c-4b0b-9ec0-04ef2bb4ae60" name="Safe operating condition"
             description="The drinker&amp;#x27;s go-ahead that the equipment can be used safely for a serving, based on safety guidance and the equipment&amp;#x27;s status. Carried from Operate Safely to Choose and request the serving. Draft: DEC-0019 tidy-up (assumed; to confirm)."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
-            id="932a7c4c-00d4-4ca0-a6af-4a73b7a63554" name="Pump Command"/>
+            id="932a7c4c-00d4-4ca0-a6af-4a73b7a63554" name="Pump command" description="The instruction to start or stop the pump that moves water to the brew. Carried from the management of states to Move water to the brew. Draft: DEC-0037."/>
         <ownedAssociations xsi:type="org.polarsys.capella.core.data.information:Association"
             id="2fd56656-4819-4055-9464-13258b2f0407" name="DataAssociation1" navigableMembers="#a37293bb-9625-455b-95f2-d4ce94a67d86">
           <ownedMembers xsi:type="org.polarsys.capella.core.data.information:Property"
@@ -4819,7 +4819,7 @@
               <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
                   id="62c9869f-9a57-4832-b527-7a949469bf40" name="inFiltered water"/>
               <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
-                  id="e6cf5f74-15e7-4609-9efc-10cd0a09e11a" name="FIP 2"/>
+                  id="e6cf5f74-15e7-4609-9efc-10cd0a09e11a" name="inHeating power"/>
               <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
                   id="2a9d6a3b-ffd4-4222-837c-96b62fa067c1" name="outWater">
                 <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
@@ -4827,7 +4827,7 @@
                     sourceElement="#2a9d6a3b-ffd4-4222-837c-96b62fa067c1"/>
               </outputs>
               <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
-                  id="bc06a0a4-69ef-48eb-9bdc-38902fd5f347" name="FOP 2"/>
+                  id="bc06a0a4-69ef-48eb-9bdc-38902fd5f347" name="outWater temperature"/>
             </ownedFunctions>
             <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
                 id="9f34d445-e28c-4a64-85a7-8d467026b0fa" name="Store the water" description="The equipment holds the water supply until it is needed. Part of Condition the water. Draft: DEC-0032.">
@@ -4848,7 +4848,7 @@
               <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
                   id="4e6e78c2-9105-42cf-8096-2d4085cca36a" name="inWater level"/>
               <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
-                  id="44430807-84b5-4090-8ef3-3e56bdcc0b9e" name="outLow water indication"/>
+                  id="44430807-84b5-4090-8ef3-3e56bdcc0b9e" name="outWater level"/>
             </ownedFunctions>
             <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
                 id="e3ac92c9-8d77-4192-88fd-6f58e4eea12c" name="Filter the water"
@@ -4881,7 +4881,7 @@
                 id="86c83680-68b9-4327-86b7-6f66ce39b505" name="Move water to the brew"
                 description="The equipment meters the conditioned water and moves it to the point where it meets the coffee supply. Part of Prepare the serving. Draft: DEC-0029.">
               <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
-                  id="6edfa1d8-06b2-4467-94e2-6983cd1ac376" name="inServing request">
+                  id="6edfa1d8-06b2-4467-94e2-6983cd1ac376" name="inPump command">
                 <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
                     id="7b4dc528-6a8c-4778-a29d-42eb7efbb4d7" targetElement="#7649930c-a71b-4100-b1e8-3acf9871b373"
                     sourceElement="#6edfa1d8-06b2-4467-94e2-6983cd1ac376"/>
@@ -4893,7 +4893,7 @@
                     sourceElement="#b7de9021-c8ad-47ba-a54c-e12ff5aa839c"/>
               </inputs>
               <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
-                  id="6ef15690-fa48-43bf-be4a-7c23a3f27c81" name="FIP 3"/>
+                  id="6ef15690-fa48-43bf-be4a-7c23a3f27c81" name="inPump power"/>
               <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
                   id="740e64fe-0e70-4055-bffe-f110df516d8e" name="outWater"/>
             </ownedFunctions>
@@ -5012,18 +5012,19 @@
                     sourceElement="#bcbb736e-b0f0-44e4-8234-ead82e265fa3"/>
               </inputs>
               <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
-                  id="2d4e96fc-9981-4df0-ab54-85a398f11365" name="outElectrical power">
+                  id="2d4e96fc-9981-4df0-ab54-85a398f11365" name="outHeating power">
                 <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
                     id="3fa75951-5f6c-4335-b6d8-7a49906e4121" targetElement="#292d74a3-f06f-481b-bf56-0d71624f3df7"
                     sourceElement="#2d4e96fc-9981-4df0-ab54-85a398f11365"/>
               </outputs>
               <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
-                  id="fbbdbf6d-c3d1-4366-ab09-86c2c715fa43" name="FOP 2"/>
+                  id="fbbdbf6d-c3d1-4366-ab09-86c2c715fa43" name="outPump power"/>
               <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
-                  id="cd9c30ba-fba3-42d4-a8ee-186ac18fae70" name="FOP 3"/>
+                  id="cd9c30ba-fba3-42d4-a8ee-186ac18fae70" name="outElectrical power"/>
             </ownedFunctions>
             <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
-                id="0f6edc42-428c-4390-b41e-e3ad799f5223" name="Reduce energy use when idle">
+                id="0f6edc42-428c-4390-b41e-e3ad799f5223" name="Control heater power"
+                description="The equipment controls the power that goes to the heater: it holds the power back while idle and restores it on a heat command. Supports: Return to readiness after idle. Draft: DEC-0037.">
               <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
                   id="19e3bf6c-a910-417c-9c9c-a7fb0b59fde1" name="inHeat Command">
                 <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
@@ -5031,7 +5032,7 @@
                     sourceElement="#19e3bf6c-a910-417c-9c9c-a7fb0b59fde1"/>
               </inputs>
               <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
-                  id="cb8f44a6-d43c-4a4d-a82c-41e761e19c29" name="inElectrical power">
+                  id="cb8f44a6-d43c-4a4d-a82c-41e761e19c29" name="inHeating power">
                 <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
                     id="3f07b1c8-df16-4a7d-9443-80fcfcf01035" targetElement="#945d2801-652f-4345-a22c-cdfb44684021"
                     sourceElement="#cb8f44a6-d43c-4a4d-a82c-41e761e19c29"/>
@@ -5043,22 +5044,22 @@
                     sourceElement="#07052e8e-2138-49ae-8f42-546faed46cb5"/>
               </outputs>
               <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
-                  id="dd848b1a-baeb-4aa3-be82-ae5343c888fc" name="FOP 2"/>
+                  id="dd848b1a-baeb-4aa3-be82-ae5343c888fc" name="outHeating power"/>
             </ownedFunctions>
             <ownedFunctionRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionRealization"
                 id="76e98897-b3c1-4ace-a80c-85775424a176" targetElement="#f6e8d756-a4ce-4e69-9a13-e97bb1af062d"
                 sourceElement="#25f1a606-c22f-4299-b67a-12aa601b75c4"/>
             <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-                id="0e0cc586-4a32-498c-9a2b-7891bf02bdb7" name="Heating Power" description="PR1. Power for conditioning the water. Draft: NOTE-0007."
+                id="0e0cc586-4a32-498c-9a2b-7891bf02bdb7" name="Heating power" description="PR1. Power for heating the water goes to the control of heater power. Draft: DEC-0037."
                 target="#cb8f44a6-d43c-4a4d-a82c-41e761e19c29" source="#2d4e96fc-9981-4df0-ab54-85a398f11365"
-                exchangedItems="#00802451-859e-4891-965b-89a9c2dbf11e">
+                exchangedItems="#00802451-859e-4891-965b-89a9c2dbf11e #58ff2920-0af5-4203-b843-fca2f86b82bb">
               <ownedFunctionalExchangeRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchangeRealization"
                   id="273efd6e-55d9-445e-a6bb-5511de65f35f" targetElement="#1fbae667-04e2-4c21-9ca6-56a5c48e195a"
                   sourceElement="#0e0cc586-4a32-498c-9a2b-7891bf02bdb7"/>
             </ownedFunctionalExchanges>
           </ownedFunctions>
           <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
-              id="06b8fad0-4be4-43a7-a2bd-1aa5979341a5" name="Manage States" description="The equipment manages its states: heating up, ready, serving and idle. It starts heating on power-up or on a wake request, passes a serving request on only when ready (a request in any other state is ignored), and goes idle when the idle timer expires. Supports: Return to readiness after idle. Draft: DEC-0036.">
+              id="06b8fad0-4be4-43a7-a2bd-1aa5979341a5" name="Manage States" description="The equipment manages its states: idle, heating up, ready and serving. Plugging in starts it in idle. A wake request (the power button) starts the heating, and the equipment is ready when the water reaches temperature. A serving request is acted on only when ready, by starting the pump, and is ignored in any other state. After the serving time it heats up again. It goes idle when the idle timer expires or when the water level is too low. Supports: Return to readiness after idle. Draft: DEC-0037.">
             <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
                 id="0ab5ec50-daff-4733-98d8-3f9c39e3632a" name="inEquipment status">
               <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
@@ -5074,11 +5075,11 @@
             <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
                 id="e551aadc-4008-4ca7-b0d1-0a4509bc88b8" name="inWake request"/>
             <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
-                id="a390281a-68bf-4607-85fa-c0e8b79b560f" name="FIP 4"/>
+                id="a390281a-68bf-4607-85fa-c0e8b79b560f" name="inElectrical power"/>
             <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
-                id="6d0febad-8925-42be-aac3-17e2b482015e" name="FIP 5"/>
+                id="6d0febad-8925-42be-aac3-17e2b482015e" name="inWater temperature"/>
             <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
-                id="f793db27-6242-4d8f-8e52-951548490e8d" name="FIP 6"/>
+                id="f793db27-6242-4d8f-8e52-951548490e8d" name="inWater level"/>
             <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
                 id="33d170c8-f4a7-4852-8d2a-7f729a81e78d" name="outEquipment status">
               <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
@@ -5092,13 +5093,13 @@
                   sourceElement="#a0c025af-25af-45f1-afdc-93ddc5bac5c5"/>
             </outputs>
             <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
-                id="73e5d4c5-7779-4656-a734-5b8796991f6b" name="outServing request">
+                id="73e5d4c5-7779-4656-a734-5b8796991f6b" name="outPump command">
               <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
                   id="515eabb8-2a96-4720-86fa-865485cfac76" targetElement="#17c0cc0b-b48f-42a0-a8d6-5316d94bb723"
                   sourceElement="#73e5d4c5-7779-4656-a734-5b8796991f6b"/>
             </outputs>
             <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
-                id="c5eec27f-9555-443f-af91-7efa4ab7e9e7" name="FOP 4"/>
+                id="c5eec27f-9555-443f-af91-7efa4ab7e9e7" name="outLow water indication"/>
             <ownedFunctionRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionRealization"
                 id="b0170e11-95de-4025-ae0e-8d1fbe5132c5" targetElement="#3729d36d-3846-4922-957a-210dc00920ea"
                 sourceElement="#06b8fad0-4be4-43a7-a2bd-1aa5979341a5"/>
@@ -5350,7 +5351,7 @@
           </ownedFunctions>
           <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
               id="fc13dde5-a86d-4e0d-b300-8ea9bc9d6f9f" name="Wake the equipment"
-              description="The drinker presses the wake button to bring the equipment out of idle. A serving request made before the equipment is ready is ignored. Supports: Prepare a serving of hot coffee on demand. Draft: DEC-0036.">
+              description="The drinker presses the power button to bring the equipment out of idle. A serving request made before the equipment is ready is ignored. Supports: Prepare a serving of hot coffee on demand. Draft: DEC-0037.">
             <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
                 id="37e9cd22-2e96-46ba-b992-984a5052a1d9" name="outWake request"/>
           </ownedFunctions>
@@ -5375,9 +5376,9 @@
                 sourceElement="#0e44d4b1-00d1-40fb-adf5-2c75218d9c43"/>
           </ownedFunctionalExchanges>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="c9697585-8672-43e7-94ff-aa45644323d7" name="Pump Command" description="PR1. Passes the request on for preparation. Draft: NOTE-0007."
+              id="c9697585-8672-43e7-94ff-aa45644323d7" name="Pump command" description="PR1. The management of states tells the step that moves water to the brew to start or stop the pump. Draft: DEC-0037."
               target="#6edfa1d8-06b2-4467-94e2-6983cd1ac376" source="#73e5d4c5-7779-4656-a734-5b8796991f6b"
-              exchangedItems="#932a7c4c-00d4-4ca0-a6af-4a73b7a63554">
+              exchangedItems="#932a7c4c-00d4-4ca0-a6af-4a73b7a63554 #a697661e-0e8f-4285-91d7-fb7c6fa9d703 #c84f6d9b-9860-470b-bfe5-0c18cb6b6b5b">
             <ownedFunctionalExchangeRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchangeRealization"
                 id="6ec04de4-b81b-480c-bf11-31404cbd4ce0" targetElement="#337902bc-da4f-43a2-b142-055272c62e5d"
                 sourceElement="#c9697585-8672-43e7-94ff-aa45644323d7"/>
@@ -5580,9 +5581,9 @@
                 sourceElement="#f20d3432-d34d-4245-854e-f636076fde5e"/>
           </ownedFunctionalExchanges>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="934638b9-bc95-475c-84f1-7343e464118d" name="Heat Command" description="&lt;p>Heat Command causes the water to begin heating again after the system had been in reduce energy due to being idle.&lt;/p>&#xA;"
+              id="934638b9-bc95-475c-84f1-7343e464118d" name="Heat command" description="PR6. The management of states tells the control of heater power to turn the heater on or off. Draft: DEC-0037."
               target="#19e3bf6c-a910-417c-9c9c-a7fb0b59fde1" source="#a0c025af-25af-45f1-afdc-93ddc5bac5c5"
-              exchangedItems="#f3dbf739-ea5f-4c1a-88ed-c60bfb7a6197">
+              exchangedItems="#f3dbf739-ea5f-4c1a-88ed-c60bfb7a6197 #ee112d3b-ef32-464b-be0f-bceef1cef07a #aa77246a-1fae-4efc-a3d3-15c731057e37">
             <ownedFunctionalExchangeRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchangeRealization"
                 id="99f79645-6ecd-4bb1-9d87-9e0c04f696ae" targetElement="#5be47ef7-3140-4c7a-a5e2-a612e5ff25ce"
                 sourceElement="#934638b9-bc95-475c-84f1-7343e464118d"/>
@@ -5668,7 +5669,7 @@
               target="#a009413c-546f-4b8a-b24c-7f4ae9139b1a" source="#c5eec27f-9555-443f-af91-7efa4ab7e9e7"
               exchangedItems="#c73d6699-a812-4ee0-ba98-0e1f6d543908"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="9ff1ed69-8df7-44a6-92ae-a4c54fc0c058" name="Wake request" description="PR6. The drinker presses the wake button, and the equipment receives the request. Draft: DEC-0036."
+              id="9ff1ed69-8df7-44a6-92ae-a4c54fc0c058" name="Wake request" description="PR6. The drinker presses the power button, and the equipment receives the wake request. Draft: DEC-0037."
               target="#bad4cf85-793a-4fbf-ac01-da130aa57baa" source="#37e9cd22-2e96-46ba-b992-984a5052a1d9"
               exchangedItems="#8d7f4750-34c8-430b-81e7-55e899c89495"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
@@ -5676,21 +5677,25 @@
               target="#e551aadc-4008-4ca7-b0d1-0a4509bc88b8" source="#5222cf27-b2d8-4129-b8ba-d58c3ac9e676"
               exchangedItems="#8d7f4750-34c8-430b-81e7-55e899c89495"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="7e6cb532-de4c-4229-8a43-810500204209" name="Move Power" target="#6ef15690-fa48-43bf-be4a-7c23a3f27c81"
-              source="#fbbdbf6d-c3d1-4366-ab09-86c2c715fa43" exchangedItems="#00802451-859e-4891-965b-89a9c2dbf11e"/>
+              id="7e6cb532-de4c-4229-8a43-810500204209" name="Pump power" target="#6ef15690-fa48-43bf-be4a-7c23a3f27c81"
+              source="#fbbdbf6d-c3d1-4366-ab09-86c2c715fa43" exchangedItems="#00802451-859e-4891-965b-89a9c2dbf11e #f1a5f120-7d52-4e8e-b381-ff4e84ea9b2b"
+              description="PR1. Power for moving the water goes to the step that moves water to the brew. Draft: DEC-0037."/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="2fa9f34c-4088-463b-bf8d-ca9e31ab42d5" name="Electrical Power" target="#a390281a-68bf-4607-85fa-c0e8b79b560f"
-              source="#cd9c30ba-fba3-42d4-a8ee-186ac18fae70" exchangedItems="#00802451-859e-4891-965b-89a9c2dbf11e"/>
+              id="2fa9f34c-4088-463b-bf8d-ca9e31ab42d5" name="Electrical power" target="#a390281a-68bf-4607-85fa-c0e8b79b560f"
+              source="#cd9c30ba-fba3-42d4-a8ee-186ac18fae70" exchangedItems="#00802451-859e-4891-965b-89a9c2dbf11e"
+              description="PR6. Electrical power reaches the management of states. Plugging in starts the equipment in idle. Draft: DEC-0037."/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="3c0d548d-4886-4ccf-9001-258a78db6034" name="E Electrical Power"
-              target="#e6cf5f74-15e7-4609-9efc-10cd0a09e11a" source="#dd848b1a-baeb-4aa3-be82-ae5343c888fc"
-              exchangedItems="#00802451-859e-4891-965b-89a9c2dbf11e"/>
+              id="3c0d548d-4886-4ccf-9001-258a78db6034" name="Heating power" target="#e6cf5f74-15e7-4609-9efc-10cd0a09e11a"
+              source="#dd848b1a-baeb-4aa3-be82-ae5343c888fc" exchangedItems="#00802451-859e-4891-965b-89a9c2dbf11e #58ff2920-0af5-4203-b843-fca2f86b82bb"
+              description="PR1. The controlled power goes on to heat the water. Draft: DEC-0037."/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="722435db-a726-4e3e-8a70-9475be14d3ce" name="Water Temp" target="#6d0febad-8925-42be-aac3-17e2b482015e"
-              source="#bc06a0a4-69ef-48eb-9bdc-38902fd5f347"/>
+              id="722435db-a726-4e3e-8a70-9475be14d3ce" name="Water temperature" target="#6d0febad-8925-42be-aac3-17e2b482015e"
+              source="#bc06a0a4-69ef-48eb-9bdc-38902fd5f347" description="PR6. The temperature of the heated water goes to the management of states, which uses it to decide when the equipment is ready and when to heat again. Draft: DEC-0037."
+              exchangedItems="#69de524b-ebc3-4360-9d3c-d45cb6f36614"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="1545c228-645d-4f48-a6c8-6a89b6fafadc" name="Water Level" target="#f793db27-6242-4d8f-8e52-951548490e8d"
-              source="#44430807-84b5-4090-8ef3-3e56bdcc0b9e" exchangedItems="#dce7daca-1156-48ec-abd4-0ba6350bdc46"/>
+              id="1545c228-645d-4f48-a6c8-6a89b6fafadc" name="Water level" target="#f793db27-6242-4d8f-8e52-951548490e8d"
+              source="#44430807-84b5-4090-8ef3-3e56bdcc0b9e" exchangedItems="#dce7daca-1156-48ec-abd4-0ba6350bdc46"
+              description="PR6. The sensed water level goes to the management of states, which goes idle when the level is too low and shows the need for water. Draft: DEC-0037."/>
         </ownedLogicalFunctions>
       </ownedFunctionPkg>
       <ownedAbstractCapabilityPkg xsi:type="org.polarsys.capella.core.data.la:CapabilityRealizationPkg"
@@ -5830,29 +5835,29 @@
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
             id="1e12eaed-c7e1-4b6f-a86c-44d142a8120f" name="Filtered water" description="Water after it has passed the filter. Draft: DEC-0033."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
-            id="8d7f4750-34c8-430b-81e7-55e899c89495" name="Wake request" description="The drinker&amp;#x27;s instruction, by the wake button, to bring the equipment out of idle so that it heats up. Draft: DEC-0036."/>
+            id="8d7f4750-34c8-430b-81e7-55e899c89495" name="Wake request" description="The drinker&amp;#x27;s instruction, by the power button, to bring the equipment out of idle so that it heats up. Draft: DEC-0037."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
-            id="69de524b-ebc3-4360-9d3c-d45cb6f36614" name="Water Temp"/>
+            id="69de524b-ebc3-4360-9d3c-d45cb6f36614" name="Water temperature" description="The temperature of the heated water, as sensed for managing states. Draft: DEC-0037."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
-            id="ee112d3b-ef32-464b-be0f-bceef1cef07a" name="Heat Command = On">
+            id="ee112d3b-ef32-464b-be0f-bceef1cef07a" name="Heat Command = On" description="The command value that turns the heater on. Draft: DEC-0037.">
           <ownedInformationRealizations xsi:type="org.polarsys.capella.core.data.information:InformationRealization"
               id="9596898f-a4ed-4c90-b718-116b51fd429b" targetElement="#f3dbf739-ea5f-4c1a-88ed-c60bfb7a6197"
               sourceElement="#ee112d3b-ef32-464b-be0f-bceef1cef07a"/>
         </ownedExchangeItems>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
-            id="aa77246a-1fae-4efc-a3d3-15c731057e37" name="Heat Command = Off">
+            id="aa77246a-1fae-4efc-a3d3-15c731057e37" name="Heat Command = Off" description="The command value that turns the heater off. Draft: DEC-0037.">
           <ownedInformationRealizations xsi:type="org.polarsys.capella.core.data.information:InformationRealization"
               id="c9ae4b43-f003-485c-af25-041dd05d21f1" targetElement="#f3dbf739-ea5f-4c1a-88ed-c60bfb7a6197"
               sourceElement="#aa77246a-1fae-4efc-a3d3-15c731057e37"/>
         </ownedExchangeItems>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
-            id="a697661e-0e8f-4285-91d7-fb7c6fa9d703" name="Pump Command = On">
+            id="a697661e-0e8f-4285-91d7-fb7c6fa9d703" name="Pump Command = On" description="The command value that starts the pump. Draft: DEC-0037.">
           <ownedInformationRealizations xsi:type="org.polarsys.capella.core.data.information:InformationRealization"
               id="cfe266cf-98df-4987-84f6-4a6f61781775" targetElement="#932a7c4c-00d4-4ca0-a6af-4a73b7a63554"
               sourceElement="#a697661e-0e8f-4285-91d7-fb7c6fa9d703"/>
         </ownedExchangeItems>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
-            id="c84f6d9b-9860-470b-bfe5-0c18cb6b6b5b" name="Pump Command = Off"/>
+            id="c84f6d9b-9860-470b-bfe5-0c18cb6b6b5b" name="Pump Command = Off" description="The command value that stops the pump. Draft: DEC-0037."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
             id="58ff2920-0af5-4203-b843-fca2f86b82bb" description="Electrical power used to heat the water. Draft: DEC-0037."
             name="Heating power"/>
@@ -5874,9 +5879,10 @@
         <ownedDataTypes xsi:type="org.polarsys.capella.core.data.information.datatype:PhysicalQuantity"
             id="23a0bcc9-016b-4ac4-a56c-7400e2f16452" name="PhysicalQuantity 1"/>
         <ownedStateEvents xsi:type="org.polarsys.capella.core.data.capellacommon:TimeEvent"
-            id="0c1ad919-a005-4d85-8c1b-debf8a73dbd7" name="Idle Timer"/>
+            id="0c1ad919-a005-4d85-8c1b-debf8a73dbd7" name="Idle Timer" description="Expires after the equipment has stayed ready for the idle period without a serving request. Draft: DEC-0037."/>
         <ownedStateEvents xsi:type="org.polarsys.capella.core.data.capellacommon:TimeEvent"
-            id="55a0c1f5-c323-4ade-aaab-d38737e1170e" name="Serving Timer Complete based on Cup Size"/>
+            id="55a0c1f5-c323-4ade-aaab-d38737e1170e" name="Serving Timer Complete based on Cup Size"
+            description="Expires when the pump has run for the time set by the cup size. Draft: DEC-0037."/>
       </ownedDataPkg>
       <ownedLogicalComponentPkg xsi:type="org.polarsys.capella.core.data.la:LogicalComponentPkg"
           id="a4ffd926-9e63-41ed-9a50-3b910c2a536e" name="Structure">
@@ -6014,7 +6020,7 @@
           </ownedComponentExchanges>
           <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
               id="1a29c237-b9b5-4926-b8b0-52d608b86e0f" name="M Water" source="#201661e6-82fd-418d-8fe4-8dc770bd260f"
-              target="#e8a49608-666d-4b72-8941-d4b902e3aab2" kind="FLOW">
+              target="#e8a49608-666d-4b72-8941-d4b902e3aab2" kind="FLOW" description="Water passes from the water heater to the water delivery. Carries the functional exchange Water. Draft: DEC-0037.">
             <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
                 id="8bb1d0de-56ae-4a32-a5bc-f6e7dec032d5" targetElement="#991e77e6-e26e-4cb2-b340-12d317c4c5db"
                 sourceElement="#1a29c237-b9b5-4926-b8b0-52d608b86e0f"/>
@@ -6098,45 +6104,48 @@
                 id="5d7b43b8-4edb-4718-8e56-810abf9a9c5c" targetElement="#0c67ad3d-7a81-4a48-a5e5-223e8b89e5af"
                 sourceElement="#22999211-8093-4f8c-8937-45967913fd18"/>
             <ownedStateMachines xsi:type="org.polarsys.capella.core.data.capellacommon:StateMachine"
-                id="534b6fb9-7a77-4049-bda6-7ed0742362c6" name="StateMachine 1">
+                id="534b6fb9-7a77-4049-bda6-7ed0742362c6" name="Brew Controller states"
+                description="The states of the equipment as managed by Manage States: idle, heating up, ready and serving. Draft: DEC-0037.">
               <ownedRegions xsi:type="org.polarsys.capella.core.data.capellacommon:Region"
                   id="9b0f7ea4-79cd-4c6f-8d8d-5f43e31e6fe5" name="Default Region"
                   involvedStates="#0e9a890c-f4da-470f-8fed-421ad45229af #7a2ea14e-d638-4ce0-b844-0a1e79da820b #05c97f6f-72a7-4c5d-93a0-c0ec551dbb98 #fe2bb50e-9d30-4e8f-b28e-95967e61433f #89cfb01a-a158-45aa-be5d-a4878649b4e2">
                 <ownedStates xsi:type="org.polarsys.capella.core.data.capellacommon:State"
-                    id="0e9a890c-f4da-470f-8fed-421ad45229af" name="Idle">
+                    id="0e9a890c-f4da-470f-8fed-421ad45229af" name="Idle" description="The equipment is on but not heating, to save energy. It stays here until a wake request arrives. Draft: DEC-0037.">
                   <ownedRegions xsi:type="org.polarsys.capella.core.data.capellacommon:Region"
                       id="eb15675e-6d59-4507-ac97-83fa842b8823" name="region"/>
                 </ownedStates>
                 <ownedStates xsi:type="org.polarsys.capella.core.data.capellacommon:State"
-                    id="7a2ea14e-d638-4ce0-b844-0a1e79da820b" name="Heating up">
+                    id="7a2ea14e-d638-4ce0-b844-0a1e79da820b" name="Heating up" description="The heater is on and the water is brought up to brewing temperature. A serving request is ignored. Draft: DEC-0037.">
                   <ownedRegions xsi:type="org.polarsys.capella.core.data.capellacommon:Region"
                       id="b29ec85a-b50d-4a3b-b1c3-0baa9fecd5a4" name="region"/>
                 </ownedStates>
                 <ownedStates xsi:type="org.polarsys.capella.core.data.capellacommon:State"
-                    id="05c97f6f-72a7-4c5d-93a0-c0ec551dbb98" name="Ready">
+                    id="05c97f6f-72a7-4c5d-93a0-c0ec551dbb98" name="Ready" description="The water is at brewing temperature and the equipment waits for a serving request. Draft: DEC-0037.">
                   <ownedRegions xsi:type="org.polarsys.capella.core.data.capellacommon:Region"
                       id="90685b2b-5b85-4afc-bc42-bfba3b5ff218" name="region"/>
                 </ownedStates>
                 <ownedStates xsi:type="org.polarsys.capella.core.data.capellacommon:State"
-                    id="fe2bb50e-9d30-4e8f-b28e-95967e61433f" name="Serving">
+                    id="fe2bb50e-9d30-4e8f-b28e-95967e61433f" name="Serving" description="The pump runs and moves water to the brew for the time set by the cup size. Draft: DEC-0037.">
                   <ownedRegions xsi:type="org.polarsys.capella.core.data.capellacommon:Region"
                       id="9127d506-2818-43af-8c89-e5ec06cf26f8" name="region"/>
                 </ownedStates>
                 <ownedStates xsi:type="org.polarsys.capella.core.data.capellacommon:InitialPseudoState"
-                    id="89cfb01a-a158-45aa-be5d-a4878649b4e2" name="Start"/>
+                    id="89cfb01a-a158-45aa-be5d-a4878649b4e2" name="Start" description="Where the equipment starts when it is plugged in. Draft: DEC-0037."/>
                 <ownedTransitions xsi:type="org.polarsys.capella.core.data.capellacommon:StateTransition"
                     id="ebe3523f-500a-4de0-854a-5b6cd6359fba" triggerDescription=""
                     source="#89cfb01a-a158-45aa-be5d-a4878649b4e2" target="#0e9a890c-f4da-470f-8fed-421ad45229af"
-                    triggers="#00802451-859e-4891-965b-89a9c2dbf11e"/>
+                    triggers="#00802451-859e-4891-965b-89a9c2dbf11e" description="On plug-in (electrical power), the equipment starts in idle. Draft: DEC-0037."/>
                 <ownedTransitions xsi:type="org.polarsys.capella.core.data.capellacommon:StateTransition"
                     id="cfed37f9-d728-4398-9c1e-c038dad2632f" triggerDescription=""
                     source="#0e9a890c-f4da-470f-8fed-421ad45229af" target="#7a2ea14e-d638-4ce0-b844-0a1e79da820b"
-                    effect="#ee112d3b-ef32-464b-be0f-bceef1cef07a" triggers="#8d7f4750-34c8-430b-81e7-55e899c89495"/>
+                    effect="#ee112d3b-ef32-464b-be0f-bceef1cef07a" triggers="#8d7f4750-34c8-430b-81e7-55e899c89495"
+                    description="On a wake request the equipment starts heating. Effect: heat command on. Draft: DEC-0037."/>
                 <ownedTransitions xsi:type="org.polarsys.capella.core.data.capellacommon:StateTransition"
                     id="7d9fd446-3761-4ad0-a4d9-84822582fc44" name="Water at Temp"
                     triggerDescription="" guard="#2c5cd7ff-1559-42dc-b4e0-5ddeb4b27ba3"
                     source="#7a2ea14e-d638-4ce0-b844-0a1e79da820b" target="#05c97f6f-72a7-4c5d-93a0-c0ec551dbb98"
-                    effect="#aa77246a-1fae-4efc-a3d3-15c731057e37" triggers="#69de524b-ebc3-4360-9d3c-d45cb6f36614">
+                    effect="#aa77246a-1fae-4efc-a3d3-15c731057e37" triggers="#69de524b-ebc3-4360-9d3c-d45cb6f36614"
+                    description="When the water temperature reaches the brewing temperature, the equipment is ready. Effect: heat command off. Draft: DEC-0037.">
                   <ownedConstraints xsi:type="org.polarsys.capella.core.data.capellacore:Constraint"
                       id="2c5cd7ff-1559-42dc-b4e0-5ddeb4b27ba3" name="">
                     <ownedSpecification xsi:type="org.polarsys.capella.core.data.information.datavalue:OpaqueExpression"
@@ -6150,7 +6159,7 @@
                     id="9705874a-569b-463b-9794-b8d9ea08b372" name="" triggerDescription=""
                     guard="#b876ed2c-3377-4d39-b26b-ba2c86b16744" source="#05c97f6f-72a7-4c5d-93a0-c0ec551dbb98"
                     target="#fe2bb50e-9d30-4e8f-b28e-95967e61433f" effect="#a697661e-0e8f-4285-91d7-fb7c6fa9d703"
-                    triggers="#d203b7b6-af1c-4c4e-a7ea-bf7ce4283676">
+                    triggers="#d203b7b6-af1c-4c4e-a7ea-bf7ce4283676" description="On a serving request while ready, the equipment starts serving. Effect: pump command on. Draft: DEC-0037.">
                   <ownedConstraints xsi:type="org.polarsys.capella.core.data.capellacore:Constraint"
                       id="b876ed2c-3377-4d39-b26b-ba2c86b16744" name="">
                     <ownedSpecification xsi:type="org.polarsys.capella.core.data.information.datavalue:OpaqueExpression"
@@ -6164,7 +6173,7 @@
                     id="cf83ecb7-03d6-4b82-b636-ebc665850256" triggerDescription=""
                     guard="#e0e35054-32c9-4337-8666-ddeffbe3389d" source="#fe2bb50e-9d30-4e8f-b28e-95967e61433f"
                     target="#7a2ea14e-d638-4ce0-b844-0a1e79da820b" effect="#c84f6d9b-9860-470b-bfe5-0c18cb6b6b5b"
-                    triggers="#55a0c1f5-c323-4ade-aaab-d38737e1170e">
+                    triggers="#55a0c1f5-c323-4ade-aaab-d38737e1170e" description="When the serving time for the cup size has passed, serving ends and the equipment heats up again. Effect: pump command off. Draft: DEC-0037.">
                   <ownedConstraints xsi:type="org.polarsys.capella.core.data.capellacore:Constraint"
                       id="e0e35054-32c9-4337-8666-ddeffbe3389d" name="">
                     <ownedSpecification xsi:type="org.polarsys.capella.core.data.information.datavalue:OpaqueExpression"
@@ -6177,12 +6186,12 @@
                 <ownedTransitions xsi:type="org.polarsys.capella.core.data.capellacommon:StateTransition"
                     id="81fbd269-2428-4be3-8ca0-706b7535ad0e" triggerDescription=""
                     source="#05c97f6f-72a7-4c5d-93a0-c0ec551dbb98" target="#0e9a890c-f4da-470f-8fed-421ad45229af"
-                    triggers="#0c1ad919-a005-4d85-8c1b-debf8a73dbd7"/>
+                    triggers="#0c1ad919-a005-4d85-8c1b-debf8a73dbd7" description="When the idle timer expires while ready, the equipment goes idle. Draft: DEC-0037."/>
                 <ownedTransitions xsi:type="org.polarsys.capella.core.data.capellacommon:StateTransition"
                     id="84c45e09-bd68-4068-a43a-c449d3137f51" triggerDescription=""
                     guard="#9e10d0e8-64b3-4115-9f1e-afdd6ed04f25" source="#05c97f6f-72a7-4c5d-93a0-c0ec551dbb98"
                     target="#7a2ea14e-d638-4ce0-b844-0a1e79da820b" effect="#ee112d3b-ef32-464b-be0f-bceef1cef07a"
-                    triggers="#69de524b-ebc3-4360-9d3c-d45cb6f36614">
+                    triggers="#69de524b-ebc3-4360-9d3c-d45cb6f36614" description="When the water temperature falls below the brewing temperature while ready, the equipment heats up again. Effect: heat command on. Draft: DEC-0037.">
                   <ownedConstraints xsi:type="org.polarsys.capella.core.data.capellacore:Constraint"
                       id="9e10d0e8-64b3-4115-9f1e-afdd6ed04f25" name="">
                     <ownedSpecification xsi:type="org.polarsys.capella.core.data.information.datavalue:OpaqueExpression"
@@ -6195,7 +6204,8 @@
                 <ownedTransitions xsi:type="org.polarsys.capella.core.data.capellacommon:StateTransition"
                     id="0aa2395a-c964-4b78-a989-c205ee67db45" triggerDescription=""
                     guard="#67dc5517-ccfe-4426-a9cd-4a29d883fe5f" source="#7a2ea14e-d638-4ce0-b844-0a1e79da820b"
-                    target="#0e9a890c-f4da-470f-8fed-421ad45229af" triggers="#dce7daca-1156-48ec-abd4-0ba6350bdc46">
+                    target="#0e9a890c-f4da-470f-8fed-421ad45229af" triggers="#dce7daca-1156-48ec-abd4-0ba6350bdc46"
+                    description="When the water level is too low while heating up, the equipment goes idle. Draft: DEC-0037.">
                   <ownedConstraints xsi:type="org.polarsys.capella.core.data.capellacore:Constraint"
                       id="67dc5517-ccfe-4426-a9cd-4a29d883fe5f" name="">
                     <ownedSpecification xsi:type="org.polarsys.capella.core.data.information.datavalue:OpaqueExpression"
