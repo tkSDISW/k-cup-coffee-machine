@@ -5609,10 +5609,12 @@
               exchangedItems="#c73d6699-a812-4ee0-ba98-0e1f6d543908"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
               id="9ff1ed69-8df7-44a6-92ae-a4c54fc0c058" description="PR6. The drinker presses the wake button, and the equipment receives the request. Draft: DEC-0036."
-              name="Wake request" source="#37e9cd22-2e96-46ba-b992-984a5052a1d9" target="#bad4cf85-793a-4fbf-ac01-da130aa57baa"/>
+              name="Wake request" source="#37e9cd22-2e96-46ba-b992-984a5052a1d9" target="#bad4cf85-793a-4fbf-ac01-da130aa57baa"
+              exchangedItems="#8d7f4750-34c8-430b-81e7-55e899c89495"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
               id="0fef1759-b519-4bf2-882d-ee67bc78ebcd" description="PR6. The received wake request goes on to manage the equipment&amp;#x27;s states, which start the heating. Draft: DEC-0036."
-              name="Wake request" source="#5222cf27-b2d8-4129-b8ba-d58c3ac9e676" target="#e551aadc-4008-4ca7-b0d1-0a4509bc88b8"/>
+              name="Wake request" source="#5222cf27-b2d8-4129-b8ba-d58c3ac9e676" target="#e551aadc-4008-4ca7-b0d1-0a4509bc88b8"
+              exchangedItems="#8d7f4750-34c8-430b-81e7-55e899c89495"/>
         </ownedLogicalFunctions>
       </ownedFunctionPkg>
       <ownedAbstractCapabilityPkg xsi:type="org.polarsys.capella.core.data.la:CapabilityRealizationPkg"
@@ -5946,12 +5948,21 @@
                   id="c187dfce-9649-4ade-a3c5-dc525055f9c8" targetElement="#831c7e8b-2b73-4b74-b2a3-b3677600942a"
                   sourceElement="#fb4108f9-b6bc-4f54-a79b-34600662daac"/>
             </ownedFeatures>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="339a0d0d-6a53-456d-979e-67a796e46887" kind="FLOW" name="inWake request"
+                orientation="IN"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="4574084e-b4b9-4a00-8635-a6b6d758a0a4" kind="FLOW" name="outWake request"
+                orientation="OUT"/>
             <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
                 id="d3d8cb36-8fc9-4974-a64d-a40fcc7bd693" targetElement="#0c5cd420-040f-4de6-a61d-4d4589f837ec"
                 sourceElement="#4b927959-bd5a-4792-9f31-cdfa3233353d"/>
           </ownedLogicalComponents>
           <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
               id="22999211-8093-4f8c-8937-45967913fd18" name="Brew Controller" description="Sequences a serving and manages readiness and idle. Draft: DEC-0029.">
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="76896e54-2b33-468e-a32e-33d37cc54f58" kind="FLOW" name="inWake request"
+                orientation="IN"/>
             <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
                 id="35d8a37f-4e82-4ad8-964c-3616f31be420" targetElement="#06b8fad0-4be4-43a7-a2bd-1aa5979341a5"
                 sourceElement="#22999211-8093-4f8c-8937-45967913fd18"/>
@@ -6274,6 +6285,9 @@
                 id="5a00967c-5e99-40a4-a37d-540b6a9367d4" targetElement="#6fdda0bc-fca7-4f2d-b1ec-016f3e6396dc"
                 sourceElement="#4d37c9ad-8fa3-4a4b-8029-f4a7f8dfdddd"/>
           </ownedFeatures>
+          <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+              id="ba0ae214-8241-4e98-add1-e00c8cc67d92" kind="FLOW" name="outWake request"
+              orientation="OUT"/>
           <ownedComponentRealizations xsi:type="org.polarsys.capella.core.data.cs:ComponentRealization"
               id="7cae97be-8f48-452d-8abc-d1cd9bf87dc5" targetElement="#48cec2d7-a992-4ee4-b460-0d5af5d65ac0"
               sourceElement="#0583c8ed-0050-47aa-b8ad-81700287375c"/>
