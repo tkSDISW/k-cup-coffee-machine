@@ -6076,7 +6076,7 @@
                 </ownedTransitions>
                 <ownedTransitions xsi:type="org.polarsys.capella.core.data.capellacommon:StateTransition"
                     id="81fbd269-2428-4be3-8ca0-706b7535ad0e" triggerDescription=""
-                    source="#7a2ea14e-d638-4ce0-b844-0a1e79da820b" target="#0e9a890c-f4da-470f-8fed-421ad45229af"
+                    source="#05c97f6f-72a7-4c5d-93a0-c0ec551dbb98" target="#0e9a890c-f4da-470f-8fed-421ad45229af"
                     triggers="#0c1ad919-a005-4d85-8c1b-debf8a73dbd7"/>
               </ownedRegions>
             </ownedStateMachines>
