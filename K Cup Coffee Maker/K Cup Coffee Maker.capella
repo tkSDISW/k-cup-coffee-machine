@@ -799,7 +799,7 @@
             id="d0140981-4849-4483-a061-3c494c2dcc59" name="Guidance and replacement parts"
             description="The support given in response to a support request. Draft: NOTE-0007."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
-            id="f3dbf739-ea5f-4c1a-88ed-c60bfb7a6197" name="Heat command" description="The instruction that makes the water begin heating again after the equipment reduced its energy use while idle. Carried from Return to ready state to Condition the water."/>
+            id="f3dbf739-ea5f-4c1a-88ed-c60bfb7a6197" name="Heat command" description="The instruction that makes the water begin heating again after the equipment reduced its energy use while idle. Carried from Manage States to Heat the water. Draft: DEC-0036."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
             id="e8a8a241-f753-4fea-854e-c4b27cbc61c4" name="Safety guidance" description="Guidance from support on using the equipment safely, including around heat, electricity and sharp parts. Carried from Provide guidance, parts and warranty service to Operate Safely. Draft: DEC-0019 tidy-up."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
@@ -4992,7 +4992,7 @@
                 sourceElement="#25f1a606-c22f-4299-b67a-12aa601b75c4"/>
           </ownedFunctions>
           <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
-              id="06b8fad0-4be4-43a7-a2bd-1aa5979341a5" name="Manage States" description="The equipment returns to its ready state when needed. Supports: Return to readiness after idle. Draft: NOTE-0007.">
+              id="06b8fad0-4be4-43a7-a2bd-1aa5979341a5" name="Manage States" description="The equipment manages its states: heating up, ready, serving and idle. It starts heating on power-up or on a wake request, passes a serving request on only when ready (a request in any other state is ignored), and goes idle when the idle timer expires. Supports: Return to readiness after idle. Draft: DEC-0036.">
             <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
                 id="0ab5ec50-daff-4733-98d8-3f9c39e3632a" name="inEquipment status">
               <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
@@ -5471,7 +5471,7 @@
                 sourceElement="#00e75eb3-6d56-4164-82b8-36a96286a532"/>
           </ownedFunctionalExchanges>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
-              id="811312ce-c64c-4b9f-a11a-e4f095311928" name="Serving request" description="PR6. A request received while idle returns the equipment to ready. Draft: NOTE-0007."
+              id="811312ce-c64c-4b9f-a11a-e4f095311928" name="Serving request" description="PR6. A serving request reaches the management of states, which acts on it only when the equipment is ready and ignores it otherwise. Draft: DEC-0036."
               target="#df201735-2102-4fa9-9771-91174d92b76d" source="#4d1e93ed-73d3-4238-b139-006d1447d559"
               exchangedItems="#d203b7b6-af1c-4c4e-a7ea-bf7ce4283676">
             <ownedFunctionalExchangeRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchangeRealization"
@@ -5874,7 +5874,11 @@
         <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
             id="c16612cf-6a90-4901-ab3c-e557b06816b5" description="The drinker&amp;#x27;s wake request passes to the operator interface by the wake button. Carries the functional exchange Wake request from Wake the equipment. Draft: DEC-0036."
             kind="FLOW" name="H Wake request" source="#ba0ae214-8241-4e98-add1-e00c8cc67d92"
-            target="#339a0d0d-6a53-456d-979e-67a796e46887"/>
+            target="#339a0d0d-6a53-456d-979e-67a796e46887">
+          <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
+              id="7e118d2e-3d37-40fc-a2fd-cae538ebd0dc" targetElement="#9ff1ed69-8df7-44a6-92ae-a4c54fc0c058"
+              sourceElement="#c16612cf-6a90-4901-ab3c-e557b06816b5"/>
+        </ownedComponentExchanges>
         <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
             id="f4c1abd6-2498-43aa-bab7-0ab4cac7208d" name="Logical System">
           <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
@@ -5911,7 +5915,11 @@
           <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
               id="15fafb10-d1ea-48eb-8e14-028fee5fbf41" description="The received wake request passes from the operator interface to the brew controller. Carries the functional exchange Wake request from Receive the wake request. Draft: DEC-0036."
               kind="FLOW" name="I Wake request" source="#4574084e-b4b9-4a00-8635-a6b6d758a0a4"
-              target="#76896e54-2b33-468e-a32e-33d37cc54f58"/>
+              target="#76896e54-2b33-468e-a32e-33d37cc54f58">
+            <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
+                id="70dccae5-1a8f-466a-9853-3054afacb92c" targetElement="#0fef1759-b519-4bf2-882d-ee67bc78ebcd"
+                sourceElement="#15fafb10-d1ea-48eb-8e14-028fee5fbf41"/>
+          </ownedComponentExchanges>
           <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="8fbd45ff-3015-4e6b-977e-b7b53a4fbae7"
               name="Operator Interface" abstractType="#4b927959-bd5a-4792-9f31-cdfa3233353d"/>
           <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="30027563-20f5-441a-af30-7f00261638b6"
