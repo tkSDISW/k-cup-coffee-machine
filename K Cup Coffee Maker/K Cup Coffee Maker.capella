@@ -5928,15 +5928,15 @@
               sourceElement="#52bb25a9-d067-43bb-973f-fbb8f39bffdc"/>
         </ownedComponentExchanges>
         <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
-            id="e7760f85-9c00-41df-9a98-0cdbdd171427" name="H Descaling request" description="The drinker&amp;#x27;s instruction to start descaling passes to the delivery of water. Carries the functional exchange Descaling request. Draft: DEC-0035."
+            id="e7760f85-9c00-41df-9a98-0cdbdd171427" name="H CD-WD" description="The drinker&amp;#x27;s instruction to start descaling passes to the delivery of water. Carries the functional exchange Descaling request. Draft: DEC-0035."
             source="#3919950d-dcf8-43b3-afba-f809bdcdb45f" target="#58545d63-5a1a-4ee6-81f7-9099dffbd4a0"
             kind="FLOW">
           <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
-              id="414ca877-dced-4781-8276-2220206e20a0" targetElement="#bc111d6f-b378-48be-b540-ea456f984ac5"
+              id="f7fe3300-9e45-4468-ac44-0ec7aed914de" targetElement="#bc111d6f-b378-48be-b540-ea456f984ac5"
               sourceElement="#e7760f85-9c00-41df-9a98-0cdbdd171427"/>
         </ownedComponentExchanges>
         <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
-            id="f0f7c2b6-61c1-431e-8be3-f6e5e9cc49f7" name="H Coffee supplies" description="The drinker loads coffee supplies into the supply holder. Carries the functional exchange Coffee supplies. Draft: DEC-0035."
+            id="f0f7c2b6-61c1-431e-8be3-f6e5e9cc49f7" name="H CD-SH" description="The drinker loads coffee supplies into the supply holder. Carries the functional exchange Coffee supplies. Draft: DEC-0035."
             source="#feba4317-86c9-458b-aa67-a8972598a991" target="#576ff1a3-617b-4526-aa13-1a677616b48b"
             kind="FLOW">
           <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
@@ -5944,28 +5944,22 @@
               sourceElement="#f0f7c2b6-61c1-431e-8be3-f6e5e9cc49f7"/>
         </ownedComponentExchanges>
         <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
-            id="9e87860d-1ccc-4485-ac4f-2c96d9074c8d" name="H Used coffee remains and packaging"
-            description="The used coffee remains and packaging are removed from the supply holder by the drinker. Carries the functional exchange Used coffee remains and packaging. Draft: DEC-0035."
+            id="9e87860d-1ccc-4485-ac4f-2c96d9074c8d" name="H SH-CD" description="The used coffee remains and packaging are removed from the supply holder by the drinker. Carries the functional exchange Used coffee remains and packaging. Draft: DEC-0035."
             source="#27155c68-fd4d-412d-a784-cda59d88585a" target="#797dd62c-bf9b-45ff-ba86-eb1eb1c9c4ae"
             kind="FLOW">
           <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
-              id="36e6631b-d1ca-4396-b522-31456a684876" targetElement="#286773ce-c6d6-4022-8924-455a1e5f9536"
+              id="da9b6619-053d-4ffb-b566-9e52302d4010" targetElement="#286773ce-c6d6-4022-8924-455a1e5f9536"
               sourceElement="#9e87860d-1ccc-4485-ac4f-2c96d9074c8d"/>
         </ownedComponentExchanges>
         <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
-            id="eb1474fd-3e76-4cbc-bce0-42264c35e40b" name="H Served coffee" description="The served coffee is delivered from the serving station to the drinker. Carries the functional exchange Served coffee. Draft: DEC-0035."
-            source="#5b209f33-1420-46c7-8cad-7361179702af" target="#226891f6-91eb-4ee1-b079-b02c42ffd11a"
-            kind="FLOW">
-          <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
-              id="dd53507b-e47b-46f3-ba3e-fc2933ab8025" targetElement="#29ade982-ae22-46bf-a1f4-e037e525b1d5"
-              sourceElement="#eb1474fd-3e76-4cbc-bce0-42264c35e40b"/>
-        </ownedComponentExchanges>
-        <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
-            id="fb351341-fb39-4ab0-824a-f42d8c75dece" name="H Spills and drips" description="What the serving station captured is cleared by the drinker. Carries the functional exchange Spills and drips. Draft: DEC-0035."
+            id="fb351341-fb39-4ab0-824a-f42d8c75dece" name="H CD-SH" description="What the serving station captured is cleared by the drinker. Carries the functional exchange Spills and drips. Draft: DEC-0035."
             source="#3be276f7-6d1b-4b25-97ce-3d43f10461df" target="#902898ba-4797-4377-861e-53b5dd93a4a4"
             kind="FLOW">
           <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
               id="c19a0f6a-48cf-4aaa-9b32-4868ac4b48ae" targetElement="#7420ba0b-b650-48c9-b2d5-3a29a9c2a9ae"
+              sourceElement="#fb351341-fb39-4ab0-824a-f42d8c75dece"/>
+          <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
+              id="9ac3e1f3-75ef-44a7-9802-a684b96163dc" targetElement="#29ade982-ae22-46bf-a1f4-e037e525b1d5"
               sourceElement="#fb351341-fb39-4ab0-824a-f42d8c75dece"/>
         </ownedComponentExchanges>
         <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
@@ -6025,102 +6019,77 @@
                 sourceElement="#1a29c237-b9b5-4926-b8b0-52d608b86e0f"/>
           </ownedComponentExchanges>
           <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
-              id="15fafb10-d1ea-48eb-8e14-028fee5fbf41" name="I Wake request" description="The received wake request passes from the operator interface to the brew controller. Carries the functional exchange Wake request from Receive the wake request. Draft: DEC-0036."
-              source="#4574084e-b4b9-4a00-8635-a6b6d758a0a4" target="#76896e54-2b33-468e-a32e-33d37cc54f58"
+              id="3a6c8524-a3ae-42ec-8f82-19baa5f1988d" name="I OI-BC" description="The drinker&amp;#x27;s serving request passes from the operator interface to the brew controller. Carries the functional exchange Serving request. Draft: DEC-0038."
+              source="#6849c09e-c19a-4837-9407-46c5204760ef" target="#bf9d648f-b93c-4765-9101-8242ee22e6d1"
               kind="FLOW">
             <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
-                id="f5d069ba-4187-4db7-8556-4c6f92ac517b" targetElement="#0fef1759-b519-4bf2-882d-ee67bc78ebcd"
-                sourceElement="#15fafb10-d1ea-48eb-8e14-028fee5fbf41"/>
-          </ownedComponentExchanges>
-          <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
-              id="3a6c8524-a3ae-42ec-8f82-19baa5f1988d" description="The drinker&amp;#x27;s serving request passes from the operator interface to the brew controller. Carries the functional exchange Serving request. Draft: DEC-0038."
-              kind="FLOW" name="I Serving request" source="#6849c09e-c19a-4837-9407-46c5204760ef"
-              target="#bf9d648f-b93c-4765-9101-8242ee22e6d1">
+                id="0e7bedc0-fc91-44ee-81a0-b5cc954dfb0e" targetElement="#38dc6939-3464-48c8-baf5-9732b23ed4e4"
+                sourceElement="#3a6c8524-a3ae-42ec-8f82-19baa5f1988d"/>
             <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
-                id="739427bf-6437-4326-afa7-5b70706205f8" targetElement="#811312ce-c64c-4b9f-a11a-e4f095311928"
+                id="0453dff7-fe42-419c-ae2e-7e85e3fb8510" targetElement="#6d530dc7-a5fe-4b6b-b648-e636f08f279f"
+                sourceElement="#3a6c8524-a3ae-42ec-8f82-19baa5f1988d"/>
+            <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
+                id="8a348a5b-c603-4f53-9f8d-30b7c46176b3" targetElement="#811312ce-c64c-4b9f-a11a-e4f095311928"
+                sourceElement="#3a6c8524-a3ae-42ec-8f82-19baa5f1988d"/>
+            <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
+                id="1733660c-e166-4d9a-80e0-ba319ca823a7" targetElement="#277c9779-bfd6-45fa-a3da-4e47bb388fd6"
+                sourceElement="#3a6c8524-a3ae-42ec-8f82-19baa5f1988d"/>
+            <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
+                id="1aa14365-abca-4280-a27e-d541062f5806" targetElement="#0fef1759-b519-4bf2-882d-ee67bc78ebcd"
                 sourceElement="#3a6c8524-a3ae-42ec-8f82-19baa5f1988d"/>
           </ownedComponentExchanges>
           <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
-              id="29160f78-2ed6-4612-9992-8bb26ac0e17e" description="The equipment&amp;#x27;s status, ready or needing descaling, passes from the brew controller to the operator interface to be shown. Carries the functional exchange Equipment status from Manage States and from Report need for descaling. Draft: DEC-0038."
-              kind="FLOW" name="I Equipment status" source="#65f72ff5-b250-49d9-a723-c6775b7b033d"
-              target="#23f000f3-75e6-47ea-9ef4-302b3edf22e1">
+              id="c117cc7c-da77-4679-ab04-d23760efdfcf" name="I WH-BC" description="The command to turn the heater on or off passes from the brew controller to the water heater. Carries the functional exchange Heat command. Draft: DEC-0038."
+              source="#8b3ab684-ece0-4598-98b7-ded65698a75e" target="#0215bf52-07f6-4c8a-b8c3-93adb4f19bf8"
+              kind="FLOW">
             <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
-                id="340ab39d-f9d1-423d-9740-159d3fe7a61c" targetElement="#277c9779-bfd6-45fa-a3da-4e47bb388fd6"
-                sourceElement="#29160f78-2ed6-4612-9992-8bb26ac0e17e"/>
+                id="b3e69884-42d9-48aa-a09d-d89dcbb010fb" targetElement="#934638b9-bc95-475c-84f1-7343e464118d"
+                sourceElement="#c117cc7c-da77-4679-ab04-d23760efdfcf"/>
             <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
-                id="1892a549-0359-4f85-90da-2e3a7c62f791" targetElement="#38dc6939-3464-48c8-baf5-9732b23ed4e4"
-                sourceElement="#29160f78-2ed6-4612-9992-8bb26ac0e17e"/>
-          </ownedComponentExchanges>
-          <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
-              id="dcbd4c37-139a-4abf-a082-f6f79a5bb3d3" description="The indication that more water is needed passes from the brew controller to the operator interface to be shown. Carries the functional exchange Low water indication. Draft: DEC-0038."
-              kind="FLOW" name="I Low water indication" source="#ef9c0cf2-2e7a-4ae4-9c43-4908a336e4e8"
-              target="#8aaca9d0-231c-494c-83a9-db70001501a7">
+                id="18c687de-21f2-431d-8efd-71933e2f2a60" targetElement="#722435db-a726-4e3e-8a70-9475be14d3ce"
+                sourceElement="#c117cc7c-da77-4679-ab04-d23760efdfcf"/>
             <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
-                id="e42e206b-d2d7-4c0e-998e-d4faa04d4378" targetElement="#6d530dc7-a5fe-4b6b-b648-e636f08f279f"
-                sourceElement="#dcbd4c37-139a-4abf-a082-f6f79a5bb3d3"/>
-          </ownedComponentExchanges>
-          <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
-              id="c117cc7c-da77-4679-ab04-d23760efdfcf" description="The command to turn the heater on or off passes from the brew controller to the water heater. Carries the functional exchange Heat command. Draft: DEC-0038."
-              kind="FLOW" name="I Heat command" source="#8b3ab684-ece0-4598-98b7-ded65698a75e"
-              target="#0215bf52-07f6-4c8a-b8c3-93adb4f19bf8">
-            <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
-                id="f18c46e2-acd3-4197-9b57-020233647e5f" targetElement="#934638b9-bc95-475c-84f1-7343e464118d"
+                id="1a084dc4-831c-423f-8e12-ca578067ec83" targetElement="#00e75eb3-6d56-4164-82b8-36a96286a532"
                 sourceElement="#c117cc7c-da77-4679-ab04-d23760efdfcf"/>
           </ownedComponentExchanges>
           <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
-              id="0e6db624-bd28-4b61-a891-71f61f22f28f" description="The idle state reported by the water heater&amp;#x27;s power control passes to the brew controller. Carries the functional exchange Equipment status from Control heater power. Draft: DEC-0038."
-              kind="FLOW" name="I Equipment status" source="#362460e9-4b64-4c84-8383-bc346f11b150"
-              target="#a5c15bed-c77c-4e2f-a599-f0494c3a81f0">
+              id="e0c200ab-5620-4a2e-b1ba-3feeae134cb6" name="I WR-BC" description="The sensed water level passes from the water reservoir to the brew controller. Carries the functional exchange Water level. Draft: DEC-0038."
+              source="#cebec667-82fe-4d5c-8b72-b130b43c9505" target="#b49df3c8-cee2-48c7-b3b8-e85ed28bc359"
+              kind="FLOW">
             <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
-                id="458f33ee-3af1-491a-89e1-f299320f4ee6" targetElement="#00e75eb3-6d56-4164-82b8-36a96286a532"
-                sourceElement="#0e6db624-bd28-4b61-a891-71f61f22f28f"/>
-          </ownedComponentExchanges>
-          <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
-              id="5696f250-ec72-472e-91cf-0b2e387f40e8" description="The temperature of the heated water passes from the water heater to the brew controller. Carries the functional exchange Water temperature. Draft: DEC-0038."
-              kind="FLOW" name="I Water temperature" source="#88da04d8-94d4-497b-bd67-67355b01bb99"
-              target="#ac13e949-a443-42c9-84d1-e558d0524817">
-            <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
-                id="5ab9290f-ff91-42dc-a2e8-ac8a02bff8d2" targetElement="#722435db-a726-4e3e-8a70-9475be14d3ce"
-                sourceElement="#5696f250-ec72-472e-91cf-0b2e387f40e8"/>
-          </ownedComponentExchanges>
-          <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
-              id="e0c200ab-5620-4a2e-b1ba-3feeae134cb6" description="The sensed water level passes from the water reservoir to the brew controller. Carries the functional exchange Water level. Draft: DEC-0038."
-              kind="FLOW" name="I Water level" source="#cebec667-82fe-4d5c-8b72-b130b43c9505"
-              target="#b49df3c8-cee2-48c7-b3b8-e85ed28bc359">
-            <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
-                id="39453d0e-fc62-4c5e-afd3-fa37c548ced3" targetElement="#1545c228-645d-4f48-a6c8-6a89b6fafadc"
+                id="a6a95f3c-849f-46e1-baf5-5f9fda3c9320" targetElement="#1545c228-645d-4f48-a6c8-6a89b6fafadc"
                 sourceElement="#e0c200ab-5620-4a2e-b1ba-3feeae134cb6"/>
           </ownedComponentExchanges>
           <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
-              id="27ed7b1d-6fca-42c1-ab4c-5e0afb7b10c6" description="The command to start or stop the pump passes from the brew controller to the water delivery. Carries the functional exchange Pump command. Draft: DEC-0038."
-              kind="FLOW" name="I Pump command" source="#9558951c-e014-4457-83cd-67fcf04dcdd2"
-              target="#88210080-a273-437f-aa36-7346ca84c20d">
+              id="27ed7b1d-6fca-42c1-ab4c-5e0afb7b10c6" name="I WD-BC" description="The command to start or stop the pump passes from the brew controller to the water delivery. Carries the functional exchange Pump command. Draft: DEC-0038."
+              source="#9558951c-e014-4457-83cd-67fcf04dcdd2" target="#88210080-a273-437f-aa36-7346ca84c20d"
+              kind="FLOW">
             <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
-                id="7235e24d-e8ff-4a89-96cf-4e6a64762edf" targetElement="#c9697585-8672-43e7-94ff-aa45644323d7"
+                id="f4300b58-9e6c-4ad0-b100-bbb6ad95ed83" targetElement="#c9697585-8672-43e7-94ff-aa45644323d7"
                 sourceElement="#27ed7b1d-6fca-42c1-ab4c-5e0afb7b10c6"/>
           </ownedComponentExchanges>
           <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
-              id="219b21c9-ba22-4110-b8a4-92f76921cbfa" description="Electrical power reaches the brew controller from power management, which starts the equipment in idle on plug-in. Carries the functional exchange Electrical power. Draft: DEC-0038."
-              kind="FLOW" name="E Electrical power" source="#dbd45b9e-e0df-485b-aa84-52a20da57a9f"
-              target="#520622a7-e903-4578-9516-fa24f09e9fec">
+              id="219b21c9-ba22-4110-b8a4-92f76921cbfa" name="E PM-BC" description="Electrical power reaches the brew controller from power management, which starts the equipment in idle on plug-in. Carries the functional exchange Electrical power. Draft: DEC-0038."
+              source="#dbd45b9e-e0df-485b-aa84-52a20da57a9f" target="#520622a7-e903-4578-9516-fa24f09e9fec"
+              kind="FLOW">
             <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
-                id="6a6a4dc0-b161-423a-9e3f-abca2580fe99" targetElement="#2fa9f34c-4088-463b-bf8d-ca9e31ab42d5"
+                id="a11b497b-a668-4204-a272-f7add048f0f1" targetElement="#2fa9f34c-4088-463b-bf8d-ca9e31ab42d5"
                 sourceElement="#219b21c9-ba22-4110-b8a4-92f76921cbfa"/>
           </ownedComponentExchanges>
           <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
-              id="33b88114-34a8-4a04-892e-fd5b940b4289" description="Power for heating the water passes from power management to the water heater. Carries the functional exchange Heating power. Draft: DEC-0038."
-              kind="FLOW" name="E Heating power" source="#debf3909-d514-4194-a3bf-a140b96bbc22"
-              target="#c021d880-f066-43a9-afe1-10d71d04a57d">
+              id="33b88114-34a8-4a04-892e-fd5b940b4289" name="E PM-WH" description="Power for heating the water passes from power management to the water heater. Carries the functional exchange Heating power. Draft: DEC-0038."
+              source="#debf3909-d514-4194-a3bf-a140b96bbc22" target="#c021d880-f066-43a9-afe1-10d71d04a57d"
+              kind="FLOW">
             <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
-                id="13851ed2-d7bf-4c23-9c86-1eae3a104209" targetElement="#0e0cc586-4a32-498c-9a2b-7891bf02bdb7"
+                id="f0a57006-a41d-4510-95b3-c63c0469664f" targetElement="#0e0cc586-4a32-498c-9a2b-7891bf02bdb7"
                 sourceElement="#33b88114-34a8-4a04-892e-fd5b940b4289"/>
           </ownedComponentExchanges>
           <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
-              id="da24bb4e-8a3f-4f10-b987-42ee8f3bda94" description="Power for moving the water passes from power management to the water delivery. Carries the functional exchange Pump power. Draft: DEC-0038."
-              kind="FLOW" name="E Pump power" source="#1d5f3e41-776f-4cca-9dd3-4b3e3ace9306"
-              target="#2eeae0bb-662e-4557-a5b5-2b0cee4b7708">
+              id="da24bb4e-8a3f-4f10-b987-42ee8f3bda94" name="E PM-WD" description="Power for moving the water passes from power management to the water delivery. Carries the functional exchange Pump power. Draft: DEC-0038."
+              source="#1d5f3e41-776f-4cca-9dd3-4b3e3ace9306" target="#2eeae0bb-662e-4557-a5b5-2b0cee4b7708"
+              kind="FLOW">
             <ownedComponentExchangeFunctionalExchangeAllocations xsi:type="org.polarsys.capella.core.data.fa:ComponentExchangeFunctionalExchangeAllocation"
-                id="38228fcd-55bf-469b-bec1-75dbf4c1eac3" targetElement="#7e6cb532-de4c-4229-8a43-810500204209"
+                id="cca6c92f-13c2-4752-8c1d-8f56020b6951" targetElement="#7e6cb532-de4c-4229-8a43-810500204209"
                 sourceElement="#da24bb4e-8a3f-4f10-b987-42ee8f3bda94"/>
           </ownedComponentExchanges>
           <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="8fbd45ff-3015-4e6b-977e-b7b53a4fbae7"
@@ -6178,21 +6147,24 @@
                   sourceElement="#339a0d0d-6a53-456d-979e-67a796e46887"/>
             </ownedFeatures>
             <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
-                id="4574084e-b4b9-4a00-8635-a6b6d758a0a4" name="outWake request" orientation="OUT"
-                kind="FLOW">
+                id="6849c09e-c19a-4837-9407-46c5204760ef" name="outServing request"
+                orientation="INOUT" kind="FLOW">
               <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
-                  id="7dcdf8ac-ace6-468a-aa60-e8f6df50601e" targetElement="#5222cf27-b2d8-4129-b8ba-d58c3ac9e676"
-                  sourceElement="#4574084e-b4b9-4a00-8635-a6b6d758a0a4"/>
+                  id="19772818-2b06-414e-8312-c7ec704499bb" targetElement="#eebb5420-65f8-4103-80f6-26550a0720f3"
+                  sourceElement="#6849c09e-c19a-4837-9407-46c5204760ef"/>
+              <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
+                  id="ebd8c62c-4271-47ec-913b-a0fbbbec1430" targetElement="#a009413c-546f-4b8a-b24c-7f4ae9139b1a"
+                  sourceElement="#6849c09e-c19a-4837-9407-46c5204760ef"/>
+              <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
+                  id="e448c033-b73a-4d3b-8695-a9037f0e7f19" targetElement="#4d1e93ed-73d3-4238-b139-006d1447d559"
+                  sourceElement="#6849c09e-c19a-4837-9407-46c5204760ef"/>
+              <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
+                  id="565177f2-8b17-488c-bad6-da2c1f218776" targetElement="#7dd1cec8-f30b-4a61-9565-7ca1167ddab2"
+                  sourceElement="#6849c09e-c19a-4837-9407-46c5204760ef"/>
+              <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
+                  id="bb67fec6-8e08-4e95-b995-58421e31b6b9" targetElement="#5222cf27-b2d8-4129-b8ba-d58c3ac9e676"
+                  sourceElement="#6849c09e-c19a-4837-9407-46c5204760ef"/>
             </ownedFeatures>
-            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
-                id="6849c09e-c19a-4837-9407-46c5204760ef" kind="FLOW" name="outServing request"
-                orientation="OUT"/>
-            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
-                id="23f000f3-75e6-47ea-9ef4-302b3edf22e1" kind="FLOW" name="inEquipment status"
-                orientation="IN"/>
-            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
-                id="8aaca9d0-231c-494c-83a9-db70001501a7" kind="FLOW" name="inLow water indication"
-                orientation="IN"/>
           </ownedLogicalComponents>
           <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
               id="22999211-8093-4f8c-8937-45967913fd18" name="Brew Controller" description="Sequences a serving and manages readiness and idle. Draft: DEC-0029.">
@@ -6318,54 +6290,85 @@
               </ownedRegions>
             </ownedStateMachines>
             <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
-                id="76896e54-2b33-468e-a32e-33d37cc54f58" name="inWake request" orientation="IN"
-                kind="FLOW">
+                id="bf9d648f-b93c-4765-9101-8242ee22e6d1" name="inServing request"
+                orientation="INOUT" kind="FLOW">
               <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
-                  id="a3f15475-995b-4fb3-a20b-7b2e3ea2b58d" targetElement="#e551aadc-4008-4ca7-b0d1-0a4509bc88b8"
-                  sourceElement="#76896e54-2b33-468e-a32e-33d37cc54f58"/>
+                  id="dfd01a7a-54bc-4f14-90da-6ca6361f4fd5" targetElement="#e51a472e-8a02-4566-aa9c-9c35155d0774"
+                  sourceElement="#bf9d648f-b93c-4765-9101-8242ee22e6d1"/>
+              <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
+                  id="70152a2d-8394-4a88-ab62-d1e0d7494c89" targetElement="#c5eec27f-9555-443f-af91-7efa4ab7e9e7"
+                  sourceElement="#bf9d648f-b93c-4765-9101-8242ee22e6d1"/>
+              <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
+                  id="d29afc8b-9ff0-49e4-9ef8-9d1b4e9fdbc2" targetElement="#df201735-2102-4fa9-9771-91174d92b76d"
+                  sourceElement="#bf9d648f-b93c-4765-9101-8242ee22e6d1"/>
+              <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
+                  id="1503b904-c5d2-4f6a-b8ed-3762fa7036a0" targetElement="#33d170c8-f4a7-4852-8d2a-7f729a81e78d"
+                  sourceElement="#bf9d648f-b93c-4765-9101-8242ee22e6d1"/>
+              <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
+                  id="0a8d9c51-cd58-4baa-878e-451ea11a8fbb" targetElement="#e551aadc-4008-4ca7-b0d1-0a4509bc88b8"
+                  sourceElement="#bf9d648f-b93c-4765-9101-8242ee22e6d1"/>
             </ownedFeatures>
             <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
-                id="bf9d648f-b93c-4765-9101-8242ee22e6d1" kind="FLOW" name="inServing request"
-                orientation="IN"/>
+                id="8b3ab684-ece0-4598-98b7-ded65698a75e" name="outHeat command" orientation="INOUT"
+                kind="FLOW">
+              <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
+                  id="bdfb2973-a88c-48bd-8d58-668bf8bbbbb6" targetElement="#a0c025af-25af-45f1-afdc-93ddc5bac5c5"
+                  sourceElement="#8b3ab684-ece0-4598-98b7-ded65698a75e"/>
+              <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
+                  id="aa6dc513-5c30-44b6-8203-33ce9b625342" targetElement="#6d0febad-8925-42be-aac3-17e2b482015e"
+                  sourceElement="#8b3ab684-ece0-4598-98b7-ded65698a75e"/>
+              <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
+                  id="7833971b-bd41-441e-a6ad-5bf6e83b1ce1" targetElement="#0ab5ec50-daff-4733-98d8-3f9c39e3632a"
+                  sourceElement="#8b3ab684-ece0-4598-98b7-ded65698a75e"/>
+            </ownedFeatures>
             <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
-                id="65f72ff5-b250-49d9-a723-c6775b7b033d" kind="FLOW" name="outEquipment status"
-                orientation="OUT"/>
+                id="b49df3c8-cee2-48c7-b3b8-e85ed28bc359" name="inWater level" orientation="IN"
+                kind="FLOW">
+              <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
+                  id="835ad451-e016-44d7-9a62-d160b70ce4b1" targetElement="#f793db27-6242-4d8f-8e52-951548490e8d"
+                  sourceElement="#b49df3c8-cee2-48c7-b3b8-e85ed28bc359"/>
+            </ownedFeatures>
             <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
-                id="ef9c0cf2-2e7a-4ae4-9c43-4908a336e4e8" kind="FLOW" name="outLow water indication"
-                orientation="OUT"/>
+                id="9558951c-e014-4457-83cd-67fcf04dcdd2" name="outPump command" orientation="OUT"
+                kind="FLOW">
+              <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
+                  id="e93ab012-e52f-4e54-a3dc-7430e0863a9c" targetElement="#73e5d4c5-7779-4656-a734-5b8796991f6b"
+                  sourceElement="#9558951c-e014-4457-83cd-67fcf04dcdd2"/>
+            </ownedFeatures>
             <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
-                id="8b3ab684-ece0-4598-98b7-ded65698a75e" kind="FLOW" name="outHeat command"
-                orientation="OUT"/>
-            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
-                id="a5c15bed-c77c-4e2f-a599-f0494c3a81f0" kind="FLOW" name="inEquipment status"
-                orientation="IN"/>
-            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
-                id="ac13e949-a443-42c9-84d1-e558d0524817" kind="FLOW" name="inWater temperature"
-                orientation="IN"/>
-            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
-                id="b49df3c8-cee2-48c7-b3b8-e85ed28bc359" kind="FLOW" name="inWater level"
-                orientation="IN"/>
-            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
-                id="9558951c-e014-4457-83cd-67fcf04dcdd2" kind="FLOW" name="outPump command"
-                orientation="OUT"/>
-            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
-                id="520622a7-e903-4578-9516-fa24f09e9fec" kind="FLOW" name="inElectrical power"
-                orientation="IN"/>
+                id="520622a7-e903-4578-9516-fa24f09e9fec" name="inElectrical power"
+                orientation="IN" kind="FLOW">
+              <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
+                  id="3e3d23dd-f8a5-4cab-9860-504c77ef195d" targetElement="#a390281a-68bf-4607-85fa-c0e8b79b560f"
+                  sourceElement="#520622a7-e903-4578-9516-fa24f09e9fec"/>
+            </ownedFeatures>
           </ownedLogicalComponents>
           <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
               id="f6bbfe7d-ad11-43e8-ac8a-e2eb80c4febc" name="Power Management" description="Takes in utility power, distributes it and handles standby. Draft: DEC-0029.">
-            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
-                id="dbd45b9e-e0df-485b-aa84-52a20da57a9f" kind="FLOW" name="outElectrical power"
-                orientation="OUT"/>
-            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
-                id="debf3909-d514-4194-a3bf-a140b96bbc22" kind="FLOW" name="outHeating power"
-                orientation="OUT"/>
-            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
-                id="1d5f3e41-776f-4cca-9dd3-4b3e3ace9306" kind="FLOW" name="outPump power"
-                orientation="OUT"/>
             <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
                 id="9af7ed7d-1fd9-418a-9f58-a2710f7ef009" targetElement="#0ab2457f-284f-4036-baf7-ff152b92cce6"
                 sourceElement="#f6bbfe7d-ad11-43e8-ac8a-e2eb80c4febc"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="dbd45b9e-e0df-485b-aa84-52a20da57a9f" name="outElectrical power"
+                orientation="OUT" kind="FLOW">
+              <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
+                  id="763e21e1-054d-4a02-aa88-759924645aec" targetElement="#cd9c30ba-fba3-42d4-a8ee-186ac18fae70"
+                  sourceElement="#dbd45b9e-e0df-485b-aa84-52a20da57a9f"/>
+            </ownedFeatures>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="debf3909-d514-4194-a3bf-a140b96bbc22" name="outHeating power"
+                orientation="OUT" kind="FLOW">
+              <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
+                  id="11df7135-fdc2-49e7-b2d5-ec6360e1717e" targetElement="#2d4e96fc-9981-4df0-ab54-85a398f11365"
+                  sourceElement="#debf3909-d514-4194-a3bf-a140b96bbc22"/>
+            </ownedFeatures>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="1d5f3e41-776f-4cca-9dd3-4b3e3ace9306" name="outPump power" orientation="OUT"
+                kind="FLOW">
+              <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
+                  id="79be9e6c-c0ac-4728-ad52-f97464db8748" targetElement="#fbbdbf6d-c3d1-4366-ab09-86c2c715fa43"
+                  sourceElement="#1d5f3e41-776f-4cca-9dd3-4b3e3ace9306"/>
+            </ownedFeatures>
           </ownedLogicalComponents>
           <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
               id="a515d1e5-1609-45d9-b135-e8c443dee0fe" name="Water Reservoir" description="Holds the water supply and senses its level. Draft: DEC-0029.">
@@ -6386,8 +6389,12 @@
                   sourceElement="#62db9fad-e422-4aca-a9cc-d8324489e3af"/>
             </ownedFeatures>
             <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
-                id="cebec667-82fe-4d5c-8b72-b130b43c9505" kind="FLOW" name="outWater level"
-                orientation="OUT"/>
+                id="cebec667-82fe-4d5c-8b72-b130b43c9505" name="outWater level" orientation="OUT"
+                kind="FLOW">
+              <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
+                  id="426524da-69ff-491f-abfa-cb294abe35f9" targetElement="#44430807-84b5-4090-8ef3-3e56bdcc0b9e"
+                  sourceElement="#cebec667-82fe-4d5c-8b72-b130b43c9505"/>
+            </ownedFeatures>
           </ownedLogicalComponents>
           <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
               id="3dd80483-99dc-4e13-9f6c-ee18756c24cc" name="Water Heater" description="Heats the water to brewing temperature and senses its temperature. Draft: DEC-0029.">
@@ -6412,17 +6419,25 @@
                   sourceElement="#201661e6-82fd-418d-8fe4-8dc770bd260f"/>
             </ownedFeatures>
             <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
-                id="0215bf52-07f6-4c8a-b8c3-93adb4f19bf8" kind="FLOW" name="inHeat command"
-                orientation="IN"/>
+                id="0215bf52-07f6-4c8a-b8c3-93adb4f19bf8" name="inHeat command" orientation="INOUT"
+                kind="FLOW">
+              <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
+                  id="99023c07-00c5-4216-8de7-d41578698d9a" targetElement="#19e3bf6c-a910-417c-9c9c-a7fb0b59fde1"
+                  sourceElement="#0215bf52-07f6-4c8a-b8c3-93adb4f19bf8"/>
+              <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
+                  id="af5f3d73-1bf1-47cc-8179-f3c94d6a0ef7" targetElement="#bc06a0a4-69ef-48eb-9bdc-38902fd5f347"
+                  sourceElement="#0215bf52-07f6-4c8a-b8c3-93adb4f19bf8"/>
+              <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
+                  id="51756fb5-9572-4690-8a50-a8cd2fbdfcb6" targetElement="#07052e8e-2138-49ae-8f42-546faed46cb5"
+                  sourceElement="#0215bf52-07f6-4c8a-b8c3-93adb4f19bf8"/>
+            </ownedFeatures>
             <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
-                id="362460e9-4b64-4c84-8383-bc346f11b150" kind="FLOW" name="outEquipment status"
-                orientation="OUT"/>
-            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
-                id="88da04d8-94d4-497b-bd67-67355b01bb99" kind="FLOW" name="outWater temperature"
-                orientation="OUT"/>
-            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
-                id="c021d880-f066-43a9-afe1-10d71d04a57d" kind="FLOW" name="inHeating power"
-                orientation="IN"/>
+                id="c021d880-f066-43a9-afe1-10d71d04a57d" name="inHeating power" orientation="IN"
+                kind="FLOW">
+              <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
+                  id="9dc7d8dd-3971-4add-b7b8-1671e44e7a40" targetElement="#cb8f44a6-d43c-4a4d-a82c-41e761e19c29"
+                  sourceElement="#c021d880-f066-43a9-afe1-10d71d04a57d"/>
+            </ownedFeatures>
           </ownedLogicalComponents>
           <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
               id="cb286645-65ea-42f8-87db-106818a19f67" name="Water Delivery" description="Meters and moves water to the brewing point, and through the water path for descaling and rinsing. Draft: DEC-0029.">
@@ -6453,15 +6468,23 @@
                 id="58545d63-5a1a-4ee6-81f7-9099dffbd4a0" name="inDescaling request"
                 orientation="IN" kind="FLOW">
               <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
-                  id="3c32ab14-f326-4b57-bdd7-f53b504bef66" targetElement="#d5a27056-5825-45cd-933e-7df869892229"
+                  id="a7e1854a-3f5b-4b80-a553-1896a5d88e49" targetElement="#d5a27056-5825-45cd-933e-7df869892229"
                   sourceElement="#58545d63-5a1a-4ee6-81f7-9099dffbd4a0"/>
             </ownedFeatures>
             <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
-                id="88210080-a273-437f-aa36-7346ca84c20d" kind="FLOW" name="inPump command"
-                orientation="IN"/>
+                id="88210080-a273-437f-aa36-7346ca84c20d" name="inPump command" orientation="IN"
+                kind="FLOW">
+              <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
+                  id="c21fe73d-79b3-4081-b6c9-2c6ddf449871" targetElement="#6edfa1d8-06b2-4467-94e2-6983cd1ac376"
+                  sourceElement="#88210080-a273-437f-aa36-7346ca84c20d"/>
+            </ownedFeatures>
             <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
-                id="2eeae0bb-662e-4557-a5b5-2b0cee4b7708" kind="FLOW" name="inPump power"
-                orientation="IN"/>
+                id="2eeae0bb-662e-4557-a5b5-2b0cee4b7708" name="inPump power" orientation="IN"
+                kind="FLOW">
+              <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
+                  id="ef2518f9-8236-43c0-8283-c250467929ec" targetElement="#6ef15690-fa48-43bf-be4a-7c23a3f27c81"
+                  sourceElement="#2eeae0bb-662e-4557-a5b5-2b0cee4b7708"/>
+            </ownedFeatures>
           </ownedLogicalComponents>
           <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
               id="a2b91ac2-5745-4729-a2eb-7f66229d5ecb" name="Supply Holder" description="Holds, opens and contains the coffee supply during brewing, detects closure, and lets the used supply be removed. Draft: DEC-0029.">
@@ -6493,7 +6516,7 @@
                 id="27155c68-fd4d-412d-a784-cda59d88585a" name="outUsed coffee remains and packaging"
                 orientation="OUT" kind="FLOW">
               <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
-                  id="7aebb5eb-e67f-4666-9c69-42fabd461dd6" targetElement="#f1e1ac53-7642-47ae-9695-fbdacbab942f"
+                  id="2bd8b2d7-1572-40d8-9f76-65395b78ee69" targetElement="#f1e1ac53-7642-47ae-9695-fbdacbab942f"
                   sourceElement="#27155c68-fd4d-412d-a784-cda59d88585a"/>
             </ownedFeatures>
           </ownedLogicalComponents>
@@ -6513,17 +6536,13 @@
                   sourceElement="#22325b14-f0b8-4f24-8563-b15ca1ab407c"/>
             </ownedFeatures>
             <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
-                id="5b209f33-1420-46c7-8cad-7361179702af" name="outServed coffee"
-                orientation="OUT" kind="FLOW">
-              <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
-                  id="76dd38e8-2e9d-4d3f-a7b8-36b0123b7255" targetElement="#3e4858fc-23ae-4ce0-9f66-2e0ee3b3d711"
-                  sourceElement="#5b209f33-1420-46c7-8cad-7361179702af"/>
-            </ownedFeatures>
-            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
                 id="3be276f7-6d1b-4b25-97ce-3d43f10461df" name="outSpills and drips"
                 orientation="OUT" kind="FLOW">
               <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
                   id="49e621f2-e219-45f2-aafe-e1ae727be446" targetElement="#e2f851e7-6be7-47ea-be91-baa495a242d0"
+                  sourceElement="#3be276f7-6d1b-4b25-97ce-3d43f10461df"/>
+              <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
+                  id="e014ec37-935d-415e-9b40-5a9b9c90bcf2" targetElement="#3e4858fc-23ae-4ce0-9f66-2e0ee3b3d711"
                   sourceElement="#3be276f7-6d1b-4b25-97ce-3d43f10461df"/>
             </ownedFeatures>
           </ownedLogicalComponents>
@@ -6659,7 +6678,7 @@
               id="3919950d-dcf8-43b3-afba-f809bdcdb45f" name="outDescaling request"
               orientation="OUT" kind="FLOW">
             <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
-                id="4c63031d-01b9-4a61-ad0b-6a40b0c126fb" targetElement="#cc7e277e-3aff-4c88-85f3-aba74dc08436"
+                id="8184332b-7133-488f-b978-b4586eb9b2d1" targetElement="#cc7e277e-3aff-4c88-85f3-aba74dc08436"
                 sourceElement="#3919950d-dcf8-43b3-afba-f809bdcdb45f"/>
           </ownedFeatures>
           <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
@@ -6673,21 +6692,17 @@
               id="797dd62c-bf9b-45ff-ba86-eb1eb1c9c4ae" name="inUsed coffee remains and packaging"
               orientation="IN" kind="FLOW">
             <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
-                id="312ca6c3-0e43-428e-b906-64101032cc24" targetElement="#90155378-cddb-4f75-9a59-f94fc9bf7ac7"
+                id="179c3229-7170-4a62-90b7-a364fb458ca1" targetElement="#90155378-cddb-4f75-9a59-f94fc9bf7ac7"
                 sourceElement="#797dd62c-bf9b-45ff-ba86-eb1eb1c9c4ae"/>
-          </ownedFeatures>
-          <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
-              id="226891f6-91eb-4ee1-b079-b02c42ffd11a" name="inServed coffee" orientation="IN"
-              kind="FLOW">
-            <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
-                id="a780045a-36ff-4ba9-a201-1b78b847f64b" targetElement="#3644150c-5cb8-4379-b904-f11b6bd868ad"
-                sourceElement="#226891f6-91eb-4ee1-b079-b02c42ffd11a"/>
           </ownedFeatures>
           <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
               id="902898ba-4797-4377-861e-53b5dd93a4a4" name="inSpills and drips"
               orientation="IN" kind="FLOW">
             <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
                 id="4fe01442-8152-4f98-a674-546b7ea02aaa" targetElement="#ccb4d2e4-d914-4a95-8b01-8b116d3aa82b"
+                sourceElement="#902898ba-4797-4377-861e-53b5dd93a4a4"/>
+            <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
+                id="d82313f0-85e3-49f4-a863-a482c4a0fd24" targetElement="#3644150c-5cb8-4379-b904-f11b6bd868ad"
                 sourceElement="#902898ba-4797-4377-861e-53b5dd93a4a4"/>
           </ownedFeatures>
           <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
