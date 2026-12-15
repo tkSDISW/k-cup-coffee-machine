@@ -5278,6 +5278,12 @@
                 id="ee7725fb-8cf3-4272-acce-c0a61eaa05bd" targetElement="#c50320ef-3516-4b26-85d9-6654d97b0c1b"
                 sourceElement="#471be304-7034-4a72-8561-66c7b52b4300"/>
           </ownedFunctions>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
+              id="fc13dde5-a86d-4e0d-b300-8ea9bc9d6f9f" description="The drinker presses the wake button to bring the equipment out of idle. A serving request made before the equipment is ready is ignored. Supports: Prepare a serving of hot coffee on demand. Draft: DEC-0036."
+              name="Wake the equipment"/>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
+              id="0c5cd420-040f-4de6-a61d-4d4589f837ec" description="The equipment receives the drinker&amp;#x27;s wake request and passes it on to manage its states. Draft: DEC-0036."
+              name="Receive the wake request"/>
           <ownedFunctionRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionRealization"
               id="025f6c48-db25-4752-a275-634d9b028e99" targetElement="#950b8159-07db-4469-a918-9840fdd38384"
               sourceElement="#7567964c-65a6-42c7-880b-b72afd94225f"/>
@@ -5729,6 +5735,9 @@
             description="The indication that the water supply is running low and more is needed. Draft: DEC-0033."/>
         <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
             id="1e12eaed-c7e1-4b6f-a86c-44d142a8120f" name="Filtered water" description="Water after it has passed the filter. Draft: DEC-0033."/>
+        <ownedExchangeItems xsi:type="org.polarsys.capella.core.data.information:ExchangeItem"
+            id="8d7f4750-34c8-430b-81e7-55e899c89495" description="The drinker&amp;#x27;s instruction, by the wake button, to bring the equipment out of idle so that it heats up. Draft: DEC-0036."
+            name="Wake request"/>
         <ownedDataValues xsi:type="org.polarsys.capella.core.data.information.datavalue:StringReference"
             id="6e309017-816b-4fe5-8750-381c9ef54383" name="StringReference 1"/>
         <ownedClasses xsi:type="org.polarsys.capella.core.data.information:Class"
