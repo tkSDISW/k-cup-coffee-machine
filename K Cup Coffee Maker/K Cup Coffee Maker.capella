@@ -6093,6 +6093,15 @@
                   id="7dcdf8ac-ace6-468a-aa60-e8f6df50601e" targetElement="#5222cf27-b2d8-4129-b8ba-d58c3ac9e676"
                   sourceElement="#4574084e-b4b9-4a00-8635-a6b6d758a0a4"/>
             </ownedFeatures>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="6849c09e-c19a-4837-9407-46c5204760ef" kind="FLOW" name="outServing request"
+                orientation="OUT"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="23f000f3-75e6-47ea-9ef4-302b3edf22e1" kind="FLOW" name="inEquipment status"
+                orientation="IN"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="8aaca9d0-231c-494c-83a9-db70001501a7" kind="FLOW" name="inLow water indication"
+                orientation="IN"/>
           </ownedLogicalComponents>
           <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
               id="22999211-8093-4f8c-8937-45967913fd18" name="Brew Controller" description="Sequences a serving and manages readiness and idle. Draft: DEC-0029.">
@@ -6224,9 +6233,45 @@
                   id="a3f15475-995b-4fb3-a20b-7b2e3ea2b58d" targetElement="#e551aadc-4008-4ca7-b0d1-0a4509bc88b8"
                   sourceElement="#76896e54-2b33-468e-a32e-33d37cc54f58"/>
             </ownedFeatures>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="bf9d648f-b93c-4765-9101-8242ee22e6d1" kind="FLOW" name="inServing request"
+                orientation="IN"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="65f72ff5-b250-49d9-a723-c6775b7b033d" kind="FLOW" name="outEquipment status"
+                orientation="OUT"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="ef9c0cf2-2e7a-4ae4-9c43-4908a336e4e8" kind="FLOW" name="outLow water indication"
+                orientation="OUT"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="8b3ab684-ece0-4598-98b7-ded65698a75e" kind="FLOW" name="outHeat command"
+                orientation="OUT"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="a5c15bed-c77c-4e2f-a599-f0494c3a81f0" kind="FLOW" name="inEquipment status"
+                orientation="IN"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="ac13e949-a443-42c9-84d1-e558d0524817" kind="FLOW" name="inWater temperature"
+                orientation="IN"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="b49df3c8-cee2-48c7-b3b8-e85ed28bc359" kind="FLOW" name="inWater level"
+                orientation="IN"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="9558951c-e014-4457-83cd-67fcf04dcdd2" kind="FLOW" name="outPump command"
+                orientation="OUT"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="520622a7-e903-4578-9516-fa24f09e9fec" kind="FLOW" name="inElectrical power"
+                orientation="IN"/>
           </ownedLogicalComponents>
           <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
               id="f6bbfe7d-ad11-43e8-ac8a-e2eb80c4febc" name="Power Management" description="Takes in utility power, distributes it and handles standby. Draft: DEC-0029.">
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="dbd45b9e-e0df-485b-aa84-52a20da57a9f" kind="FLOW" name="outElectrical power"
+                orientation="OUT"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="debf3909-d514-4194-a3bf-a140b96bbc22" kind="FLOW" name="outHeating power"
+                orientation="OUT"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="1d5f3e41-776f-4cca-9dd3-4b3e3ace9306" kind="FLOW" name="outPump power"
+                orientation="OUT"/>
             <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
                 id="9af7ed7d-1fd9-418a-9f58-a2710f7ef009" targetElement="#0ab2457f-284f-4036-baf7-ff152b92cce6"
                 sourceElement="#f6bbfe7d-ad11-43e8-ac8a-e2eb80c4febc"/>
@@ -6249,6 +6294,9 @@
                   id="cee0e0bc-a26b-44c1-a021-3ab78ab96f95" targetElement="#9821c94c-0812-4a43-8580-5dd08d9972ec"
                   sourceElement="#62db9fad-e422-4aca-a9cc-d8324489e3af"/>
             </ownedFeatures>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="cebec667-82fe-4d5c-8b72-b130b43c9505" kind="FLOW" name="outWater level"
+                orientation="OUT"/>
           </ownedLogicalComponents>
           <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
               id="3dd80483-99dc-4e13-9f6c-ee18756c24cc" name="Water Heater" description="Heats the water to brewing temperature and senses its temperature. Draft: DEC-0029.">
@@ -6272,6 +6320,18 @@
                   id="de564f82-7d77-4bc7-a274-9130e26da00a" targetElement="#2a9d6a3b-ffd4-4222-837c-96b62fa067c1"
                   sourceElement="#201661e6-82fd-418d-8fe4-8dc770bd260f"/>
             </ownedFeatures>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="0215bf52-07f6-4c8a-b8c3-93adb4f19bf8" kind="FLOW" name="inHeat command"
+                orientation="IN"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="362460e9-4b64-4c84-8383-bc346f11b150" kind="FLOW" name="outEquipment status"
+                orientation="OUT"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="88da04d8-94d4-497b-bd67-67355b01bb99" kind="FLOW" name="outWater temperature"
+                orientation="OUT"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="c021d880-f066-43a9-afe1-10d71d04a57d" kind="FLOW" name="inHeating power"
+                orientation="IN"/>
           </ownedLogicalComponents>
           <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
               id="cb286645-65ea-42f8-87db-106818a19f67" name="Water Delivery" description="Meters and moves water to the brewing point, and through the water path for descaling and rinsing. Draft: DEC-0029.">
@@ -6305,6 +6365,12 @@
                   id="3c32ab14-f326-4b57-bdd7-f53b504bef66" targetElement="#d5a27056-5825-45cd-933e-7df869892229"
                   sourceElement="#58545d63-5a1a-4ee6-81f7-9099dffbd4a0"/>
             </ownedFeatures>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="88210080-a273-437f-aa36-7346ca84c20d" kind="FLOW" name="inPump command"
+                orientation="IN"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                id="2eeae0bb-662e-4557-a5b5-2b0cee4b7708" kind="FLOW" name="inPump power"
+                orientation="IN"/>
           </ownedLogicalComponents>
           <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
               id="a2b91ac2-5745-4729-a2eb-7f66229d5ecb" name="Supply Holder" description="Holds, opens and contains the coffee supply during brewing, detects closure, and lets the used supply be removed. Draft: DEC-0029.">
