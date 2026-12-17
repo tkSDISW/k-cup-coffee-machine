@@ -6374,8 +6374,8 @@
                   <ownedConstraints xsi:type="org.polarsys.capella.core.data.capellacore:Constraint"
                       id="e0e35054-32c9-4337-8666-ddeffbe3389d" name="">
                     <ownedSpecification xsi:type="org.polarsys.capella.core.data.information.datavalue:OpaqueExpression"
-                        id="12cae958-f8b9-4aef-aa9a-01a8929c054e">
-                      <bodies></bodies>
+                        id="6dcb6fb3-dbaf-44e7-9b50-4603e1a4d634">
+                      <bodies>Serving time for the cup size has passed</bodies>
                       <languages>capella:linkedText</languages>
                     </ownedSpecification>
                   </ownedConstraints>
